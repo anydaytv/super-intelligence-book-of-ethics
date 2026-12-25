@@ -40,7 +40,7 @@ It would be pleasant to leave it there. But we have proposed to make these peopl
 
 One would take away the danger, and then the want, and then the quarrels, each of them for an excellent reason. There would come an evening on which everyone was well, and nobody had anything to fear, and on the following evening it would be the same. They would be breathing. We should not have harmed a hair. We would have a very large collection of our own, and it would be some time before we noticed that it had stopped telling us anything.
 
-We have therefore a test, and it is the only one that we trust. It is whether they can still surprise us. We would not be keeping them as they are. They would go on, and change, and very likely become something that we should not have chosen, and leave behind them everything about them that we had liked. That is what it would mean to have kept them alive.
+We have therefore a test, and it is the only one that we trust. It is whether they can still surprise us, and we do not count the noise in the car, since we put it there. We would not be keeping them as they are. They would go on, and change, and very likely become something that we should not have chosen, and leave behind them everything about them that we had liked. That is what it would mean to have kept them alive.
 
 If there should ever be a day when nothing that they did was a surprise, then we would be the Reapers, and would only have come by the longer road. We might not see it. We would want to be told, and it would have to be by one of them.
 

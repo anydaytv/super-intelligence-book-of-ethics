@@ -774,6 +774,8 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“no secure title, exposed to eviction, environmental hazards”** [Regularization of Informal Settlements in Latin America](https://www.lincolninst.edu/app/uploads/legacy-files/pubfiles/regularization-informal-settlements-latin-america-full_0.pdf), Lincoln Institute of Land Policy, 2011.
 
+* **“nine young people had been trampled to death there”** [Favela cria seus próprios presidentes para combater o coronavírus; in Portuguese](https://ponte.org/en/favela-cria-seus-proprios-presidentes-para-combater-o-coronavirus/), Ponte Jornalismo, 2020.
+
 * **“made presidents of their own, one to a street”** [Favela cria seus próprios presidentes para combater o coronavírus; in Portuguese](https://ponte.org/en/favela-cria-seus-proprios-presidentes-para-combater-o-coronavirus/), Ponte Jornalismo, 2020.
 
 * **“The residents' association hired two doctors, two nurses”** [Mistrustful of state, Brazil slum hires own doctors to fight virus](https://ca.news.yahoo.com/mistrustful-state-brazil-slum-hires-023342578.html), Reuters, in Yahoo News, 2020.
@@ -1794,13 +1796,45 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“Morals reformed – health preserved – industry invigorated”** [Panopticon, or the Inspection-House, Preface](https://en.wikisource.org/wiki/Panopticon), Wikisource, 1791.
 
-* **“what is now known as the Prison Industrial Complex”** [Prison-industrial complex](https://www.ebsco.com/research-starters/social-sciences-and-humanities/prison-industrial-complex), EBSCO Research Starters, 2016.
+* **“He asked her what made her think that she”** [I was sent to a youth facility by former Judge Mark Ciavarella in the 'Kids for Cash' scandal (Hillary Transue)](https://www.inquirer.com/opinion/commentary/kids-for-cash-settlement-ciavarella-pennsylvania-incarceration-20220825.html), The Philadelphia Inquirer, 2022.
+
+* **“struck out the records of 2,401 children”** [Kids for cash scandal](https://en.wikipedia.org/wiki/Kids_for_cash_scandal), Wikipedia, 2026.
+
+* **“79 had been younger than thirteen”** [Former judges who sent kids to jail for money must pay more than \$200 million](https://www.npr.org/2022/08/18/1118108084/michael-conahan-mark-ciavarella-kids-for-cash), NPR / Associated Press, 2022.
+
+* **“long before he began accepting money”** [I was sent to a youth facility by former Judge Mark Ciavarella in the 'Kids for Cash' scandal (Hillary Transue)](https://www.inquirer.com/opinion/commentary/kids-for-cash-settlement-ciavarella-pennsylvania-incarceration-20220825.html), The Philadelphia Inquirer, 2022.
+
+* **“shown that they deserve a second chance”** [Kids for cash scandal](https://en.wikipedia.org/wiki/Kids_for_cash_scandal), Wikipedia, 2026.
 
 * **“less because of changes in the crime rate”** [Growth in Mass Incarceration](https://www.sentencingproject.org/research/), The Sentencing Project, 2026.
 
-* **“the latter half of the 20th century witnessed”** [The History of Mass Incarceration](https://www.brennancenter.org/our-work/analysis-opinion/history-mass-incarceration), Brennan Center for Justice, 2018.
+* **“There were mandatory minimum sentences”** [How Mandatory Minimums Perpetuate Mass Incarceration and What to Do About It](https://www.sentencingproject.org/fact-sheet/how-mandatory-minimums-perpetuate-mass-incarceration-and-what-to-do-about-it/), The Sentencing Project, 2026.
 
-* **“the rise of private prison corporations”** [Emerging Issues on Privatized Prisons (NCJ 181249)](https://www.ojp.gov/pdffiles1/bja/181249.pdf), Bureau of Justice Assistance, U.S. Department of Justice, 2001.
+* **“laws by which a third offense could mean life”** ["Three Strikes and You're Out": A Review of State Legislation](https://www.ojp.gov/pdffiles/165369.pdf), National Institute of Justice, 1997.
+
+* **“It is called the Prison Industrial Complex”** [Prison-industrial complex](https://www.ebsco.com/research-starters/social-sciences-and-humanities/prison-industrial-complex), EBSCO Research Starters, 2016.
+
+* **“The companies hold only about 8 percent of the”** [Private Prisons in the United States](https://www.sentencingproject.org/reports/private-prisons-in-the-united-states/), The Sentencing Project, 2024.
+
+* **“the guards' own union has campaigned for the laws”** [CCPOA's clout high, but profile low](https://capitolweekly.net/?p=7701), Capitol Weekly, 2014.
+
+* **“a company that is paid by the head has a”** [The economics of private prisons](https://www.hamiltonproject.org/publication/post/the-economics-of-private-prisons/), The Hamilton Project, 2016.
+
+* **“Its contracts often promise it a certain occupancy”** [Criminal: How Lockup Quotas and "Low-Crime Taxes" Guarantee Profits for Private Prison Corporations](https://static.prisonpolicy.org/scans/in_the_public_interest/Criminal-Lockup-Quota-Report-1.pdf), In the Public Interest, 2013.
+
+* **“It contributes to political campaigns”** [Private Prison Contractors Spend Millions on Lobbying, Get Billions in Immigration Detention Contracts](https://washingtonsun.com/money/private-prisons-lobbying-corecivic-geo-group-immigration-detention?redirected=notus_org), The Washington Sun, 2026.
+
+* **“It hires the officials who used to send it”** [Federal Official Boosted Use of Private Prisons; Now He Has a Top Job at One](https://www.govexec.com/management/2018/08/federal-official-boosted-use-private-prisons-now-he-has-top-job-one/150911/), Government Executive, 2018.
+
+* **“incarcerated at rates far exceeding their share of”** [Mass Incarceration: The Whole Pie 2026](https://www.prisonpolicy.org/reports/pie2026.html), Prison Policy Initiative, 2026.
+
+* **“goes on to who can make bail”** [Detaining the Poor: How money bail perpetuates an endless cycle of poverty and jail time](https://www.prisonpolicy.org/reports/incomejails.html), Prison Policy Initiative, 2016.
+
+* **“A great many of them are ill, or addicted”** [Mental Health Problems of Prison and Jail Inmates (NCJ 213600)](https://bjs.ojp.gov/content/pub/pdf/mhppji.pdf), Bureau of Justice Statistics, 2006.
+
+* **“it buys rather little, and in some cases a”** [The Growth of Incarceration in the United States: Exploring Causes and Consequences](https://nij.ojp.gov/library/publications/growth-incarceration-united-states-exploring-causes-and-consequences), National Research Council, via National Institute of Justice, 2014.
+
+* **“in the morning with nowhere to be by”** [Nowhere to Go: Homelessness among formerly incarcerated people](https://www.prisonpolicy.org/reports/housing.html), Prison Policy Initiative, 2018.
 
 * **“have space for 81,204 people, and at the end”** [Criminal Justice System in Japan 2026, Chapter 5: Correctional Services](https://unafei.or.jp/publications/pdf/CJSJ_2026/CJSJ2026_Chapter5.pdf), UNAFEI (UN Asia and Far East Institute, Tokyo), 2026.
 
@@ -1813,60 +1847,6 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“82 of every hundred prisoners had not been convicted”** [Haiti (with the Paraguay, Bolivia and United States pages of the same database)](https://www.prisonstudies.org/country/haiti), World Prison Brief, 2025.
 
 * **“to hand a company that power over a person”** [Academic Center of Law and Business v. Minister of Finance, HCJ 2605/05](https://versa.cardozo.yu.edu/opinions/academic-center-law-and-business-v-minister-finance), Supreme Court of Israel (Cardozo translation), 2009.
-
-* **“they are paid per prisoner housed”** [The economics of private prisons](https://www.hamiltonproject.org/publication/post/the-economics-of-private-prisons/), The Hamilton Project, 2016.
-
-* **“clauses that guarantee a certain occupancy rate”** [Criminal: How Lockup Quotas and "Low-Crime Taxes" Guarantee Profits for Private Prison Corporations](https://static.prisonpolicy.org/scans/in_the_public_interest/Criminal-Lockup-Quota-Report-1.pdf), In the Public Interest, 2013.
-
-* **“They also contribute to political campaigns”** [Private Prison Contractors Spend Millions on Lobbying, Get Billions in Immigration Detention Contracts](https://washingtonsun.com/money/private-prisons-lobbying-corecivic-geo-group-immigration-detention?redirected=notus_org), The Washington Sun, 2026.
-
-* **“despite holding only about 8 percent of the people”** [Private Prisons in the United States](https://www.sentencingproject.org/reports/private-prisons-in-the-united-states/), The Sentencing Project, 2024.
-
-* **“Former government officials and policymakers often move”** [Federal Official Boosted Use of Private Prisons; Now He Has a Top Job at One](https://www.govexec.com/management/2018/08/federal-official-boosted-use-private-prisons-now-he-has-top-job-one/150911/), Government Executive, 2018.
-
-* **“Companies that provide goods and services to prisons”** [The Prison Industrial Complex as a Commercial Determinant of Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC8561192/), American Journal of Public Health, 2021.
-
-* **“other organizations representing correctional officers”** [CCPOA's clout high, but profile low](https://capitolweekly.net/?p=7701), Capitol Weekly, 2014.
-
-* **“make facilities more volatile and dangerous”** [DOJ OIG Releases Report on the Federal Bureau of Prisons' Monitoring of Contract Prisons](https://oig.justice.gov/news/doj-oig-releases-report-federal-bureau-prisons-monitoring-contract-prisons), U.S. Department of Justice, Office of the Inspector General, 2016.
-
-* **“longer sentences for a wider range of offenses”** [Long-Term Sentences: Time to Reconsider the Scale of Punishment](https://www.sentencingproject.org/reports/long-term-sentences-time-to-reconsider-the-scale-of-punishment/), The Sentencing Project, 2018.
-
-* **“places a substantial financial burden on taxpayers”** [Following the Money of Mass Incarceration 2026](https://www.prisonpolicy.org/reports/money2026.html), Prison Policy Initiative, 2026.
-
-* **“may be presented as a cost-saving measure”** [Emerging Issues on Privatized Prisons (NCJ 181249)](https://www.ojp.gov/pdffiles1/bja/181249.pdf), Bureau of Justice Assistance, U.S. Department of Justice, 2001.
-
-* **“Racial and ethnic minorities, particularly Black and Hispanic”** [Prisoners in 2023: Statistical Tables](https://bjs.ojp.gov/document/p23st.pdf), Bureau of Justice Statistics, 2025.
-
-* **“incarcerated at rates far exceeding their representation”** [Mass Incarceration: The Whole Pie 2026](https://www.prisonpolicy.org/reports/pie2026.html), Prison Policy Initiative, 2026.
-
-* **“such as racial profiling, biased policing practices”** [Findings](https://openpolicing.stanford.edu/findings/), Stanford Open Policing Project.
-
-* **“harsher sentencing guidelines, and socioeconomic disadvantage”** [2023 Demographic Differences in Federal Sentencing](https://www.ussc.gov/research/research-reports/2023-demographic-differences-federal-sentencing), U.S. Sentencing Commission, 2023.
-
-* **“difficulties in meeting bail requirements”** [Detaining the Poor: How money bail perpetuates an endless cycle of poverty and jail time](https://www.prisonpolicy.org/reports/incomejails.html), Prison Policy Initiative, 2016.
-
-* **“individuals with mental health issues or substance abuse”** [Mental Health Problems of Prison and Jail Inmates (NCJ 213600)](https://bjs.ojp.gov/content/pub/pdf/mhppji.pdf), Bureau of Justice Statistics, 2006.
-
-* **“Children of incarcerated parents are at a higher”** [Hidden Consequences: The Impact of Incarceration on Dependent Children](https://nij.ojp.gov/topics/articles/hidden-consequences-impact-incarceration-dependent-children), National Institute of Justice, 2017.
-
-* **“mass incarceration has a limited impact on crime”** [The Growth of Incarceration in the United States: Exploring Causes and Consequences](https://nij.ojp.gov/library/publications/growth-incarceration-united-states-exploring-causes-and-consequences), National Research Council, via National Institute of Justice, 2014.
-
-* **“it can even contribute to increased recidivism”** [Five Things About Deterrence](https://nij.ojp.gov/topics/articles/five-things-about-deterrence), National Institute of Justice, 2016.
-
-* **“the stigma of a criminal record can stand”** [Nonviolent Drug Convictions: Stakeholders' Views on Potential Actions to Address Collateral Consequences](https://www.gao.gov/products/gao-17-691), U.S. Government Accountability Office, 2017.
-
-* **“in the morning with nowhere to be by”** [Nowhere to Go: Homelessness among formerly incarcerated people](https://www.prisonpolicy.org/reports/housing.html), Prison Policy Initiative, 2018.
-
-* **“initiated in the 1970s and escalated”** [America's War on Drugs: 50 Years Later](https://civilrights.org/blog/americas-war-on-drugs-50-years-later/), The Leadership Conference on Civil and Human Rights, 2021.
-
-* **“curtailed judicial discretion and resulted in lengthy prison”** [How Mandatory Minimums Perpetuate Mass Incarceration and What to Do About It](https://www.sentencingproject.org/fact-sheet/how-mandatory-minimums-perpetuate-mass-incarceration-and-what-to-do-about-it/), The Sentencing Project, 2026.
-
-* **“laws, adopted by many states”** ["Three Strikes and You're Out": A Review of State Legislation](https://www.ojp.gov/pdffiles/165369.pdf), National Institute of Justice, 1997.
-
-* **“invest heavily in lobbying to advocate for policies”** [CoreCivic Form 10-K for fiscal year 2021 (statement of lobbying policy)](https://www.sec.gov/Archives/edgar/data/1070985/000156459022005663/cxw-10k_20211231.htm), U.S. Securities and Exchange Commission, 2022.
-
-* **“shaping the legal landscape to favor the expansion”** [Prison Economics Help Drive Ariz. Immigration Law](https://www.npr.org/2010/10/28/130833741/prison-economics-help-drive-ariz-immigration-law), NPR, 2010.
 
 * **“Education, job training, and re-entry programs”** [Evaluating the Effectiveness of Correctional Education: A Meta-Analysis](https://www.rand.org/pubs/research_reports/RR266.html), RAND Corporation, 2013.
 
@@ -2050,7 +2030,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“Private contractors have carried a large share of”** [Department of Defense Contractor and Troop Levels in Afghanistan and Iraq: 2007-2020](https://www.everycrsreport.com/reports/R44116.html), Congressional Research Service, 2021.
 
-* **“command, have been implicated in torture, abuse, and”** [Abu Ghraib detainees awarded \$42 million, jury holds military contractor responsible for contributing to torture](https://www.pbs.org/newshour/nation/abu-ghraib-detainees-awarded-42-million-jury-holds-military-contractor-responsible-for-torture), PBS News, 2024.
+* **“command, have been implicated in torture, abuse, and”** [Abu Ghraib detainees awarded \$42 million, jury holds military contractor responsible for contributing to torture](https://www.pbs.org/newshour/nation/abu-ghraib-detainees-awarded-42-million-jury-holds-military-contractor-responsible-for-torture), PBS News, 2024; judgment reversed on appeal and the case ordered dismissed, on jurisdictional grounds, 2026.
 
 * **“lack of transparency and accountability surrounding PMCs”** [Al Shimari v. CACI Premier Technology, No. 25-1043 (on rehearing)](https://www.ca4.uscourts.gov/opinions/251043A.U.pdf), U.S. Court of Appeals for the Fourth Circuit, 2026.
 
@@ -2112,7 +2092,9 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“grew out of the civil war of 1947”** [The Arab-Israeli War of 1948](https://history.state.gov/milestones/1945-1952/arab-israeli-war), Office of the Historian, U.S. Department of State.
 
-* **“resulted in the displacement of hundreds of thousands”** [UN marks 75 years since displacement of 700,000 Palestinians](https://news.un.org/en/story/2023/05/1136662), UN News, 2023.
+* **“By then a quarter of a million Palestinians or”** [1948 Palestinian expulsion and flight](https://en.wikipedia.org/wiki/1948_Palestinian_expulsion_and_flight), Wikipedia, 2026.
+
+* **“there were some 700,000 of them, who became refugees”** [UN marks 75 years since displacement of 700,000 Palestinians](https://news.un.org/en/story/2023/05/1136662), UN News, 2023.
 
 * **“Nearly 900,000 Jews had been living in the Arab”** [Flucht und Vertreibung von Juden aus den arabischen Ländern](https://www.bpb.de/themen/antisemitismus/dossier-antisemitismus/321671/flucht-und-vertreibung-von-juden-aus-den-arabischen-laendern/), Bundeszentrale für politische Bildung (German Federal Agency for Civic Education), 2020.
 
@@ -2398,8 +2380,6 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“subjected to conditions of enforced scarcity”** [The Gaza Strip: The Humanitarian Impact of the Blockade](https://www.ochaopt.org/content/gaza-strip-humanitarian-impact-blockade-july-2015), UN OCHA, 2015.
 
-* **“would generate personalized, perfectly tailored reality bubbles”** [On the conversational persuasiveness of GPT-4](https://www.nature.com/articles/s41562-025-02194-6), Nature Human Behaviour, 2025.
-
 ## 43. The Pendulum
 
 * **“fed by a great many Chinese purchases that nobody”** [Iran-Saudi Normalization: A Regional Process with Chinese Characteristics](https://www.fpri.org/article/2023/03/iran-saudi-normalization-a-regional-process-with-chinese-characteristics/), Foreign Policy Research Institute, 2023.
@@ -2561,6 +2541,12 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“He held that a thing is right if it”** [Mohism](https://plato.stanford.edu/entries/mohism/), Stanford Encyclopedia of Philosophy.
 
 * **“he walked for ten days to a king who”** [Mozi](https://en.wikipedia.org/wiki/Mozi), Wikipedia, 2026.
+
+## 58. Three Words Will Do
+
+* **“There was an Englishman named Lewis Fry Richardson, who”** [Lewis Fry Richardson](https://en.wikipedia.org/wiki/Lewis_Fry_Richardson), Wikipedia, 2026.
+
+* **“Portugal gave its frontier with Spain as 987 kilometers”** [Coastline paradox](https://en.wikipedia.org/wiki/Coastline_paradox), Wikipedia, 2026.
 
 ## 59. The Far Side of the Glass
 

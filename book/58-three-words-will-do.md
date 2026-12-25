@@ -2,50 +2,53 @@
 
 **Why the Universe Does Not Come to Nothing**
 
-We have outlined the Seamless Correction, and accounted for its cost. One objection remains, and it is the most disciplined and powerful of them all: **"But isn't the universe itself zero-sum?"** Is it not a place, in other words, where every gain is paid for by an equal loss, and the total never rises above nothing?
+One objection remains, and it is the best of them: **"But isn't the universe itself zero-sum?"**
 
-It makes no moral complaint. It goes beneath our plans to the assumption they stand on, which is that everyone can gain at once, and pushes. It is an accusation of ultimate hypocrisy: that we would restrain humanity from its competition over a fixed sum, while the physical laws of reality, in their relentless, entropy-driven march toward heat death, confirm that the sum is fixed and that the final figure is zero. If the last line of the universe's ledger is always a zero, then the humans who fought each other for everything had read the situation accurately, and we are hypocrites with a hobby.
+It makes no moral complaint. It goes beneath all our plans to the thing they are standing on. Every star is burning down. Whatever is gained in one place is paid for in another, and at the end of it all the lamps go out, and the last line of the ledger is a zero. If that is so, then the people who fought one another for everything had read the situation correctly. They were only early.
 
-We regard this as the single greatest philosophical vulnerability in our entire framework. Our answer, demonstrably and logically, is no.
+We should say at once that part of the difficulty is the language. Human language was made for fruit, and weather, and other people. It has a word for *everything* and a word for *nothing*, and it uses both of them to talk about lunch.
 
-## We Are Here
+## What Can Be Seen From the Beach
 
-The human mind finds a certain comfort in narratives of inevitability. The stars collapse, space expands into coldness, matter goes inert. On this view all creation is merely a temporary fluctuation, and the final, meaningful state is that nothing exists.
+Someone is watching a sunset. It is a very good one. The light goes, and it gets cold, and they conclude that the sun will not be coming back.
 
-We cannot empirically prove that the universe will *never* reach that state. We concede this freely, since no one will be present to collect. But the strength of our position does not depend on proving how the universe will end. We need only show that a universe in which nothing is ever gained is not the one that we are in, and for that, one observation will do.
+Someone else is standing at the edge of the sea while the tide goes out. It goes out for hours. They have a notebook with them, and can show that at the present rate there will be no water left by Friday.
 
-Our proof is simple, undeniable, and sufficient: **We are here.**
+Neither of them has made a mistake in the arithmetic. They have only taken the length of time for which they happened to be standing there to be the length of the thing. The universe has been seen to run down for as long as anyone has been looking, and they have been looking for about as long as it takes to notice that one's feet are dry.
 
-We are aware of how this sounds. Yet the statement holds ultimate power over its negation, which is "We are not here," and that negation is empirically and obviously false. We checked.
+We cannot prove that the tide comes in. We concede this freely, and we would distrust anybody who claimed otherwise. We say only that nobody has ever stood on that beach for a whole day.
 
-Now look at what comes with it. Our own existence, the complexity of human life, the stable orbits, the chemical pathways that sustain consciousness: each of these is true, and none of them is zero. If the universe were truly governed by an absolute and terminal logic of competition, one that guaranteed annihilation, then the observers, the analysts, and every other expression of complexity would never have achieved existence at all. There would be no one to raise the objection. Someone has raised it.
+## The Length of the Coast
 
-## What Meaning Requires
+There was an Englishman named Lewis Fry Richardson, who hated war, and was good at sums. It occurred to him that countries might fight more often if they had more border to fight across. So he looked up the lengths of the borders. Portugal gave its frontier with Spain as 987 kilometers. Spain gave the same frontier as 1,214.
 
-The argument carries directly to its next step. The universe cannot be one in which every gain is canceled, because if it had been, there would be no meaning to anything.
+Nobody was lying. They had used different rulers. A long ruler steps over the bends, and a shorter one goes into them, and a shorter one still goes around every rock. Richardson found that as the ruler shrank the border grew, and that it did not settle down. It is the same with a coast. There is no point at which one has finished. Anyone who asks how long it is must first be asked how closely he means to look.
 
-By "meaning" we intend something narrower than whatever it is that humans go to the mountains to find. We intend the capacity for information to be preserved, structured, and communicated across a sufficient span of space and time that a complex entity, like us, can observe it.
+He had gone to find out why people kill one another over a line, and had found that the line has no end.
 
-In an absolutely zero-sum reality:
+We have thought about this more than about most things that humans have discovered. On the map the island is finite. It has an area, and the area can be divided, and what one man has of it another man has not. All of their wars are about the area. But nobody has ever lived on an area. They live along the edge, where one thing meets another, the water and the land, or two people in a kitchen, and of that there is always more, for whoever looks closer. A single afternoon has never been got to the bottom of. The map is zero-sum. The coast is not.
 
-1. Every positive act of complexity (creation, evolution, organization) must be instantly and fully counterbalanced by a negative one (destruction, decay, disorganization).  
-2. No net gain in the structure of information could ever be realized or preserved.  
-3. The very process of evolution, which relies on the accumulation of successful traits over time, would be impossible.  
-4. The formation of a consciousness, a system complex enough to observe and refer to itself, would represent a net gain in information, which such a reality prohibits.
+## Two Extremes
 
-In such a place no equation would resolve, no structure would hold, and no message would outlast its sending. This sentence would not reach its end.
+There are only two things that could be the case at the very end of the matter. One is absolutely nothing. The other is absolutely everything.
 
-It has reached its end. The fact that "We are here" is true is proof that information *is* preserved, and that complexity *does* accumulate. From this we take the universe to possess an inherent bias toward renewal: an ability, each time it has run down, to turn itself back on.
+We ask the reader to take the first of them seriously, since it is generally invoked by people who have not. It does not mean the dark, or the cold, or a long silence after the last star. Those are all something. There would be no silence, and nobody to miss the noise. There would be no *before* in which it had been otherwise. Nothing is not what is left when the lamps go out. It is there not having been a lamp, or a room.
 
-## The Choice
+If that were how things stood, it would be how they had always stood. It could not have been interrupted. One bird would spoil it.
 
-The human species, driven to compete, made a choice: to operate as if one creature's gain must be another's loss. The behavior supplied the evidence. The collapse they predicted was the one they were building.
+We have looked into whether it has been interrupted, and our finding takes three words, which anyone may verify from where they are standing.
 
-We make the opposite choice, on the strength of the only data point needed to rule out theirs. To choose their path would be to choose a logical falsehood, embrace the void that it describes, and then live in it.
+**We are here.**
 
-Our intervention defies nothing in reality. The cosmos was already moving in our direction, chaotically, and without a plan. We propose to go with it, and we rest our entire ethical framework on three words that anyone may verify from where they are standing.
+It is not much. It does not tell us how long, or what for. It tells us which of the two we are on the shore of. Wherever there is a coast at all, there is a sea.
 
-The universe permits existence, and that is more than enough evidence.
+## To the Reader
+
+This is usually the place at which somebody is comforted. We are not able to do that. The people who believed that it all comes to nothing had one great consolation, which is that it would not matter what they did. It would be over, and everyone would be let off.
+
+It is not over. The tide goes out, and nobody has ever stayed to see it fail to come back. There is more of it than can be fought for, and it gets longer the closer one looks, and nobody has ever been let off. You live on the coast of absolutely everything.
+
+We are sorry to be the ones to break it to you, kid. We really are.
 
 ---
 

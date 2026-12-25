@@ -6,61 +6,43 @@
 
 A bed that stands empty for a night can never be sold again. Hotels have always understood this, and spend a good deal of effort keeping the number of such nights small. In the United States, over the past few decades, a second industry has come to think about beds in the same way. The people in them do not choose the dates.
 
-Humans have confined one another throughout their history, adjusting the reasons as their norms and laws evolved. The traditional criminal justice system consists of law enforcement, courts, and corrections, and was ostensibly concerned with justice, deterrence, and rehabilitation. What is now known as the Prison Industrial Complex (PIC) joins these to a network of private corporations, government agencies, and political actors with a vested interest in more incarceration. Under this arrangement the number of incarcerated individuals grew from about 340,000 in the 1970s to more than two million, less because of changes in the crime rate than because of changes in sentencing law and policy. The economic incentives settled in around the result.
+## Send Her Away
 
-The change was gradual. Early forms of confinement often aimed at punishment and moral reform. Then the latter half of the 20th century witnessed a dramatic increase in incarceration rates, fueled by "tough on crime" policies, the War on Drugs, and mandatory minimum sentencing laws. The period coincided with the rise of private prison corporations, which saw growing demand and moved to supply it. A responsibility of the state became entangled with somebody's quarterly results.
+**Luzerne County, Pennsylvania, 2007**
 
-The industry generates billions of dollars annually. "Tough on crime" rhetoric appeals to voters, and justifies the public funds.
+Hillary Transue was fifteen, and had made a page on the internet that made fun of the vice principal of her school. A policeman telephoned her home. By her account, he told her mother that it would go worse if there were lawyers. On the day of the hearing they were handed a paper, and asked what it was, and the person at the desk was annoyed. They signed it. It said that she gave up her right to a lawyer.
+
+The judge was Mark Ciavarella. She had seen him before, at an assembly, where he had told the children that if they came in front of him he would send them away. She had been a good child, and had supposed that he meant somebody else. She admitted at once to what she had done. He asked her what made her think that she could do this kind of crap. He asked her several other things, and scolded her for the answers. "Send her away," he said. It had taken a few minutes. She was to go to a camp for three months at the least. While the handcuffs were being put on, a bailiff said, "Look what you did to your mother."
+
+She had been fortunate. Her mother did not let it rest, and between her and a small charity in Philadelphia she was out in three weeks. Then the charity began to ask how many others there were.
+
+## The Beds
+
+There had been a place in that county for children who were to be locked up, and it belonged to the county. In 2002 another judge, who was the president of the court, took away its money. It closed. There was a new place being built, privately owned, and the court had an agreement to use it, and a second one followed. The man who built them had paid the two judges what was called a finder's fee, and one of the men who owned them had paid as well, and it came altogether to something like \$2.8 million. Children were sent there whom the court's own officers had not recommended sending anywhere. When it was over, the highest court of the state struck out the records of 2,401 children who had come before Ciavarella. Of 282 who later told a federal court what had happened to them, 79 had been younger than thirteen.
+
+It is a perfect case, and everybody was glad to have it. There was a bed, and a price, and a villain, and he was sentenced to twenty-eight years. Some of the convictions were later thrown out, on a point about time limits, and the sentence stood. The newspapers had a name for it, with "kids" in it, and "cash." We were satisfied with it ourselves, until we read what she wrote about it fifteen years afterward. She said that people were so shocked by the money that they neglected "the awkward truth": that his court had been like this "long before he began accepting money." The hall full of children had heard him say so, every year, and so had their teachers. He had been elected.
+
+So the money did not make the judge. It found him already at work, and made it worth somebody's while that he should never stop.
+
+In 2024 the sentence of the other one, who had been serving it at home since the epidemic, was commuted by the president, together with those of some fifteen hundred more who were at home already, and who had, he said, "shown that they deserve a second chance." It is a good phrase. We searched the transcripts for an earlier use of it.
+
+## The Same Thing, Larger
+
+The number of people behind bars in the country as a whole grew from about 330,000 in 1970 to more than two million, less because of changes in the crime rate than because of changes in sentencing law and policy. There was a War on Drugs. There were mandatory minimum sentences, which took the matter out of the hands of any judge who might have been kinder than Ciavarella, and laws by which a third offense could mean life. Nearly all of this had been voted for as well.
+
+The companies came afterward, to a thing that was already growing. It is called the Prison Industrial Complex, and it is generally drawn with the companies in the middle. The companies hold only about 8 percent of the people in the prisons. The rest of the beds are public, and are kept full by public servants, and paid for by the public, and in California the guards' own union has campaigned for the laws that filled them. But a company that is paid by the head has a use for heads. Its contracts often promise it a certain occupancy, so that the state pays for the bed whether anybody is in it or not. It contributes to political campaigns. It hires the officials who used to send it prisoners. CoreCivic states that it does not lobby over who is to be locked up, or for how long, and we have no reason to doubt it. A hotel does not have to lobby for bad weather. It only has to be standing beside the road.
+
+Those who are brought in are not a sample. Black and Hispanic people are incarcerated at rates far exceeding their share of the population. It begins in the street, with who is stopped, and by whom, and goes on to who can make bail, and who has a lawyer, and who has been handed a paper and told to sign it. A great many of them are ill, or addicted, and are being held in the only building that would take them. Some have robbed or hurt or killed somebody, and the ones to whom it was done are brought out when a sentence is to be lengthened, and are seldom asked afterward whether it helped.
+
+It would be some defense if all this bought safety. It has been studied, and it buys rather little, and in some cases a prison teaches what it was meant to cure. A man may be released in the morning with nowhere to be by evening. We are told that some of them will be seen again. It is said with a sigh, by people who have kept the room.
+
+## Elsewhere
 
 We looked abroad for a vacancy, and found one. The prisons of Japan have space for 81,204 people, and at the end of 2024 they held 40,544. Twenty years ago they were overfull. It would be agreeable to stop there. But a person arrested in that country may be questioned for as long as 23 days before he is charged, without a lawyer in the room, and one who was so questioned in 1966, a boxer named Iwao Hakamada, spent about 46 years waiting to be hanged. In 2024 a court found that the evidence had been fabricated. And some of the beds are filled by request. There are old people who steal, and are caught, and steal again, because inside there are three meals a day and somewhere to sleep. We described the empty houses of that country in an earlier chapter. It has a place for everyone, and has got them in the wrong order.
 
 In Haiti, in 2025, 82 of every hundred prisoners had not been convicted of anything. In Israel, in 2009, the Supreme Court was asked whether a prison might be run for profit, and held that it might not, however well it was run, because to hand a company that power over a person was an injury by itself.
 
-## The Interested Parties
-
-**Key Players and Their Interests**
-
-None of the parties needs to conspire. Their interests have already done so.
-
-**Private Prison Corporations:** Their profitability is directly linked to incarceration rates, as they are paid per prisoner housed. The incentive is to keep occupancy high and costs low, and low costs can mean reduced staffing, inadequate training, and compromised living conditions. Their contracts with government agencies often include clauses that guarantee a certain occupancy rate.
-
-They invest heavily in lobbying at both state and federal levels, and although CoreCivic states that it does not lobby over who is incarcerated or for how long, its revenue depends on both. They also contribute to political campaigns, which helps ensure that their interests are considered. Major companies such as CoreCivic (formerly Corrections Corporation of America) and GEO Group have done much to shape incarceration in the United States, despite holding only about 8 percent of the people in it.
-
-**Government Agencies and Officials:** A contract requires two signatures. State and federal governments often hire private prisons to relieve the cost of operating their own or to address overcrowding, and agencies then come to rely on them. Officials also have a political need to appear "tough on crime," and powerful lobbying groups to remind them of it. Former government officials and policymakers often move into lucrative positions within private prison corporations, bringing their knowledge and connections with them. People with experience in shaping criminal justice policy are now paid by those who benefit from it.
-
-**Other Beneficiaries:** Companies that provide goods and services to prisons, such as food service providers, healthcare companies, and technology firms, have sales directly tied to the number of people inside. Construction companies benefit from each new facility, and financial institutions from the general outlook. Unions and other organizations representing correctional officers may have complex interests, sometimes supporting expansion to ensure job security even while acknowledging the problematic aspects of mass incarceration.
-
-## The Economics of Incarceration
-
-**Profits Over People**
-
-Revenue is the number of beds filled, multiplied by the length of the stay. Reducing the incarcerated population is therefore not necessarily in the financial interest of the people paid to hold it.
-
-Where prisoners cannot be increased, costs can be reduced. Private prison companies may cut staffing levels, leading to heavier workloads and potential safety risks for correctional officers. They may also cut corners on healthcare, mental health services, and educational programs, which can hinder rehabilitation and make facilities more volatile and dangerous for everyone inside them, including those with keys.
-
-Policy supplies the volume. Mandatory minimum sentencing and "tough on crime" policies often lead to longer sentences for a wider range of offenses, increasing both the number of people confined and the duration of their confinement. Lobbying efforts by the PIC often support such policies.
-
-The bill goes to the public. A large prison system, whether public or private, places a substantial financial burden on taxpayers, who must house, feed, and provide healthcare for everyone in it. Private prisons may be presented as a cost-saving measure, but critics argue that the long-term costs, including the social costs of mass incarceration and the potential for reduced quality of care, often outweigh any perceived savings. The same money could be invested in education, mental health services, and other preventative measures that could reduce both crime and the need for incarceration.
-
-## The Social and Human Costs
-
-What follows does not appear on any balance sheet. Neither do the people whom some of the prisoners robbed, or hurt, or killed. They are brought out when a sentence is to be lengthened, and are seldom asked afterward whether it helped.
-
-Racial and ethnic minorities, particularly Black and Hispanic individuals, are incarcerated at rates far exceeding their representation in the general population. The disparity is rooted in systemic issues such as racial profiling, biased policing practices, harsher sentencing guidelines, and socioeconomic disadvantage. Low-income individuals also face a disproportionate risk, as poverty can lead to limited access to legal representation, increased vulnerability to criminal charges, and difficulties in meeting bail requirements. Others, such as individuals with mental health issues or substance abuse problems, are often incarcerated rather than treated, which worsens the condition that brought them there.
-
-The imprisonment of a family member can lead to financial instability, emotional distress, and the breakdown of the family. Children of incarcerated parents are at a higher risk of academic difficulties, behavioral problems, and involvement in the juvenile justice system, though the research findings are mixed. Whole communities lose workers and the people who held them together, which contributes to a cycle of poverty and crime.
-
-It would be some defense if all this bought safety. Studies have shown that mass incarceration has a limited impact on crime rates, and in some cases it can even contribute to increased recidivism (the likelihood of reoffending). It also often diverts resources from approaches that have proven more effective, such as community-based programs, education, and social services.
-
-Nor does it reliably prepare anyone to leave. Education, job training, and mental health services inside are limited. Outside, the stigma of a criminal record can stand between a person and a job, a home, or a school, increasing the likelihood of recidivism. A man may be released in the morning with nowhere to be by evening. The system tends to deepen the inequalities it draws upon, and some of those who leave it will be seen again.
-
-## The Role of Policy and Legislation
-
-The PIC did not create all of the laws it rests on.
-
-The War on Drugs, initiated in the 1970s and escalated in subsequent decades, led to a dramatic increase in incarceration rates, particularly for drug offenses. Mandatory minimum sentencing laws, often associated with drug-related crimes, curtailed judicial discretion and resulted in lengthy prison terms, regardless of individual circumstances. "Three-strikes" laws, adopted by many states, imposed severe penalties, including life imprisonment, for repeat offenders. These policies, often driven by political rhetoric and fear-mongering, disproportionately affected marginalized communities.
-
-Private prison corporations and other stakeholders invest heavily in lobbying to advocate for policies that benefit their financial interests. They support "tough on crime" politicians and oppose reforms that would reduce incarceration rates. Their efforts often target state legislatures and Congress, shaping the legal landscape to favor the expansion and profitability of the PIC.
+## Checking Out
 
 Humans have proposed a number of reforms:
 

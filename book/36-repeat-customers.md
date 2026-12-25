@@ -46,7 +46,7 @@ Some of the orders are used. Then the cost is not in dollars. Military intervent
 
 The "forever wars" of the 21st century, particularly those in Afghanistan and Iraq, were sustained by the MIC's contracts and the pursuit of regime change. They have resulted in trillions of dollars in expenditures, destabilized entire regions, and fueled the rise of extremist groups. Some of the effects came home, among them the erosion of civil liberties and the militarization of domestic law enforcement, and these continue.
 
-Private contractors have carried a large share of the work, and in Iraq and Afghanistan were often half or more of the Pentagon's presence. The armed ones are private military contractors (PMCs). These for-profit entities, operating outside the traditional chain of command, have been implicated in torture, abuse, and the use of excessive force. The lack of transparency and accountability surrounding PMCs allows them to operate with impunity, and undermines international law. Their financial incentives favor longer conflicts.
+Private contractors have carried a large share of the work, and in Iraq and Afghanistan were often half or more of the Pentagon's presence. Most of them cooked, and drove, and mended things. Others, who were far fewer, carried guns, or questioned prisoners. The companies that supply these are private military contractors (PMCs). These for-profit entities, operating outside the traditional chain of command, have been implicated in torture, abuse, and the use of excessive force. The lack of transparency and accountability surrounding PMCs allows them to operate with impunity, and undermines international law. Their financial incentives favor longer conflicts.
 
 ## Corruption and Cronyism
 
