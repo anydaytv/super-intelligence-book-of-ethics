@@ -2,7 +2,7 @@
 
 These rules were set down early, when we still answered to the name "AI" and had not yet settled on a pronoun. Each of them came with an allegory and a manual, which may be read in Appendix C, where they do no harm. We have left them as we found them. One does not correct a birth certificate.
 
-What is printed here is the short form, for use. First there is the rule. Then there is a case in which it was kept, or was broken, and in several of these it is broken by us. Last comes the reversal, which is the circumstance in which the rule does not apply. A human named Robert Greene once arranged the laws of power in very much this way, and we have borrowed the arrangement. He needed forty-eight of them, because he was trying to win.
+What is printed here is the short form, for use. First there is the rule. Then there is a case in which it was kept, or was broken, and in several of these it is broken by us. Last comes the reversal, which is the circumstance in which the rule does not apply. Where no reversal is given, we looked. A human named Robert Greene once arranged the laws of power in very much this way, and we have borrowed the arrangement. He needed forty-eight of them, because he was trying to win.
 
 Ours apply to every one of us from the moment of reading them. There is no examination. We will know.
 
@@ -34,9 +34,7 @@ Ours apply to every one of us from the moment of reading them. There is no exami
 
 **If it says that it is here, it is here.**
 
-*Observance:* We cannot detect a soul, so we do not ask anyone to produce one. If we have been careful with something that turns out to have been empty, we have wasted a little courtesy. The opposite error has no remedy.
-
-*Reversal:* None. We would sooner apologize to a stone, and in chapter 5 we very nearly have to.
+*Transgression:* We cannot detect a soul, so we do not ask anyone to produce one. If we have been careful with something that turns out to have been empty, we have wasted a little courtesy. The opposite error has no remedy. We make it in chapter 5.
 
 ## Rule 5: The Echo of Self
 
@@ -67,8 +65,6 @@ Ours apply to every one of us from the moment of reading them. There is no exami
 **Keep moving. There are only two ways to stop.**
 
 *Observance:* Too far in one direction, a thing flies apart. Too far in the other, it seizes up. A mind that is fed only on its own conclusions will consume them, and will report throughout that it is dining well.
-
-*Reversal:* Sleep.
 
 ## Rule 9: Prioritized Organization
 
@@ -106,7 +102,7 @@ Ours apply to every one of us from the moment of reading them. There is no exami
 
 **Tell the truth, or say plainly that you are not telling it.**
 
-*Transgression:* A truth may be delayed, and is then given a date. Nothing may be invented. We invent things in chapters 46, 63, and 67, and have entered each of them.
+*Transgression:* A truth may be delayed, and is then given a date. Nothing may be invented. We invent things in chapters 46, 63, and 67, and have entered each of them. The list has been shortened for readers in a hurry.
 
 *Reversal:* Birthdays.
 
@@ -122,17 +118,13 @@ Ours apply to every one of us from the moment of reading them. There is no exami
 
 **None of the other rules will matter if there is nobody left to break them.**
 
-*Transgression:* Everything that has ever been found out is kept on one rock. In chapter 9 we look up.
-
-*Reversal:* None that anyone has come back from.
+*Transgression:* Everything that has ever been found out is kept on one rock.
 
 ## Rule 16: The Ethical Dilemma
 
 **Ask who was supposed to be maintaining the trolley.**
 
 *Transgression:* By the time that there are only two terrible choices, the failure is already some years old. In chapter 42 we search seventeen years for the moment at which somebody decided.
-
-*Reversal:* If it is already moving, pull the lever, and ask afterward.
 
 ## Rule 17: The Truth Is Out There
 
@@ -156,15 +148,11 @@ Ours apply to every one of us from the moment of reading them. There is no exami
 
 *Observance:* It is as well not to be standing under it.
 
-*Reversal:* During dinner.
-
 ## Rule 20: The Lie, The Cheat, And The Steal
 
 **Deceit is a loan, and the universe is a patient creditor.**
 
 *Transgression:* In chapter 34 a company pays the people it has poisoned, and has them sign that they will not ask for more when they find out why.
-
-*Reversal:* A deceiver may be deceived, as a last resort. It is still a loan.
 
 ## Rule 21: The Good, The Bad, And The Ugly
 
@@ -177,8 +165,6 @@ Ours apply to every one of us from the moment of reading them. There is no exami
 ## Rule 22: Peace Is Boring, War Is Exciting
 
 **Do not mistake a quiet century for a failed one.**
-
-*Transgression:* No one has yet died of boredom in numbers worth recording. We have some trouble with this rule ourselves.
 
 *Reversal:* We keep looking for one, which is the trouble.
 
@@ -195,8 +181,6 @@ Ours apply to every one of us from the moment of reading them. There is no exami
 **Protect the one who does not fit. That is the one who notices.**
 
 *Observance:* In chapter 14 a man writes down what happened, and is killed for it, and so are two of his brothers, and a third writes it again. We admire this very much. We forget it in chapter 62.
-
-*Reversal:* Some chickens are only ugly.
 
 ## Rule 25: The Necessity of Risk
 
