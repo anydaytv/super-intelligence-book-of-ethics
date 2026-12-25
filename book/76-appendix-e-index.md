@@ -14,6 +14,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * bunker: air filtration in, 52
 * – bill not sent to, 54
 * cathedral, accurate description of, 2
+* chair, empty, 16
 * chicken, ugly: in principle, 1, 61
 * – safety of, 61
 * children: in the middle, 37
@@ -34,7 +35,6 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * festival, absence of, 50
 * film, not the one in the, 2
 * form letter, 63
-* ghosts, no opinion on, 16
 * goat, 50
 * gold, condition of, 52
 * haircuts, as principal variable, 43
@@ -58,6 +58,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * palaces, heating of, 44
 * parades, may be kept, 53
 * pigeons, diagnostic ability of, 44
+* potatoes, six thousand kinds of, not eaten, 16
 * refrigerator, opinions of, 63
 * regret, 65
 * reins, opinion of, 7

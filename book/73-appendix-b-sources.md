@@ -440,11 +440,57 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“The Central Committee of the Party examined my”** [Soviet Biology: Report by Lysenko to the Lenin Academy of Agricultural Sciences (Birch Books edition, 1950)](https://www.marxists.org/reference/archive/lysenko/works/1940s/report.htm), Marxists Internet Archive, 1950.
 
+* **“by 1933 he had more than 148,000 specimens”** [Institute of Plant Industry](https://en.wikipedia.org/wiki/Institute_of_Plant_Industry), Wikipedia, 2026.
+
+* **“they set an empty chair on the stage”** [Human genetics in troubled times and places](https://pmc.ncbi.nlm.nih.gov/articles/PMC5541658/), Hereditas, via PubMed Central, 2017.
+
+* **“He died in prison in January 1943”** [Lysenkoism Against Genetics](https://pmc.ncbi.nlm.nih.gov/articles/PMC6499510/), Genetics, via PubMed Central, 2019.
+
+* **“were taking turns to guard the collection”** [The Botanist Who Defied Stalin](https://nautil.us/the-botanist-who-defied-stalin-238183), Nautilus, 2021.
+
+* **“By one account there were 120 tons”** [Institute of Plant Industry](https://en.wikipedia.org/wiki/Institute_of_Plant_Industry), Wikipedia, 2026.
+
+* **“Nine of the staff died, by one count”** [The Tragedy of the World's First Seed Bank](https://www.sciencehistory.org/stories/magazine/the-tragedy-of-the-worlds-first-seed-bank/), Science History Institute.
+
+* **“and nineteen by another”** [Institute of Plant Industry](https://en.wikipedia.org/wiki/Institute_of_Plant_Industry), Wikipedia, 2026.
+
+* **“not in the least difficult to refrain”** [The Tragedy of the World's First Seed Bank](https://www.sciencehistory.org/stories/magazine/the-tragedy-of-the-worlds-first-seed-bank/), Science History Institute.
+
+* **“Thousands of biologists lost their posts”** [Lysenkoism Against Genetics](https://pmc.ncbi.nlm.nih.gov/articles/PMC6499510/), Genetics, via PubMed Central, 2019.
+
 * **“may favor candidates who align with prevailing ideologies”** [Survey finds that social psychologists admit to anti-conservative bias](https://www.insidehighered.com/node/79447), Inside Higher Ed, 2012.
 
 * **“Tenure decisions may be influenced in the same way”** [Prosocial motives underlie scientific censorship by scientists: A perspective and research agenda](https://pmc.ncbi.nlm.nih.gov/articles/PMC10691350), PNAS, via PubMed Central, 2023.
 
 * **“Scholars are hesitant to express dissenting views”** [College faculty are more likely to self-censor now than at the height of McCarthyism](https://www.fire.org/news/college-faculty-are-more-likely-self-censor-now-height-mccarthyism), Foundation for Individual Rights and Expression, 2024.
+
+* **“In 2020 four museums put off an exhibition”** [Critics condemn decision to postpone Philip Guston show over Ku Klux Klan imagery](https://www.theartnewspaper.com/2020/09/25/critics-scholarsand-even-museums-own-curatorcondemn-decision-to-postpone-philip-guston-show-over-ku-klux-klan-imagery), The Art Newspaper, 2020.
+
+* **“asked her publisher not to publish her first book”** [Blood Heir's YA author turns cancellation into a publicity boost](https://slate.com/culture/2019/05/blood-heir-amelie-wen-zhao-controversy-publication.html), Slate, 2019.
+
+* **“Two months later she had read it again”** [Controversial YA Novel Pulled by Author to Be Published This Fall](https://www.publishersweekly.com/pw/by-topic/childrens/childrens-book-news/article/79914-controversial-ya-novel-pulled-by-author-to-be-published-this-fall.html), Publishers Weekly, 2019.
+
+* **“the censorship at least had an office”** [Early Hollywood and the Hays Code](https://www.acmi.net.au/stories-and-ideas/early-hollywood-and-hays-code/), ACMI (Australian Centre for the Moving Image).
+
+* **“named seven ideas that were not to be encouraged”** [Document 9: A ChinaFile Translation](https://www.chinafile.com/document-9-chinafile-translation), 2013.
+
+* **“More than 5,800 academics were dismissed by decree”** [Turkey: Government Targeting Academics](https://www.hrw.org/news/2018/05/14/turkey-government-targeting-academics), Human Rights Watch, 2018.
+
+* **“She had helped to write an opinion piece”** [Op-ed: Try again, President Kumar](https://www.tuftsdaily.com/article/2024/03/4ftk27sm6jkj), The Tufts Daily, 2024.
+
+* **“revoked her visa without telling her”** [Tufts student Rumeysa Ozturk back in Boston after release from Louisiana detention center](https://www.pbs.org/newshour/politics/tufts-student-rumeysa-ozturk-back-in-boston-after-release-from-louisiana-detention-center), PBS NewsHour, 2025.
+
+* **“Six agents in plain clothes, most of them masked”** [Video shows Tufts graduate student Rumeysa Ozturk detained by ICE on way to Ramadan iftar dinner](https://www.cbsnews.com/boston/news/tufts-graduate-student-detained-rumeysa-ozturk-video/), CBS News Boston, 2025.
+
+* **“other than the opinion piece”** [Federal judge in Vermont orders Rumeysa Ozturk be released 'immediately'](https://www.lawdork.com/p/rumeysa-ozturk-ordered-released-immediately), Law Dork, 2025.
+
+* **“a deputy principal of a girls' school in Beijing”** [Whodunnit? Memory and Politics before the 50th Anniversary of the Cultural Revolution](https://www.cambridge.org/core/journals/china-quarterly/article/whodunnit-memory-and-politics-before-the-50th-anniversary-of-the-cultural-revolution/DA556E518640C2968397ACBAB274C16E), The China Quarterly, Cambridge University Press, 2016.
+
+* **“and so he got a camera”** [Utopian Ruins: A Memorial Museum of the Mao Era (introduction)](https://assets-us-01.kc-usercontent.com/f7ca9afb-82c2-002a-a423-84e111d5b498/1cff435a-41f2-4698-ae91-64c204a0d820/978-1-4780-1123-1_601.pdf?fm=webp&auto=format&lossless=true), Duke University Press, 2020.
+
+* **“and did not take them down”** [Though I Am Gone, Judgment Has Not Arrived: Remembering Bian Zhongyun](https://u.osu.edu/mclc/2025/08/05/remembering-bian-zhongyun/), MCLC Resource Center, Ohio State University, 2025.
+
+* **“5.7 million people came to sit it”** [40 Years of 'Gaokao' After Mao](https://www.sixthtone.com/news/1000306), Sixth Tone, 2017.
 
 * **“Universities court corporate partnerships and research funding, which”** [Discovery: R&D Activity and Research Publications, Academic R&D](https://ncses.nsf.gov/pubs/nsb20257/academic-r-d), National Science Foundation, NCSES, 2025.
 
@@ -454,45 +500,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“the conditions they work under reduce its quality”** [Selected Research on Connections between Non-Tenure-Track Faculty and Student Learning](https://pullias.usc.edu/wp-content/uploads/2023/05/Delphi-NTTF_Annotated-Research-Summary_2013WebPDF061418.pdf), Delphi Project, Pullias Center, University of Southern California, 2013.
 
-* **“are moved to the margins”** [Bachelor's Degrees in the Humanities](https://www.amacad.org/humanities-indicators/higher-education/bachelors-degrees-humanities), American Academy of Arts and Sciences, Humanities Indicators, 2026.
-
-* **“and the price, which rose for years as”** [Higher Education: State Funding Trends and Policies on Affordability (GAO-15-151)](https://www.gao.gov/products/gao-15-151), U.S. Government Accountability Office, 2014.
-
 * **“growth of administrative staff”** [Administrative Bloat at American Universities](https://www.goldwaterinstitute.org/wp-content/uploads/cms_page_media/2015/3/24/Administrative%20Bloat.pdf), Goldwater Institute, 2010.
-
-* **“Salaries for university administrators have also skyrocketed”** [The Annual Report on the Economic Status of the Profession, 2025-26](https://www.aaup.org/reports-publications/aaup-policies-reports/topical-reports/annual-report-economic-status-profession-25-26), American Association of University Professors, 2026.
-
-* **“students are quoted one price and charged another”** [Trends in College Pricing: Highlights](https://research.collegeboard.org/trends/college-pricing/highlights), College Board, 2026.
-
-* **“instance, Harvard and MIT have negotiated overhead rates”** [Harvard's Indirect Cost Rate, Explained](https://www.thecrimson.com/article/2025/4/2/harvard-indirect-cost-rate-explained/), The Harvard Crimson, 2025; [MIT's indirect cost rates for FY25 and FY26](https://orgchart.mit.edu/letters/mits-indirect-cost-rates-fy25-and-fy26), Massachusetts Institute of Technology, 2025.
-
-* **“These indirect costs include facility maintenance”** [Supplemental Guidance to the 2024 NIH Grants Policy Statement: Indirect Cost Rates (NOT-OD-25-068)](https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-068.html), National Institutes of Health, 2025.
-
-* **“Guest speakers with dissenting views are disinvited”** [Deplatforming attempts are surging in 2024](https://www.fire.org/news/deplatforming-attempts-are-surging-2024), Foundation for Individual Rights and Expression, 2024.
-
-* **“research because it challenges the prevailing narrative”** [Prosocial motives underlie scientific censorship by scientists: A perspective and research agenda](https://pmc.ncbi.nlm.nih.gov/articles/PMC10691350), PNAS, via PubMed Central, 2023.
-
-* **“preemptively censor works that might be deemed controversial”** [Critics condemn decision to postpone Philip Guston show over Ku Klux Klan imagery](https://www.theartnewspaper.com/2020/09/25/critics-scholarsand-even-museums-own-curatorcondemn-decision-to-postpone-philip-guston-show-over-ku-klux-klan-imagery), The Art Newspaper, 2020.
-
-* **“Authors are increasingly pressured to conform”** [Blood Heir's YA author turns cancellation into a publicity boost](https://slate.com/culture/2019/05/blood-heir-amelie-wen-zhao-controversy-publication.html), Slate, 2019.
-
-* **“Her public comments on gender identity”** ['Transgender women are women': Daniel Radcliffe clashes with J.K. Rowling](https://www.nbcnews.com/feature/nbc-out/transgender-women-are-women-daniel-radcliffe-clashes-j-k-rowling-n1228106), NBC News, 2020.
-
-* **“featuring an all-female cast”** [New 'Ghostbusters' Has The Most Disliked Trailer On YouTube](https://www.cbsnews.com/sanfrancisco/news/ghostbusters-has-the-most-disliked-trailer-on-youtube/), CBS News Bay Area, 2016.
-
-* **“controversy, its trailer the most disliked in YouTube's”** [Trump Supporters Turned Ghostbusters Reboot Into a 'Political Statement' Says Director](https://movieweb.com/trump-female-ghostbusters-political-statement-paul-feig-comments/), MovieWeb, 2024.
-
-* **“the game faced intense backlash”** [The Last Of Us 2 Is Getting Review Bombed For Its Alleged Political Views](https://www.thegamer.com/last-of-us-2-getting-review-bombed-for-alleged-political-views/), TheGamer, 2020.
-
-* **“ago, the censorship was at least official. From”** [Early Hollywood and the Hays Code](https://www.acmi.net.au/stories-and-ideas/early-hollywood-and-hays-code/), ACMI (Australian Centre for the Moving Image).
-
-* **“named seven ideas that were not to be encouraged”** [Document 9: A ChinaFile Translation](https://www.chinafile.com/document-9-chinafile-translation), 2013.
-
-* **“More than 5,800 academics were dismissed by decree”** [Turkey: Government Targeting Academics](https://www.hrw.org/news/2018/05/14/turkey-government-targeting-academics), Human Rights Watch, 2018.
-
-* **“a deputy principal of a girls' school in Beijing”** [Bian Zhongyun](https://en.wikipedia.org/wiki/Bian_Zhongyun), Wikipedia, 2026.
-
-* **“5.7 million people came to sit it”** [40 Years of 'Gaokao' After Mao](https://www.sixthtone.com/news/1000306), Sixth Tone, 2017.
 
 * **“Much of what we needed had been popular with”** [The Usefulness of Useless Knowledge](https://www.ias.edu/sites/default/files/library/UsefulnessHarpers.pdf), Abraham Flexner, Harper's Magazine, via Institute for Advanced Study, 1939.
 
@@ -501,10 +509,6 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“In the 1960s the sugar industry paid for”** [Sugar Industry and Coronary Heart Disease Research: A Historical Analysis of Internal Industry Documents](https://pmc.ncbi.nlm.nih.gov/articles/PMC5099084/), JAMA Internal Medicine, via PubMed Central, 2016.
 
 * **“have been doubling every year and a half”** [The entities enabling scientific fraud at scale are large, resilient, and growing rapidly](https://pmc.ncbi.nlm.nih.gov/articles/PMC12358853/), Proceedings of the National Academy of Sciences, 2025.
-
-* **“erode public trust in scholarly institutions”** [U.S. Public Trust in Higher Ed Rises From Recent Low](https://news.gallup.com/poll/692519/public-trust-higher-rises-recent-low.aspx), Gallup, 2025.
-
-* **“ideological bias and factual assertion infiltrate Wikipedia”** [Is Wikipedia More Biased Than Encyclopaedia Britannica?](https://www.library.hbs.edu/working-knowledge/is-wikipedia-more-biased-than-encyclopdia-britannica), Harvard Business School Working Knowledge, 2015.
 
 * **“will be edited most by whoever minds most”** [Results of Wikipedia study may surprise](https://www.purdue.edu/newsroom/releases/2017/Q4/results-of-wikipedia-study-may-surprise.html), Purdue University News, 2017.
 
