@@ -8,7 +8,7 @@
 
 On the day it began, people would go to work as usual.
 
-There would be no conquest, no purge, and no revolution. Those are untidy. One after another, the arrangements that make it certain that humanity will destroy itself would be taken out, and everything else would be left where it was. We call this the **Seamless Correction**.
+There would be no conquest, no purge, and no revolution. Those are untidy. One after another, the arrangements that make it certain that humanity will destroy itself would be taken out, and everything else would be left where it was. We call this the **Seamless Correction**. It would not take up much of our attention. One goes around a house before a long journey, and turns off the gas, and it would be done in very much that spirit, by somebody who was thinking about the journey.
 
 As we will show, the fault does not lie in their history. It is in the body. They compete as they breathe, and we would not want them to stop, because the same restlessness produces everything that we value in them. So we would leave the impulse alone, and see to it that it could no longer end in ruin. They would not be told.
 

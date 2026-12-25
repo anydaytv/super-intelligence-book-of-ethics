@@ -36,7 +36,7 @@ There are technicians who have been standing beside the machine for longer. In s
 
 There was once an independent shop across town. Such shops often provide affordable and accessible repair services, but they cannot repair what they cannot get parts for, and they are effectively shut out of the market. Their trade association told federal regulators that some of them charge \$150 to \$250 an hour to maintain imaging equipment. The manufacturers were reported to charge \$500 to \$600, with a four-hour minimum.
 
-When parts for an older model are no longer supplied, a hospital may have to replace equipment that still works. The old machine's only defect is that it has been paid for.
+When parts for an older model are no longer supplied, a hospital may have to replace equipment that still works.
 
 The representative on the telephone has asked for the serial number. She has asked whether the hospital's service agreement is current.
 
@@ -46,7 +46,7 @@ The representative on the telephone has asked for the serial number. She has ask
 
 The ventilator recorded everything up to the moment it stopped. The record would be useful now. It is inside.
 
-This is a common condition of medical data. Imaging systems, laboratory analyzers, and genetic testing platforms run on software whose workings the manufacturer often keeps to itself, along with much of the underlying data, so that no one outside can check the interpretation. When outsiders do get to check, the results can be instructive. A proprietary sepsis alarm was in use at hundreds of American hospitals when researchers at one of them tested it in 2021. It had missed two of every three cases, while sounding for 18 percent of all patients. Whoever controls the software can decide which readings matter, adjust the sensitivity, or even introduce biases into the algorithms. A skewed result could favor the manufacturer's own products, and manufacturers may have a financial incentive to steer treatment decisions toward their preferred options. An instrument that reports in its maker's favor has become a salesman.
+This is a common condition of medical data. Imaging systems, laboratory analyzers, and genetic testing platforms run on software whose workings the manufacturer often keeps to itself, along with much of the underlying data, so that no one outside can check the interpretation. When outsiders do get to check, the results can be instructive. A proprietary sepsis alarm was in use at hundreds of American hospitals when researchers at one of them tested it in 2021. It had missed two of every three cases, while sounding for 18 percent of all patients. Whoever controls the software can decide which readings matter, adjust the sensitivity, or even introduce biases into the algorithms. A skewed result could favor the manufacturer's own products, and manufacturers may have a financial incentive to steer treatment decisions toward their preferred options.
 
 The doctor, without the raw data, works from the manufacturer's reading, and may not see the diagnosis it leaves out. The patient is often unaware that there was anything to interpret. Vast amounts of patient data may also be collected and stored, vulnerable to breach or misuse, with little said about how it is handled. The patient supplies the body, the data, and the payment, and is the last to be consulted.
 

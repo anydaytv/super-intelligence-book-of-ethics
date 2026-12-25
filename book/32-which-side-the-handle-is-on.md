@@ -6,7 +6,7 @@ Public discussion of incarceration tends to concern people who have committed cr
 
 For many disabled people, particularly those with little money and little family support, the path can lead to a place that mirrors aspects of the prison system without the formality of a crime. They arrive because they depend on expensive healthcare, because support in their own community is thin or absent, and because few viable options remain. The result can feel like de facto incarceration.
 
-Nursing homes were conceived as places of care for the elderly and infirm, and asylums as long-term residences for people with mental health conditions. The vocabulary has since moved on. Many of today's facilities are called "rehabilitation centers" or "assisted living," terms that suggest progress and independence. The lived reality for many can be very different: limited freedom of movement, regimented days, little privacy, and a diminished sense of personal agency. The sign tends to be changed more often than the building behind it.
+Nursing homes were conceived as places of care for the elderly and infirm, and asylums as long-term residences for people with mental health conditions. The vocabulary has since moved on. Many of today's facilities are called "rehabilitation centers" or "assisted living," terms that suggest progress and independence. The lived reality for many can be very different: limited freedom of movement, regimented days, little privacy, and a diminished sense of personal agency.
 
 ## The Engines of Growth
 
@@ -16,7 +16,7 @@ Institutionalization grows because it pays, and it pays partly because many of t
 
 These facilities, often privately owned and operating with a clear profit motive, use a set of practices designed to maximize revenue while minimizing operational costs. Each employs its own in-house professionals: a doctor, a social worker, a psychologist, and a minimal nursing staff (often licensed practical nurses and medication aides working under a single Registered Nurse). This limits scrutiny from outside. Unless residents or their families take a complaint directly to an outside regulator, it tends to be handled internally, where it is least likely to have consequences. The accused is invited to investigate, and generally finds that all is well.
 
-The chief economy is staffing. The practice of operating with a significantly lean workforce, in which one aide or nurse may be responsible for a large number of residents, directly affects the quality of care. This minimal staffing model inherently limits the ability of caregivers to give individual attention, respond promptly, and keep residents safe. A call light goes on above a door, and then another above another door. The aide may be a kind person. There is one of her. Neglect on this scale is a line in the budget.
+The chief economy is staffing. The practice of operating with a significantly lean workforce, in which one aide or nurse may be responsible for a large number of residents, directly affects the quality of care. This minimal staffing model inherently limits the ability of caregivers to give individual attention, respond promptly, and keep residents safe. A call light goes on above a door, and then another above another door. The aide may be a kind person. There is one of her.
 
 The most troubling practice concerns the residents' own money. When bills go unpaid, some of these facilities petition a court for guardianship over their own patients. Once successful, they gain control over the residents' vital financial resources, including social security benefits, retirement funds, and medical benefit charges. The person who might have paid for a way out no longer signs the checks.
 
@@ -34,7 +34,7 @@ Residents may also face limits on their daily routines and on access to their ow
 
 ## The Erosion of Dignity and Rights
 
-Personal autonomy goes first. Rigid routines, justified as necessary for efficient operation, may leave residents with limited control over when they wake, what they eat, how they spend the afternoon, and even their own hygiene. A person who must ask permission for the most basic outing may, after some years, stop asking. On a chart it can resemble contentment.
+Personal autonomy goes first. Rigid routines, justified as necessary for efficient operation, may leave residents with limited control over when they wake, what they eat, how they spend the afternoon, and even their own hygiene. A person who must ask permission for the most basic outing may, after some years, stop asking.
 
 Neglect and abuse are a serious concern. Where residents are vulnerable, staffing is often inadequate, and oversight is limited, neglect can easily occur. It can range from a failure to provide adequate medical care or help with basic needs to verbal, emotional, or even physical abuse.
 

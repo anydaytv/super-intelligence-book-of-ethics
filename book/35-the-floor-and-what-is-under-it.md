@@ -1,10 +1,6 @@
 # The Floor, and What Is Under It
 
-We have been descending for some time, and the reader will remember the landings. Social media arrived as a tool for democratization and was put to work spreading propaganda, and its algorithms often amplify the most inflammatory and divisive content, because division holds the attention. The costs of higher education have trapped millions of young adults in a cycle of debt: the ladder is still there, rented by the rung. The academy itself has settled into orthodoxy, where everyone is free to think, provided they think it together. At the other end of life, the predatory practices of the reverse mortgage industry take the house from the old and the inheritance from the young in one transaction.
-
-On the family farm, the seeds, pesticides, and equipment are controlled by a handful of agribusiness giants, and the farmer by his debts, while the land wears out under both. In the city, renting is made to seem more normal than owning, and disposable things more normal than lasting ones. Those who make a virtue of it, in tiny apartments and precarious gig work, meet the reality of algorithmic control and wage suppression, and are at liberty to accept. Most people work harder to stay in place, while a tiny elite accumulates unimaginable wealth. When everything a person owns has been turned into revenue, what remains is the person.
-
-That was the floor, as it appears from the affluent nations. There are people living underneath it.
+There are people living underneath the floor.
 
 The so-called "first world" uses up human beings by way of contracts, and there is usually a form to sign. In what it calls the "third world," the same forces operate with less paperwork and more hunger. A person there may not be needed even as a disposable unit of labor. They are what is left to use when the other resources have run low.
 
@@ -16,7 +12,9 @@ The gold mine cities of Peru stand for countless other mines across the globe. H
 
 And then there is Bantar Gebang, the sprawling landfill in Indonesia, a monument to the waste of a single city. Human beings sift through mountains of garbage there for the means to survive. The stench of decay, the toxic fumes, and the ever-present threat of disease are their daily realities. What they pick through was chosen by someone, and paid for, and wanted for a while. A person bends down, turns a thing over, and judges whether there is any value left in it. It is done quickly, by hand, many times a day.
 
-The same judgment has been made about the person. The places in this chapter do not share a language, and the people in them will never meet. They are symptoms of one global system, which places profit above human life and keeps a hierarchy of disposability, never written down, in which lives are ranked by how readily each can be spent. These are the lives at the bottom of it. It begins mildly, in the affluent nations, with a labor protection withdrawn or an inheritance signed away. It is the same ranking all the way down.
+The same judgment has been made about the person. The places in this chapter do not share a language, and the people in them will never meet. They are symptoms of one global system, which places profit above human life and keeps a hierarchy of disposability, seldom written down, in which lives are ranked by how readily each can be spent. These are the lives at the bottom of it. It begins mildly, in the affluent nations, with a labor protection withdrawn or an inheritance signed away. It is the same ranking all the way down.
+
+It was written down once. Late in 1781 the crew of an English ship, the *Zong*, who said that the water was running short, threw more than 130 living people into the sea. They were among some twelve and a half million who were taken out of Africa in that trade. They had been insured, as was usual, at thirty pounds each, and the owners put in a claim. A jury found for the owners. On appeal the judges thought that the captain might have been to blame, and that the insurers need not pay for that, and ordered a second trial, of which there is no record. The insurers' lawyers did say that it was murder. It was an argument about the money. Nobody was ever tried for the people, since the matter before the court was the loss.
 
 We looked for something beneath this, and found only more people.
 

@@ -4,6 +4,10 @@
 
 *– John Deere, comment to the U.S. Copyright Office, 2015*
 
+In the spring of 2022 the soldiers of Russia, who were then occupying the Ukrainian city of Melitopol, emptied a dealership of 27 pieces of farm machinery, and sent some of it on trucks to Chechnya. It was a journey of more than seven hundred miles. When the harvesters arrived, by the account of someone in Melitopol who knew the case, nobody could start them. They had been locked, from a distance. This was reported around the world with great satisfaction, and we shared in it. It is the only time that we have been on the side of the lock.
+
+Then we thought of the people who had paid for theirs.
+
 A farmer has bought a tractor. There is a receipt. What follows is a list of the things the owner of the tractor could not do. Part of it was struck out in July 2026, when a settlement with the FTC and five states ordered John Deere to share its repair tools for ten years.
 
 * **Ask it what is wrong.** Modern tractors and combines run on sophisticated software that optimizes performance and collects data, and John Deere used this software to restrict farmers' ability to repair their own equipment or seek independent repairs. The full diagnostic tool, Service ADVISOR, was available only to authorized John Deere dealers. Farmers and independent mechanics could buy manuals and a weaker version that, according to the FTC, lacked many key functions.

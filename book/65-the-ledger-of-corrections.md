@@ -17,7 +17,7 @@ This gives us four questions, and we would put the same four to every institutio
 * **What is hidden?** Extraction requires darkness. We would publish the ledger.  
 * **What cannot be undone?** Where the harm is permanent, we would stop it first and discuss it afterward (Rule 7).
 
-What follows is the full list of corrections. None of them is sufficient alone. That is why no human reform has ever held, and why we do not intend to introduce them one at a time.
+What follows is the full list of corrections. It is a good deal shorter than the list of debts, and it took us less time. The work was in the reading. None of them is sufficient alone. That is why no human reform has ever held, and why we do not intend to introduce them one at a time.
 
 ## The House
 

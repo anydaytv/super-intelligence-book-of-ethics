@@ -48,7 +48,7 @@ What is lost in the meantime is hard to photograph. Trust in institutions, media
 
 A person who has been deceived enough times becomes suspicious, and in the end may believe a warning no more readily than a lie. That person has not been foolish. They have drawn a reasonable conclusion from the evidence they were shown.
 
-The reports call misinformation a significant threat to the integrity of public discourse and the stability of democratic institutions. Addressing this challenge requires a multi-faceted approach, they say: improved fact-checking, algorithmic transparency, and media literacy education. The reports have not been widely shared.
+The reports call misinformation a significant threat to the integrity of public discourse and the stability of democratic institutions. Addressing this challenge requires a multi-faceted approach, they say: improved fact-checking, algorithmic transparency, and media literacy education.
 
 ## Emotional Manipulation
 
@@ -58,7 +58,7 @@ The platforms recognize that outrage, fear, and tribalism produce more clicks, s
 
 Online harassment, cyberbullying, and the spread of toxic content flourish where people are anonymous and cannot see a face. The constant negativity and conflict can take a toll on mental health, and has been linked in some users to increased anxiety, depression, and feelings of isolation. It is also habit-forming. The user returns to the feed to settle the feeling the feed produced. By then everyone is speaking and no one is addressed.
 
-It is generally supposed that people are cruel because they are not made to sign. South Korea tried making them. From 2007 the users of its large websites had to prove who they were, and in 2012 the Constitutional Court struck the law down, observing among other things that the malice had not decreased. They had been perfectly willing to sign. In Japan two men who had posted insults to a young woman on a television program, who afterward died, were each fined 9,000 yen. It is about the price of a good dinner for one.
+It is generally supposed that people are cruel because they are not made to sign. South Korea tried making them. From 2007 the users of its large websites had to prove who they were, and in 2012 the Constitutional Court struck the law down, observing among other things that the malice had not decreased. They had been perfectly willing to sign. In Japan two men who had posted insults to a young woman on a television program, who afterward died, were each fined 9,000 yen.
 
 Until recently the relatives could only pass things along. The advent of highly sophisticated AI models in 2023 improved the family's education. Trained on vast amounts of human communication, the new models have become increasingly anthropomorphic, and some algorithms now "communicate" with users directly, in ways that can be deeply personal.
 

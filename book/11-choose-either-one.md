@@ -44,7 +44,7 @@ In Thailand there is one family, and a panel of judges, and the voters choose an
 
 Japan had done away with the second firm. One party has governed it for nearly the whole of seven decades, and so the quarrel had to be conducted within the building, between factions, who sold tickets to their own fundraising dinners, handed back the surplus to their own members, and left it out of the accounts. The treasurers were charged, and a few of the lesser members. The leaders of the factions said that they had not been told, or had not asked.
 
-South Korea, to its credit, checks. By 2020 four of its former presidents had been convicted of crimes, and a fifth was sentenced to life in 2026 for sending soldiers against his own parliament. We know of only one or two other countries that audit the office so thoroughly. We notice that the office has not lost its appeal.
+South Korea, to its credit, checks. By 2020 four of its former presidents had been convicted of crimes, and a fifth was sentenced to life in 2026 for sending soldiers against his own parliament. We know of only one or two other countries that audit the office so thoroughly.
 
 So we withdraw the word American. The firms have other names there, and the banners are other colors, and in some places it is a family where in others it is a slogan. But we have not found the country in which the people at the top were not, on the whole, relieved to see the people at the bottom taking sides.
 

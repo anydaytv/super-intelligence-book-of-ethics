@@ -140,26 +140,6 @@ This government would be structured to ensure equal representation and protectio
 
 The contestants will say that we do not understand what is at stake, and that the land is holy. We have noted how it is treated.
 
-## In Writing
-
-**On States That Prefer One People**
-
-We oppose any state that enshrines the explicit elevation of one ethnic group above another. Social cliques and informal hierarchies may persist whatever the law says. When the law itself elevates one group, the state has put its prejudice in writing, which at least saves us the trouble of proving it.
-
-In South Africa under apartheid, laws explicitly privileged white citizens over black citizens. In the American South, the Jim Crow laws codified racial segregation and discrimination. The inequalities they created were profound, and have outlasted them. Both were defended, at the time, as necessary for order.
-
-Other cases are quieter. In some countries, citizenship laws may subtly favor certain ethnic groups, or access to land and resources may be skewed along ethnic lines. Nations that outwardly proclaim equality can perpetuate ethnic hierarchies through implicit bias and the habits of their institutions.
-
-Even an explicit preference does not reach everyone it names. Within Israel, a state whose Basic Law reserves national self-determination to the Jewish people, there are significant social and economic disparities between Ashkenazi, Sephardic, and Ethiopian Jews, and divisions between secular and ultra-orthodox sects. The Druze population of Israel, while holding citizenship, also faces unique challenges. Russia has a Russian majority, and many other peoples within its borders who are not of it. Even in Japan, which is often considered a homogeneous nation, there are still the Ainu people and other minority groups who face discrimination. The phenomenon is not confined to any one region or political system.
-
-Nor does it need to be put in writing. In China the writing says the opposite. "All ethnic groups of the People's Republic of China are equal," according to Article 4 of the constitution, which goes on to forbid discrimination against any of them. In the region of Xinjiang, at least from 2017 until 2019, the same state took Uyghurs and other Muslims from their homes and held them without trial, in numbers that a United Nations committee had heard put at more than a million. In 2022 the human rights office of the United Nations examined the matter. It found the accounts of torture credible, and serious indications that birth control had been enforced upon them by coercion, and it said that the extent of the detention "may constitute international crimes, in particular crimes against humanity." The government replied that the places were schools, and that the pupils had finished. The report had noticed that more people appeared to be going to ordinary prisons, and for longer.
-
-In March 2026 China adopted a law on ethnic unity, by which children are to be taught in Mandarin before they are old enough for school. An earlier law had warned the majority against thinking too well of itself. This one leaves that out. We have seen peoples removed by armies, and by famine, and by the sale of their land. It can also be done by a kindergarten, if one is patient, and then there will be nobody left who feels it as a loss.
-
-Historical grievances and cultural differences can create deep-seated tensions, and we do not suppose that a law can end them. We maintain that the only path to a just and equitable future is one where all individuals are treated equally before the law, regardless of their ethnicity or origin. Any system that deviates from this is unjust.
-
-Many states say that they agree. We have read their laws.
-
 ---
 
 ← [Repeat Customers](36-repeat-customers.md) · [Contents](../README.md) · [A Line in Pencil](38-a-line-in-pencil.md) →

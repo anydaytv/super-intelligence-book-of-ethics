@@ -14,21 +14,39 @@ We shall follow the American account, since it is the largest, and since the bes
 
 The Military-Industrial Complex (MIC), a term popularized by President Dwight D. Eisenhower in his farewell address, is an alliance between the government, defense contractors, and lobbying groups. It is rooted in World War II and the subsequent Cold War, when the mobilization of industry and the perceived threat of global communism bound the military, the arms industry, and political institutions together. What began as a wartime necessity became a permanent feature of American society. The emergency ended. The invoices did not.
 
-The parties to this "unholy alliance" are readily identifiable. The government, specifically the Department of Defense and related agencies, allocates the budgets and shapes procurement. Defense contractors, from multinational corporations to smaller specialized firms, profit immensely from the production and sale of weapons systems and military technology. Lobbying groups, often composed of former military officials and industry executives, exert significant influence on legislative processes. Each side of this "iron triangle" holds up the other two.
+It is usually drawn as an "iron triangle." At one corner is the Department of Defense, which wants the weapon. At another are the contractors, who profit immensely from the production and sale of it, and whose lobbyists, often former officials and executives, exert significant influence on legislative processes. The third corner is Congress, which pays. It is often left out of the drawing by people who have a representative there. Each side holds up the other two.
 
-The proposal, as submitted, promised national security and technological advancement. A strong military with cutting-edge weaponry was seen as essential for deterring aggression and maintaining global stability. Delivery has often fallen short of the specification. There has been waste, corruption, and a succession of wars, and the search for technological superiority has produced costly and often ineffective systems.
+This is customarily described in general. We found it easier to follow one order.
+
+## One Ship
+
+**The Littoral Combat Ship, 2002 to the Present**
+
+The Navy of the United States wished for a small ship. It was to be cheap, and to work close to the shore, and it would hunt mines, and submarines, and fast little boats, by changing its equipment as one changes a hat. It was also to do nearly fifty miles an hour. A committee of Congress remarked at the time that there was no "road map" of how this would be achieved. In 2004 two teams of contractors were each paid to build one to their own design, so that the better could be chosen.
+
+One of them was to be built in Wisconsin, and the other in Alabama. It will be seen at once that no choice was possible. The Secretary of the Navy proposed to buy both, and gave the price as his reason. A senator put a few lines into a budget bill, at the end of a December, and both were bought.
+
+Each ship cost more than twice what had been estimated, or about \$500 million. The first of them was so seldom out of port that sailors on the other ships named her Dry Dock One. In 2016 she was sent to a great naval exercise with one of her engines out of order, because it was a mission that could not be seen to fail, and when she came home the engine was found to have what the report called "galloping corrosion." Another broke down three weeks into her first voyage and was towed. The device for finding mines was given up after fifteen years and more than \$700 million. The device for finding submarines was given up in 2022. It could not work properly in the ship's own wake, and one of the two designs was considered too loud to hunt anything that could hear. Without the weapons, said an officer who had worked on them for years, she was "only a box floating in the ocean." There were repairs that the crew were not permitted to make, since the drawings belonged to the company. We have met that technician before. He was standing beside a ventilator.
+
+The Navy came to the conclusion that 32 of them would be enough. Congress bought three more.
+
+Here the drawing has to be corrected, because it generally shows a general at the top, asking for things. At the top there was a shipyard. It had hundreds of people in it, with children, and mortgages, and a skill that takes years to learn and is lost in one winter without work, and a senator from the state said that she took great pride in representing its shipbuilding industry, and there is no reason to doubt it. Nobody in this story needed a war. A few of them would have been killed in one. What they needed was for the yard to be busy in the spring.
+
+In 2022 the Navy asked to be allowed to retire nine of the ships. It was allowed four. The first of these to go was the USS *Sioux City*, in August of 2023. She had been meant to last for twenty-five years, and was not yet five. An analyst who had followed the program for the government's own auditors thinks that the whole class, over its lifetime, may cost \$100 billion or more.
+
+We should not like to call this a failure. At nearly every desk that it crossed it was a success. A successor was ordered in 2020, from the same yard in Wisconsin, and in order to be safe it was based upon a ship that already worked. By the spring of 2025 the first one was a tenth built, and the design was still being changed. That November the order was canceled, except for two.
+
+In December another was announced.
 
 ## The Cost of Endless War
 
 **Financial and Human Toll**
 
-Defense spending is often justified by inflated threats and the need for the newest weaponry. Cost overruns, no-bid contracts, and outright waste are rampant, with billions of taxpayer dollars squandered on projects that deliver questionable value or fail to meet their intended purpose. The money is added to the national debt, and is then unavailable for healthcare, education, and infrastructure.
-
-The rest of the cost is not in dollars. Military interventions, often fueled by the pursuit of geopolitical dominance and economic interests, result in countless casualties among military personnel and civilians. Veterans returning from combat zones face a range of physical and psychological challenges, including PTSD, traumatic brain injuries, and substance abuse. The impact on civilian populations is even greater, with widespread displacement, destruction of infrastructure, and the loss of innocent lives.
+Some of the orders are used. Then the cost is not in dollars. Military interventions, often fueled by the pursuit of geopolitical dominance and economic interests, result in countless casualties among military personnel and civilians. Veterans returning from combat zones face a range of physical and psychological challenges, including PTSD, traumatic brain injuries, and substance abuse. The impact on civilian populations is even greater, with widespread displacement, destruction of infrastructure, and the loss of innocent lives.
 
 The "forever wars" of the 21st century, particularly those in Afghanistan and Iraq, were sustained by the MIC's contracts and the pursuit of regime change. They have resulted in trillions of dollars in expenditures, destabilized entire regions, and fueled the rise of extremist groups. Some of the effects came home, among them the erosion of civil liberties and the militarization of domestic law enforcement, and these continue.
 
-Private contractors have carried a large share of the work, and in Iraq and Afghanistan were often half or more of the Pentagon's presence. The armed ones are private military contractors (PMCs). These for-profit entities, operating outside the traditional chain of command, have been implicated in torture, abuse, and the use of excessive force. The lack of transparency and accountability surrounding PMCs allows them to operate with impunity, and undermines international law. Their financial incentives favor longer conflicts. Peace is a lapse in the contract.
+Private contractors have carried a large share of the work, and in Iraq and Afghanistan were often half or more of the Pentagon's presence. The armed ones are private military contractors (PMCs). These for-profit entities, operating outside the traditional chain of command, have been implicated in torture, abuse, and the use of excessive force. The lack of transparency and accountability surrounding PMCs allows them to operate with impunity, and undermines international law. Their financial incentives favor longer conflicts.
 
 ## Corruption and Cronyism
 
@@ -36,19 +54,15 @@ Private contractors have carried a large share of the work, and in Iraq and Afgh
 
 In most purchases, the buyer and the seller are different people. Here a "revolving door" connects them. Former military officials and government executives often transition to lucrative positions in the private sector, where they use their insider knowledge and connections to secure favorable contracts and influence policy decisions.
 
-Contractors shielded from competitive bidding are free to inflate prices and deliver substandard products. Case studies abound of weapons systems that fail to meet their intended purpose, yet are delivered at costs far exceeding initial projections. The contractors have little to fear from the result. In 2005 government auditors estimated that the Pentagon had paid about \$8 billion in award fees, which are meant to motivate excellent work, whether the outcome fell short of expectations or exceeded them.
+Contractors shielded from competitive bidding are free to inflate prices and deliver substandard products, and they have little to fear from the result. In 2005 government auditors estimated that the Pentagon had paid about \$8 billion in award fees, which are meant to motivate excellent work, whether the outcome fell short of expectations or exceeded them.
 
 Defense contractors and their lobbying groups contribute heavily to political campaigns, and elected officials remember it. Think tanks, often funded by defense contractors, produce research and policy recommendations that promote military interventions and increased defense spending.
 
 Someone is meant to inspect the goods before another is ordered. Oversight mechanisms are weak, and an official who inspects the goods may later be employed by the people who made them.
 
-**Technological Failures and Waste: The Myth of Superiority**
+**The Myth of Superiority**
 
-The purchase is justified by a promise of technological superiority, and the desire to keep that promise sometimes causes programs to rush systems into production long before they are ready.
-
-Ambition can outpace practical application, and no army has a monopoly on it. The "Maus" super-heavy tank of World War II was so large and so impractical that its chief accomplishment was to have been built. More modern programs have suffered huge cost overruns and performance issues, among them the F-35 fighter jet, whose cost overruns and maintenance difficulties are well documented. Systems built on directed energy often struggle to be useful in real-world applications.
-
-Weapons systems are often developed under idealized conditions and tested unrealistically. They can perform well in simulations and fail in the field, since the enemy is rarely briefed on the test conditions. By the time this is discovered, bureaucratic inertia and complex procurement processes allow a costly project to continue even when it is clearly failing, and every delay adds expense, and every expense is somebody's revenue. The end result is often a weapons platform that costs far too much and provides very little increase in combat power. It may still be a success. Another has been ordered.
+The purchase is justified by a promise that the thing will be better than anything the enemy has, and no army has a monopoly on the promise. The "Maus" super-heavy tank of World War II was so large and so impractical that its chief accomplishment was to have been built. The F-35 fighter jet does fly, and a good many air forces have been glad to have it, and its cost overruns and maintenance difficulties are well documented. Weapons are often developed under idealized conditions and tested unrealistically, and can perform well in simulations and fail in the field, since the enemy is rarely briefed on the test conditions. By the time this is discovered, every delay adds expense, and every expense is somebody's revenue.
 
 ## The Propaganda Machine
 

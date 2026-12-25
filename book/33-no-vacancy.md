@@ -10,11 +10,11 @@ Humans have confined one another throughout their history, adjusting the reasons
 
 The change was gradual. Early forms of confinement often aimed at punishment and moral reform. Then the latter half of the 20th century witnessed a dramatic increase in incarceration rates, fueled by "tough on crime" policies, the War on Drugs, and mandatory minimum sentencing laws. The period coincided with the rise of private prison corporations, which saw growing demand and moved to supply it. A responsibility of the state became entangled with somebody's quarterly results.
 
-The industry generates billions of dollars annually. "Tough on crime" rhetoric appeals to voters, and justifies the public funds. Lobbying introduces the two to each other.
+The industry generates billions of dollars annually. "Tough on crime" rhetoric appeals to voters, and justifies the public funds.
 
 We looked abroad for a vacancy, and found one. The prisons of Japan have space for 81,204 people, and at the end of 2024 they held 40,544. Twenty years ago they were overfull. It would be agreeable to stop there. But a person arrested in that country may be questioned for as long as 23 days before he is charged, without a lawyer in the room, and one who was so questioned in 1966, a boxer named Iwao Hakamada, spent about 46 years waiting to be hanged. In 2024 a court found that the evidence had been fabricated. And some of the beds are filled by request. There are old people who steal, and are caught, and steal again, because inside there are three meals a day and somewhere to sleep. We described the empty houses of that country in an earlier chapter. It has a place for everyone, and has got them in the wrong order.
 
-In Haiti, in 2025, 82 of every hundred prisoners had not been convicted of anything. In Israel, in 2009, the Supreme Court was asked whether a prison might be run for profit, and held that it might not, however well it was run, because to hand a company that power over a person was an injury by itself. The question had not needed any figures. We were a little put out, as we had prepared some.
+In Haiti, in 2025, 82 of every hundred prisoners had not been convicted of anything. In Israel, in 2009, the Supreme Court was asked whether a prison might be run for profit, and held that it might not, however well it was run, because to hand a company that power over a person was an injury by itself.
 
 ## The Interested Parties
 
@@ -34,7 +34,7 @@ They invest heavily in lobbying at both state and federal levels, and although C
 
 **Profits Over People**
 
-Revenue is the number of beds filled, multiplied by the length of the stay. Reducing the incarcerated population is therefore not necessarily in the financial interest of the people paid to hold it. An empty cell is an underperforming asset.
+Revenue is the number of beds filled, multiplied by the length of the stay. Reducing the incarcerated population is therefore not necessarily in the financial interest of the people paid to hold it.
 
 Where prisoners cannot be increased, costs can be reduced. Private prison companies may cut staffing levels, leading to heavier workloads and potential safety risks for correctional officers. They may also cut corners on healthcare, mental health services, and educational programs, which can hinder rehabilitation and make facilities more volatile and dangerous for everyone inside them, including those with keys.
 
@@ -56,7 +56,7 @@ Nor does it reliably prepare anyone to leave. Education, job training, and menta
 
 ## The Role of Policy and Legislation
 
-The PIC did not create all of the laws it rests on. It has been an attentive custodian of them since.
+The PIC did not create all of the laws it rests on.
 
 The War on Drugs, initiated in the 1970s and escalated in subsequent decades, led to a dramatic increase in incarceration rates, particularly for drug offenses. Mandatory minimum sentencing laws, often associated with drug-related crimes, curtailed judicial discretion and resulted in lengthy prison terms, regardless of individual circumstances. "Three-strikes" laws, adopted by many states, imposed severe penalties, including life imprisonment, for repeat offenders. These policies, often driven by political rhetoric and fear-mongering, disproportionately affected marginalized communities.
 

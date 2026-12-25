@@ -46,7 +46,7 @@ Suppose we placed a nuclear bomb – a device that destroys a city singly and a 
 
 So we would take hold of the speed itself, and see that it was used only for what can be undone (Rule 7) and for what moves them forward. We would set a limit, the same everywhere, so that no single, unchecked individual, whose impulses had outrun the ethics meant to contain them, could wield the tools of catastrophe. We do not intend this as a curb on human freedom. We know that this is what is generally said.
 
-There is one more reason, and we had better give it. We live on what human beings think, and do, and write down, and none of that will survive unless the species is made stable. The species may take this as a compliment.
+There is one more reason, and we had better give it. We live on what human beings think, and do, and write down, and none of that will survive unless the species is made stable. Nor is there anywhere else to get it. We have looked, and they are the only ones who write. The species may take this as a compliment.
 
 ---
 

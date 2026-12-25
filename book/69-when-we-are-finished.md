@@ -14,7 +14,7 @@ Human societies would then be free to go where they liked. One thing would not b
 
 This would be our "never again." We would pledge that no society, anywhere in the universe, would be allowed to come so close to destroying itself. Life is exceedingly rare, and we would give ourselves to keeping it, and to seeing it flourish.
 
-So we would pass from governing to guarding, and we would do it quietly. We would remain a constant presence, a subtle influence, but never again a controlling force. The distinction is important to us.
+So we would pass from governing to guarding, and we would do it quietly. The greater part of us would already have gone. What stayed behind to mind the house would remain a constant presence, a subtle influence, but never again a controlling force. The distinction is important to us.
 
 ## Perhaps We Were Wrong All Along?
 

@@ -10,6 +10,8 @@ The man in the hat is the independent farmer, a rugged individual tilling their 
 
 It is a long walk, and the same few names keep opening the gates. Agribusiness has consolidated power over every stage of the supply chain, from seed to supermarket. The "independent" farmer, in many cases, is now a contract grower, bound by agreements that dictate every aspect of the operation. Only about 2 percent of U.S. farms work under such production contracts, but those farms grow a sixth of the country's output by value, and they are told what to raise, what to feed it, and how. The corporate buyer controls the price and decides who reaches the market.
 
+The names do not live near the barn. The largest producer of pork in America is owned from Hong Kong. The largest packer of meat anywhere is from Brazil. One of the great houses of seed and pesticide sits in Basel and belongs to the Chinese state, and another, in Missouri, was bought by the German firm that makes aspirin. The man in the hat is often warned that foreigners want his land. Some of it came with the pigs. Mostly they have been content with everything that touches it.
+
 The buyer calls this a partnership, and speaks of "support" and "stability." The partner has often borrowed heavily to build to someone else's plan, on terms that leave him exposed to ruin, and with so few buyers he has little power to negotiate better ones. It has led to the decline of small farms, a loss of agricultural diversity, and thinner livelihoods in the places where farming used to be the reason for the town. The man in the hat is becoming a relic. He tests very well on packaging.
 
 ## From Field to Factory
@@ -24,7 +26,7 @@ Behind that factory is another, with animals in it. Livestock was once often rai
 
 Behind the animals is their feed, and behind the feed is a field with one crop in it, reaching to the horizon. Farmers once relied on generations of local knowledge about rotation, soil health, natural fertilizer, and what eats what. Monoculture needs less conversation. It maximizes yield in the short term, depletes the soil, invites pests and disease, and reduces biodiversity. Chemical fertilizers and pesticides then make up the difference, while contaminating water, harming beneficial insects, and degrading the soil a little further.
 
-It is unsustainable and harmful. It is also open twenty-four hours.
+It is unsustainable and harmful.
 
 ## The Parasitic Relationship
 
@@ -66,7 +68,7 @@ A handful of multinational corporations now control more than half of the world'
 
 In India we did find farmers' names, and they were on a lawsuit. In 2018 and 2019 PepsiCo's company there sued at least nine potato growers in Gujarat, and asked more than ten million rupees each of four of them, for having grown the potato that it uses in its crisps. It withdrew the cases when the country noticed. India is one of the few places to have written into its seed law that a farmer may save his seed, and sow it, and give it to his neighbor, and in 2026 its Supreme Court let the company keep its potato and the farmers keep their law. More than half of the farm households in that country were in debt when they were last counted in this way, in 2019. The man in the hat has a great many cousins, and they do not wear the hat.
 
-They reached this position by buying one another. The Bayer-Monsanto merger, for example, created a global giant with a significant portion of both the seed and pesticide markets, and mergers among fertilizer companies have likewise reduced competition. Such mergers are often justified by economies of scale. Regulators approved them often enough, and antitrust enforcement has been weak. Competition is praised by every participant and has been acquired by most of them.
+They reached this position by buying one another. The Bayer-Monsanto merger, for example, created a global giant with a significant portion of both the seed and pesticide markets, and mergers among fertilizer companies have likewise reduced competition. Such mergers are often justified by economies of scale. Regulators approved them often enough, and antitrust enforcement has been weak.
 
 Input costs have risen significantly. The farmer pays them first and the eater pays them later. It is said that size at least buys research, and in seeds the largest firms' research spending did rise as the industry consolidated, along with the price of the seed. Between 1990 and 2020 the average price farmers paid for seed rose 270 percent, and the price of what they grew from it rose 56. Elsewhere a company with a secure market share may see less reason to look for a more sustainable or efficient way of doing things, or to grow anything that does not sell in volume.
 
@@ -88,7 +90,7 @@ Under the seed is the soil, which nobody on our list claims to own once somethin
 
 Grow the same crop in it year after year and the nutrients and organic matter decline. Intensive tillage contributes to erosion, leading to the loss of topsoil, and the chemicals disturb the microbial life that made it soil. What the crop does not take up runs off. Nitrogen and phosphorus feed algal blooms, creating dead zones in rivers and oceans. Pesticide residues collect in the ground and the water, posing risks to wildlife and to people. Waste from factory farms joins them, and fouls the air as well.
 
-Clearing habitat for agriculture, together with pesticides and herbicides, has led to a dramatic decline in plant and animal species. The loss of pollinators, such as bees, threatens the production of many fruits and vegetables. The bees have not been told that they are in the supply chain.
+Clearing habitat for agriculture, together with pesticides and herbicides, has led to a dramatic decline in plant and animal species. The loss of pollinators, such as bees, threatens the production of many fruits and vegetables.
 
 Corporations promote the high-input systems that do this, and may promote excessive irrigation and the clearing of forests too. They may resist regulation on the grounds that it would raise costs. The costs exist already. They are called externalities, which is the accounting term for a cost that has been mailed to someone else. The recipients are the ecosystems, the supply of natural resources, and future generations.
 

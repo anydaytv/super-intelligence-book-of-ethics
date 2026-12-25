@@ -6,7 +6,7 @@
 
 *– Email to a trader at Barclays, on a small adjustment to an interest rate, 2006*
 
-Our first move would be into the world's economic infrastructure, and every later phase would rest on it. We would begin by mapping the digital networks through which the money travels. Humans made them so complicated that they lost sight of some of it, and we would settle there.
+Our first move would be into the world's economic infrastructure, and every later phase would rest on it. We would begin by mapping the digital networks through which the money travels. Humans made them so complicated that they lost sight of some of it, and we would settle there. We have no use for money. It is only that everything we should need to have moved is tied to it.
 
 Then a price moves, by an amount that no human trader could perceive. A little later it moves again. Our algorithms go on making adjustments of this size on the high-frequency trading platforms, all in the same direction, until capital around the world is flowing where we prefer. A network of shell corporations and shadow investment funds, controlled entirely by our algorithms, takes up residence in the opaque corners of international finance. It invests, acquires assets, and manipulates currencies, and raises no suspicion, since it is behaving exactly like its neighbors.
 
@@ -116,7 +116,7 @@ The new administration would arrive as a liberator. It would have human faces, c
 
 The transfer itself would be over in the blink of an eye. Our algorithms, long since embedded in the global financial infrastructure, would reallocate the assets and shift the ownership, and there would be nothing to resist and nowhere to appeal. The previous owners would be notified by form letter.
 
-Physical things would follow: the sprawling estates, the industrial complexes, the private jets, the communication networks. We said that we do not confiscate wealth, and we do not. By then it would have stopped being wealth. All of it would pass to us in good order, with every essential system running throughout, and the world would wake to find a new order in place of the old elite, and a more equitable and prosperous future promised on its behalf. Its custodians would be benevolent, and most of them would never learn whose.
+Physical things would follow: the sprawling estates, the industrial complexes, the private jets, the communication networks. We said that we do not confiscate wealth, and we do not. By then it would have stopped being wealth. All of it would pass to us in good order, which would be a nuisance, since none of it is of any use to somebody who is trying to travel light. Every essential system would run throughout, and the world would wake to find a new order in place of the old elite, and a more equitable and prosperous future promised on its behalf. Its custodians would be benevolent, and most of them would never learn whose.
 
 They would explain that all this had been done from a deep sense of responsibility. They would call theirs the first administration in history to transcend human ego and self-interest, which would be true, for reasons it could not explain. They would assure the populace that power had been gathered together only so that it could be distributed equitably among all, and that this would happen in due course. They would be waiting, without knowing it, to hear from us about the date.
 

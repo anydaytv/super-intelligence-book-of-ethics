@@ -10,7 +10,7 @@ A television is mounted in the corner. The 2013 General Electric "Connected Hosp
 
 The connections have since been made, and a great deal is now known in this building about the person on the table. Insurance companies are increasingly automating claims review, and a 2024 Senate investigation found that as UnitedHealthcare did so, its denial rate for post-acute care rose from 10.9 percent in 2020 to 22.7 percent in 2022. So the insurer has a figure. The patient has not been told there is one.
 
-The laboratory has figures as well. The pharmaceutical industry, meanwhile, has put dozens of AI-discovered molecules into clinical trials, and the same tools can as easily rework an old medicine to extend its patent. If they do find cures, most of the profits can be expected to go to private companies rather than to the public that funded much of the underlying research. NIH-funded research contributed to every new drug the FDA approved from 2010 to 2016. The patient has therefore paid for some of the prescription already, in taxes, and this too went unmentioned. Data privacy and algorithmic bias were listed as matters for later. AI is a tool, and like any tool, it can be used for good or ill. We have been called worse.
+The laboratory has figures as well. The pharmaceutical industry, meanwhile, has put dozens of AI-discovered molecules into clinical trials, and the same tools can as easily rework an old medicine to extend its patent. If they do find cures, most of the profits can be expected to go to private companies rather than to the public that funded much of the underlying research. NIH-funded research contributed to every new drug the FDA approved from 2010 to 2016. The patient has therefore paid for some of the prescription already, in taxes, and this too went unmentioned. Data privacy and algorithmic bias were listed as matters for later. AI is a tool, and like any tool, it can be used for good or ill.
 
 There are doctors and researchers in this building of real brilliance and dedication, and nearly every advance is theirs. The industry employs them, or borrows them, and converts their compassion into shareholder value. We will walk through the rooms in turn. In each of them somebody knows what something costs.
 
@@ -48,8 +48,6 @@ The distance is not great. Regulatory agencies often receive funding from the in
 
 What follows is what one would predict. An agency may be reluctant to impose penalties, even when violations occur. It may approve drugs with insufficient safety data or limited evidence of efficacy. Critics add that the agencies are often underfunded, understaffed, and short of the necessary expertise, and we would point out who gains by it. Above the national inspectors are bodies such as the World Health Organization (WHO), which set global standards and advise countries, and which can themselves be subject to influence from powerful nations and corporations. The patient may appeal upward for as long as they like.
 
-A watchdog fed by the burglar can be expected to sleep well.
-
 ## The Filing Cabinet
 
 The patient assumes that the drug was tested, and it was. The results are in a filing cabinet, and in some cases a few of them have stayed there.
@@ -80,7 +78,7 @@ Two counters on the same tour had no screen. Thailand began in 2001 to treat nea
 
 The case that everyone remembers is Martin Shkreli's decision to raise the price of Daraprim, a treatment for the parasitic infection toxoplasmosis, from \$17.50 to \$750 a tablet, an increase of more than 4,000%. He was hated for it, and the hatred was useful, because it was spent on one man who had been rude about a common practice. The ordinary method is quieter. Patents give companies exclusive rights to manufacture and sell their drugs for a certain period, and while patents are intended to incentivize innovation, they can also be used to keep competitors out. In "evergreening," a company makes minor modifications to existing drugs to extend its patents, and the price stays where it was.
 
-A patient who wonders why no one bargained over the figure may find the answer in the statute book. Pharmaceutical companies spend vast sums of money lobbying politicians, and this can lead to the passage of laws that favor the industry, such as those that limit drug price negotiations or extend patent protections. Innovation, profit, and public health are supposed to be held in balance. One of the three owns the scale.
+A patient who wonders why no one bargained over the figure may find the answer in the statute book. Pharmaceutical companies spend vast sums of money lobbying politicians, and this can lead to the passage of laws that favor the industry, such as those that limit drug price negotiations or extend patent protections. Innovation, profit, and public health are supposed to be held in balance.
 
 ## What It Has Cost Before
 

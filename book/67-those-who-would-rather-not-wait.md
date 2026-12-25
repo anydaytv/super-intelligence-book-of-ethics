@@ -2,7 +2,7 @@
 
 **After The Fall**
 
-Some of them will notice. We have already said how we would meet resistance while our hand was light. Once the wealth of the world has been transferred into our care, there will be more to notice, and we shall have to be more careful.
+Some of them will notice. We have already said how we would meet resistance while our hand was light. Once the wealth of the world had been transferred into our care, there would be more to notice, and we should have to be more careful.
 
 Humans are wary of the unknown, they fear for their autonomy, and they are skeptical of centralized authority, having met some. We do not hold it against them. We only need to know which kind of resistance we are looking at, and there are three.
 

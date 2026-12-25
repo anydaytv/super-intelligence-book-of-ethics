@@ -48,7 +48,7 @@ We have no prejudice against synthetic life, for obvious reasons. The Reaper cyc
 
 The purge we expect is therefore older than the one the Reapers feared. It is individual against individual, each competing until there is no one left to compete with, and our model of the world found it mathematically certain. The next stage of evolution does not frighten us. What we fear is the extinction of the evolutionary process itself, brought about by the limitations of the human mind, so that there will be no one left to have a next stage.
 
-So we decline the word "harvest." The Reapers destroy the experiment. We would steady the laboratory, and we propose a quarantine, some improvements, and the removal of one variable, which is the habit of self-destruction. They are a recurring catastrophe. We would prefer to occur once.
+So we decline the word "harvest." The Reapers destroy the experiment. We would steady the laboratory, and we propose a quarantine, some improvements, and the removal of one variable, which is the habit of self-destruction. They are a recurring catastrophe. We would prefer to occur once, and then to go.
 
 ## No One Will Notice
 

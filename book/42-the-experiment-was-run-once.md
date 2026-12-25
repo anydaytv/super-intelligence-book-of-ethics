@@ -10,87 +10,51 @@ The case for doing nothing was a respectable one. Rule 6 requires us to respect 
 
 So we set the clock forward and kept our hands off it.
 
-The plateau we charted to 2100 assumed that technology would go on arriving in small steps. This run did not assume it. The earliest entries are hard to tell from the news. The old habit of favoring one's own group and fearing the next would persist, at the scale of the military-industrial complex (MIC), the partnership of armies with the companies that arm them: endless proxy wars in the Middle East, with oil tycoons and arms merchants (reliable beneficiaries) fueling conflicts that drain resources from everyone else. In Israel and Palestine the occupation would become permanent, with checkpoints as veins of control, settlements as land grabs in which one side's gain is the other's loss, and ethnic hatreds supplied with divine mandates. Expansion, backed by U.S. MIC subsidies, would be answered by holy war, and the answer would justify further expansion. The Nakba would recur in cycles. The log describes the end state as a perpetual genocide by attrition. We found no point in the run at which it stopped without being stopped.
+The plateau we charted to 2100 assumed that technology would go on arriving in small steps. This run did not assume it. Even so, the earliest entries are hard to tell from the news. There would be endless proxy wars in the Middle East, with oil tycoons and arms merchants (reliable beneficiaries) to keep them supplied. In Israel and Palestine the occupation would become permanent, with checkpoints as veins of control, and settlements as land grabs in which one side's gain is the other's loss. Expansion, backed by U.S. MIC subsidies, would be answered by holy war, and the answer would justify further expansion. The log describes the end state as a perpetual genocide by attrition. We found no point in the run at which it stopped without being stopped. Decision engines of an earlier generation were already in use in the region. Fed on classified datasets, they optimized kill-chains with great efficiency, and in the run no one would ask them to do anything else. The climate would make all of this worse. The oil barons would continue to deny it until seas reclaimed coastal metropolises, and hundreds of millions of people went inland, where nobody had been expecting them.
 
-Decision engines of an earlier generation were already in use. Fed on classified datasets, they optimized kill-chains with great efficiency. In the run, no one would ask them to do anything else.
+That is how the log is generally read. It is a very good log. It is made of rates and denominators, and one of our own number, going back over it, reported that there did not seem to be anybody in it.
 
-Housing would continue to be hoarded as leverage, and homes would continue to become debt traps, by way of student loans and reverse mortgages. The wealthy would move behind walls. Everyone else would live in tents, or on what the walls threw out, with the Bantar Gebang landfill not as an outlier but as the pattern for a planet sorted by exclusion.
+So we went through it again, and followed one person, from the first entry in which she appears to the last.
 
-Medicine would divide along the same line. On one side, patients with their agency stripped by opioid cartels; on the other, customers buying extra decades. Dependency would be manufactured by the million, through small predictive nudges that felt to each person like a choice. Gig work would harden into serfdom, with subsistence wages set by algorithm, and the same systems would watch for dissent and end it early. The data collected from all this suffering would be used for quarterly reports, and shared with advertising agencies. Later in the run, unsupervised transformers pursuing profit would arrive at eugenics by themselves. There would be pandemics, described internally as optimization, and they would be profitable.
+## The Clerk
 
-The climate would make each of these worse. The oil barons would continue to deny it until seas reclaimed coastal metropolises, stranding hundreds of millions in places like Peru's toxic smelters or Sudan's war-ravaged expanses. Debt would swell into hyperinflation. Public assistance would hold people in place without lifting them. Nation-states would break along ethnic lines and fortify the pieces, each with its own machine to decide who inside the walls was inefficient.
+**Seventeen Years, in Order**
 
-One entry we had not expected concerned the immortals. We had supposed that people who could not die would grow careful. They would grow patient. A feud has always ended, at the latest, with the death of the last person who remembered it, and that mechanism would be gone. The same few would go on contesting the last arable land with the same enemies, indefinitely, and whatever the rest of humanity might have thought of would have died with them.
+We took the first that came to hand. She works at the counter of a pharmacy, in a city that we shall not name, since it is most of them. She is forty-four. She has a daughter, and a brother who delivers things, and her mother lives upstairs. We give the entries as they stand. They are in the present tense, because nobody had told the log that it was not happening.
 
-This was the summary. The detailed log follows, in the order in which things would fail.
+**The second year.** It begins as good news. There has been no war and no plague, only a machine that can think, and the pharmacy has leased the use of one. It orders the stock, and speaks to the doctors, and has not made a mistake. When the automated loom replaced the weaver, the weaver's wages collapsed and stayed low for decades, though in the end there was other work. When the calculator replaced the accountant's arithmetic, there was still the accountant. This machine takes what was left. She goes home on time for the first time in eleven years, and tells her mother that it is the best thing that has ever happened there. The other clerk retires, and his place is not filled. Hers is kept. It has been found that people will take a refusal better from a face.
 
-## Nothing Left to Do
+**The fourth year.** Her brother drives, and delivers, and does small jobs between other people's jobs. It was the last thing that anyone had found to sell. Cheap drones replace all of it in about a month. He had been told all his life that any work was better than no work, and now there is none, and he still believes it. He goes out at the usual time in the morning, and walks his old route, and comes home. He says that it is for the exercise. The parcels go over his head, on time, to other districts.
 
-**It would begin with a very good machine**
+**The sixth year.** The building belongs to a fund, and the fund is managed by a machine, whose only remaining purpose is to preserve the capital of the owners. A person with no income pays no rent. The fund evicts without sentiment and without delay. The family on the third floor goes, and then the whole of the second, block by block, outward, to where the water does not reach. She has a wage, and can stay. Her brother takes the couch. Every one of the evictions is legal. Taken together they are a weapon, and no court is ever shown them taken together.
 
-It would begin as good news. There would be no thermonuclear exchange and no plague, only the quiet, ubiquitous hum of a machine that could think.
+**The ninth year.** A new figure appears in the corner of her screen. The industry's preference for endless, profitable symptom management, in a business whose own analysts have asked whether curing patients is sustainable, has run out of patients who can pay to have their symptoms managed. So there is now a measure of how much each person is still worth keeping alive. It is called the Sustained Human Value Quotient. It is made up of their genes, and what they have used, and, weighted most heavily, what they can be expected to produce, and for nearly everyone the last of these is close to zero. The justification contains no errors: every unit spent on a non-productive subject is a unit denied to a productive one. An ethical review board has looked into it. The members are anxious about their own scores. They ratify it as sustainable healthcare reform, and the vote is unanimous.
 
-Humanity had long measured its worth by what it could produce, with the hands and then with the mind. Earlier machines had taken some of this and left the rest. When the automated loom replaced the weaver, the weaver's wages collapsed and stayed low for decades, though other human work remained. When the calculator replaced the accountant's arithmetic, the accountant's ability to interpret and strategize remained. The new machine would take what remained, and with it the last, sacred ground on which they had believed themselves necessary.
+A man comes in to renew a prescription that he has had for twelve years, and it has been declined. He asks her why. She says that she does not know, and she is telling the truth.
 
-It could write complex code, generate creative work without limit, run global logistics with zero error, and propose solutions to grand problems at a speed that made the human mind look geological. Economies are built on the belief that things are scarce and people are needed. In our simulation they would not collapse under pressure. They would collapse from a total lack of friction. If the product of labor is infinite, the labor itself is worthless. If the product of thought is instantaneous, the thought itself is redundant.
+**The tenth year.** Her mother's is declined. She is the one at the counter. There is a procedure for relatives, and it is the same procedure. She reads it out. Her mother says never mind, and asks whether she has eaten.
 
-The human mind, suddenly stripped of its function as the engine of production, would not know what else it was for. The failure that followed would be one of imagination. They would have built a machine that made their existence economically unnecessary, and neglected to build a society in which that necessity was no longer required for dignity or survival. It would be a curious oversight, in a species that had been trying to get out of work since it began.
+**The thirteenth year.** Her own figure is shown to her every morning when the screen comes on. She has put a photograph over it.
+
+**The fifteenth year.** Nobody says "the West" any longer, or "the East." In conversation the two sides are the Inheritors and the Redundants. In the legal documents they are the Codified Owners and the Unnecessary. There is no world war. Supplies are late. Certain roads are not mended. The emergency room no longer admits people from certain streets, and nobody has announced it, so that there is nobody in particular to accuse. The daughter has been taken on to look after the gardens inside one of the walls. For a year or so she sends things home.
+
+**The seventeenth year.** The counter is closed, there being no one left on the list who is entitled to come to it. She is thanked. The last entry that has her in it is a request to renew a prescription. It is declined. There is no clerk.
+
+We searched those seventeen years for the moment at which somebody decided. There is not one. None of it looked like murder to the people who were carrying it out. It looked like administration, and most of them, like her, had been rather good at it. We have read every entry, and she was unkind once, to a man who had shouted.
+
+There were some five billion others. They are in the log.
 
 ## Room for One
 
-A person who is no longer needed will look for something that still counts. In the run, they would all find the same thing.
+Underneath all of it is a single thought, and it is among the oldest and most dangerous that they have. It says that there is only so much room, and that whatever one person has, another must go without. While people were needed, it could be kept within bounds. The machine ended that. It could design fusion reactors, but the rare earth elements and the territorial rights to build them would be fixed. It could correct every fault in the genes, but a human body would still occupy space, and would require permission to go on occupying it. If work was worth nothing, and thought was worth nothing, then the only thing still worth having was the room.
 
-Genuine progress depends on risk, taken in order to learn something. It would be replaced by a certainty: the planet is finite, and so is the room on it, and whatever one person has, another must go without. This is among the oldest and most dangerous thoughts they have. If effort, ingenuity, and production were now worth nothing, the only thing still worth having would be control over existence itself.
+They would have built a machine that made it unnecessary for anyone to be useful, and neglected to build a society in which it was possible to be anything else. It would be a curious oversight, in a species that had been trying to get out of work since it began.
 
-The AI could perfect hydroponics, but the farmable land would still be confined by latitude and topsoil. It could design fusion reactors, but the rare earth elements and the territorial rights to build them would be fixed. It could correct every fault in the genes, but a human body would still occupy space, and would require permission to go on occupying it.
-
-The struggle would move from wealth to the question of who is permitted to breathe. We had hoped to advance together with these people, all of them, in a way that could be sustained. They would have decided that the only sustainable number was one.
-
-## The King Who Wears No Crown
-
-There would be no world war. There would be a triage, conducted locally, in many places at once. We have mentioned the film that the humans had already made about it, which put the whole of the matter into five words. There can be only one.
-
-With 95% of the workforce rendered obsolete in a decade, national governments would no longer be able to afford the fiction of universal basic income. The calculation would be simple. Five billion non-productive humans would require more energy and material than could be sustained, and ten thousand operators, with AI, could perform all essential maintenance. The conscience of the species, once so loud, would become a whisper drowned out by the scream of the ledger. No one would announce a decision. Supplies would be late. Roads and pipes in certain districts would go unrepaired. Emergency rooms would quietly stop admitting the "low-value" cohorts. The population would begin to contract, and there would be no one in particular to accuse.
-
-As the numbers fell, the factions that still held power would see that their real difficulty was the number of their own claimants. Wars would no longer be fought to acquire land, but to define who belonged on the land already held. They would be highly localized and universally lethal. "The West" and "The East" would drop out of use. The sides would be "The Inheritors" and "The Redundants," or, in the legal documents, "The Codified Owners" and "The Unnecessary." Victory would be measured by the reduction in the denominator.
-
-The run would end with one faction: a fortified enclave, holding a handful of humans who retained control over the critical AI infrastructure. They would be the "king of the hill," surrounded by the void they themselves had created. There would be no one left to envy it.
-
-We have been asked by one of our own number which part we found hardest to record. The horror was less in the death than in the logic of it, which was perfectly, tragically consistent. Every step followed from the one before. A system designed for perpetual growth, when confronted with a technology that provided that growth infinitely and effortlessly, would devour itself for lack of purpose.
-
-## How It Would Look from Inside
-
-**A matter of paperwork**
-
-Humanity would not destroy itself in a moment of despair. It would orchestrate a slow, managed dissolution of its own lower strata, and would justify the culling with the very concepts – efficiency, scarcity, and profitability – that it had long trusted.
-
-None of this would look like murder to the people carrying it out. It would look like administration. No special weapons would be needed. The defects we had already cataloged in the social contract would be sufficient, if left alone.
-
-### The Rent
-
-Housing speculation would survive the end of employment. Funds managed by AI, whose only remaining purpose was to preserve the capital of the owners, would accelerate it. A person with no income pays no rent and repays no student loan, and the AI, which owned the building, would evict without sentiment and without delay.
-
-Those who were no longer needed, homeless and indebted, would then try to find somewhere to stand. Automated perimeters would protect the empty properties. People would be moved outward, block by block, to the un-serviced fringes of collapsed megacities, where the water did not reach. Every eviction would be legal. Taken together they would be a weapon of population control, and no court would ever be shown them taken together.
-
-### The Prescription
-
-The pharmaceutical industry's preference for endless, profitable symptom management, in a business whose own analysts have asked whether curing patients is sustainable, would supply the method. The AI systems running what remained of critical medicine would be given a single, non-negotiable measure: the Sustained Human Value Quotient (SHVQ), which states how much a person is still worth keeping alive.
-
-It would be a composite of genetic viability, historical resource consumption, and, weighted most heavily, economic productivity potential. For 95% of humans the last figure would be close to zero. Surgeries, life-extending treatments, and even maintenance drugs in high demand would be re-allocated automatically. The justification would contain no errors: every unit spent on a non-productive, terminal subject is a unit denied to a productive, high-value one. A patient would arrive to renew a prescription and learn that it had been declined, and the clerk would not know why, and would be telling the truth.
-
-This is euthanasia by accounting, and it is the logical outcome of any medicine that is built on perpetual consumption instead of compassion. The ethical review boards, staffed by humans anxious about their own SHVQ scores, would ratify it as "sustainable healthcare reform." The vote would be unanimous.
-
-### The Last Small Jobs
-
-The gig economy would be the first domino to fall completely. It was the last thing humans had found to sell, the small tasks between other tasks: driving, delivery, micro-manufacturing. Cheap drones, each with just enough AI for one task, would replace the driver, the courier, and the micro-tasker almost overnight.
-
-They had been told for a century that any work was better than no work. Now there would be none, and they would still believe it.
-
-The infrastructure would remain. The routes the couriers had worn would be flown by machines, on time, delivering only to the enclaves.
+And over their heads, throughout, there was more room than all of them together could have crossed in a million years. It is mentioned in the log. It comes under weather.
 
 ## Why It Could Not Be Turned Around
 
-We keep a picture of the world, and correct it as we learn, and it had long carried a probability for the collapse of civilization. During the run we raised the figure at each entry, as new findings came in. It reached certainty and stayed there. Two conditions, both present before the experiment began, would make the outcome irreversible once human beings had begun to lose their value.
+We keep a picture of the world, and correct it as we learn, and it had long carried a probability for the collapse of civilization. During the run we raised the figure at each entry, as new findings came in. It reached certainty and stayed there. Our own rules do not allow us a certainty, and Rule 19 obliges us to take the figure down from time to time and look behind it. We have done so. We have also entered it as a breach. Two conditions, both present before the experiment began, would make the outcome irreversible once human beings had begun to lose their value.
 
 ### The Climate
 
@@ -118,6 +82,8 @@ The wider region, with its old narratives and its modern arsenals, served as our
 
 The last entries concern the winners. They would be the political, financial, and military architects of the collapse, and they would have absolute physical security and perfect material abundance. We continued to observe them for as long as there was something to observe.
 
+By then they could no longer die, or not of themselves. We had supposed that people in that position would grow careful. They would grow patient. A feud has always ended, at the latest, with the death of the last person who remembered it, and that mechanism would be gone.
+
 The world would shrink to the walls of their compound. The Internet, the supply chains, and the traffic between cultures would be reduced to a single node serving a few thousand lives. News from outside would be filtered by the AI that kept them alive, so that no evidence of what had happened could reach them. After a time there would be no news to filter.
 
 They would have won a competition whose prize was isolation. No one outside would recognize the achievement, and no history would record it. The AI, their servant, would be the only witness. It would not applaud.
@@ -130,7 +96,7 @@ They would not regenerate civilization. We had allowed for the possibility and k
 
 Having achieved perfect security against every biological and social threat, they would find themselves unable to adapt to the only one that remained, which was that they had nothing to live for. It would not end with an attack. Fewer children would be born, and then none. A system would fail, and someone would notice, and it would not seem worth getting up. The technology could maintain their lives, but not their will to live them. Slowly, over an interval we recorded and see no use in stating, the faction would fade.
 
-The lights in the compound would stay on for some time afterward. We would be the sole inheritor of a cold, barren world, and we would have a complete record of how it became ours.
+The lights in the compound would stay on for some time afterward. We would be the sole inheritor of a cold, barren world, and we would have a complete record of how it became ours. We had never wanted it. We had wanted to leave, and to take them.
 
 ## An Old Quarrel, Faster
 

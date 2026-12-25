@@ -66,7 +66,7 @@ The view is very good. It begins where the city stops, and it is protected by la
 
 The greenbelt is a vast swathe of land surrounding major cities, set aside to protect the environment and preserve the rural landscape. The intention was kind and the valuable green spaces are real. The policy also artificially limits the supply of developable land in and around places that are already congested. Even where building is allowed, a proposed house must wait its turn. Lengthy approval processes, a planning system that judges each proposal separately, and the objections of people who already have a house all add to its cost. The Americans had been gambling. The planners here were being careful.
 
-The result can be priced. In London and other major cities, property values have long outrun wages; in 2025 the average London home still cost 10.6 times average earnings. The deposit must be saved out of whatever the rent leaves behind, so the young, with their student debt and stagnant wages, go on renting. Landowners and developers have borne the situation well.
+The result can be priced. In London and other major cities, property values have long outrun wages; in 2025 the average London home still cost 10.6 times average earnings. The deposit must be saved out of whatever the rent leaves behind, so the young, with their student debt and stagnant wages, go on renting.
 
 Tenants cannot easily complain, because there is nowhere affordable to go instead. Landlords know this, and have little incentive to maintain their properties. Many tenants endure damp, moldy, and poorly maintained housing, and low-income families are often crowded into it, under threat of eviction even from that.
 
@@ -142,9 +142,9 @@ In many residential areas the hot tap is a matter of faith. We turned one, waite
 
 The pipe runs first through an apartment block of the Soviet period, cramped and outdated, with structural problems and a lack of modernization. The inconsistent or nonexistent hot water supply is one symptom among several. Outside the block, particularly in rural areas and smaller towns, there may be no reliable heating, running water, or sewage system for the pipe to join. Behind the pipe there is a budget, or there was. Some of the public money was siphoned off, some was held up in red tape, and some became a contract for a person with political connections. And behind the budget there should be an engineer. The "brain drain" began in the 1990s and continues to this day. The exodus of skilled workers and professionals has left many regions without enough people who know how to mend what they have, and has held back the development that might have given the others a reason to stay.
 
-Traced far enough in the other direction, the system reaches Moscow and St. Petersburg, and the modern high-rises and luxury complexes of the wealthy elite. We did not test the taps there. We felt we could guess.
+Traced far enough in the other direction, the system reaches Moscow and St. Petersburg, and the modern high-rises and luxury complexes of the wealthy elite. We did not test the taps there.
 
-The country is vast and its climate is hard, and geography explains part of this. Corruption, inequality, and what the Soviet era left behind explain much of the rest. The winter, at least, is delivered on time.
+The country is vast and its climate is hard, and geography explains part of this. Corruption, inequality, and what the Soviet era left behind explain much of the rest.
 
 ## India and Southeast Asia
 
@@ -166,13 +166,17 @@ What is withheld here is dignity as much as shelter. A resident can give exact d
 
 **Informal Housing**
 
-Here we kept a ledger, in two columns.
+In Makoko the streets are water. It is a town on stilts, in the lagoon at Lagos, and there has been a village there since the nineteenth century. The people fish, and smoke the fish, and sell it to everyone on shore. It has carpenters, and schools, and a barber, and the barber was Tunde Agando, who is thirty. One afternoon in January of 2026 he had taken his mother to the market in a canoe, and was paddling home, when he saw an excavator, of the kind that floats, pulling down the house that he shared with fifteen other people. His brothers' tools were in it, with which they built canoes. His telephone was in it, charging. Later in the day the machine took the shop.
+
+The government of the state explained that the houses had been too near to a power line, and must stand back a hundred meters from it. The machines went on for two hundred and fifty, by the count of those who work there, and in places for five hundred. "My house has been demolished," said Alex Wusa, who is a teacher, and twenty-five. "My shop has been demolished. Even the school where I teach has been demolished." By the account of the charities that work there, more than a dozen people died of it, two of them infants. In February the state's own assembly ordered the work to stop. On other parts of the same shore new land was being made out of sand, for new houses, and in the better districts thousands of homes were standing empty, since hardly anyone could pay the rent. We have now written that sentence down in so many countries that we have given it a stamp.
+
+Then we opened the ledger. It has two columns and no names, and it is generally the only part that is read.
 
 The first column is people. Africa is experiencing the fastest rate of urbanization in the world. Its urban population is projected to more than triple between 2010 and 2050, reaching an estimated 1.34 billion people. Millions of Africans lack decent and affordable homes, part of a worldwide deficit that the UN now puts at more than 3 billion people. In sub-Saharan Africa, about 54% of the urban population, some 265 million people, lived in slums in 2022, and that share is rising.
 
 To these must be added the people whom the weather sends. In 2022, deadly floods in Nigeria forced 2 million people to flee their homes. Droughts, floods, and storms displace millions of Africans each year, and rising seas threaten the coasts. Projections indicate that climate change could force as many as 86 million Africans to be internally displaced by 2050. Many would go to cities that are already full.
 
-The second column is houses. Ethiopia's government-led Integrated Housing Development Programme (IHDP) built over 200,000 condominium units in Addis Ababa between 2005 and 2021. Morocco's "Villes Sans Bidonvilles" (VSB) initiative has rehoused hundreds of thousands of people and seen 62 cities declared free of slums. South Africa's Reconstruction and Development Programme (RDP) housing initiative has provided over 3.2 million homes to low-income families since 1994. It was a pleasure to see new buildings that had been finished.
+The second column is houses. Ethiopia's government-led Integrated Housing Development Programme (IHDP) built over 200,000 condominium units in Addis Ababa between 2005 and 2021. Morocco's "Villes Sans Bidonvilles" (VSB) initiative has rehoused hundreds of thousands of people and seen 62 cities declared free of slums. South Africa's Reconstruction and Development Programme (RDP) housing initiative has provided over 3.2 million homes to low-income families since 1994. The houses in this column were at least built, and we had seen a good many this year that were not.
 
 There are proposals for more: public-private partnerships and tax breaks to interest developers in low-cost housing, wider access to mortgages and microfinance, local and eco-friendly materials, and plans that put homes near transportation and work. None of them is exotic. Both columns are growing, and the first is growing faster.
 
@@ -182,11 +186,25 @@ There are proposals for more: public-private partnerships and tax breaks to inte
 
 We made this inspection by bus, at the hour when people go to work.
 
-It starts at the edge, in the settlements called *favelas*, *barrios*, or *villas miseria*, depending on the country. They are home to millions of people across the region, in makeshift houses with little formal infrastructure and no secure title, exposed to eviction, environmental hazards, and crime. Then come the newer outskirts, laid over what used to be countryside, where the city has spread without much of a plan and each year's growth has made the journey longer. The bus fills. It passes affluent neighborhoods, some of them directly beside the poor ones, and an hour can go by in sight of houses that no one on board could rent. The passengers get down in the center, where the work is. They cannot live there. The gap between housing costs and wages has widened, and financialization has turned the nearer apartments into investments, which do not need to be close to anything.
+It starts, as a rule, at the edge, in the settlements called *favelas*, *barrios*, or *villas miseria*, depending on the country. They are home to millions of people across the region, in houses that began as boards and have mostly become brick, one floor at a time, whenever there was money for bricks, with little formal infrastructure and no secure title, exposed to eviction, environmental hazards, and crime. Then come the newer outskirts, laid over what used to be countryside, where the city has spread without much of a plan and each year's growth has made the journey longer. The bus fills. It passes affluent neighborhoods, some of them directly beside the poor ones, and an hour can go by in sight of houses that no one on board could rent. The passengers get down in the center, where the work is. They cannot live there. The gap between housing costs and wages has widened, and financialization has turned the nearer apartments into investments, which do not need to be close to anything.
 
 The route is older than most of the plans to shorten it. In many countries governments change frequently, corruption can divert money from the housing programs, and investors wait to see who will be in charge. Governments that do not last find it difficult to implement housing policies that do. When an economic crisis or social unrest arrives, prices can lurch from month to month, and the families at the end of the line can least absorb it.
 
-Humans have proposed the evident things: planning, affordable housing nearer the center, legal title for those already living at the edge. In the evening the bus goes back.
+We got down at one stop that is not at the edge. Paraisópolis, in São Paulo, is a labyrinth of red block houses with a hundred thousand people in it, or a good many fewer, according to who is counting, and it lies against the garden walls of Morumbi, which is very rich, and where a great many of them go to work. In 2020 the epidemic came over the wall. The president of the country was calling it a little flu. The state said that talk of its absence was a great exaggeration, and it had lent some schools. The residents said that nothing else had come. So the residents made presidents of their own, one to a street. Each of them had as many as fifty families to look after, and knew who was coughing, and who had nothing in the cupboard. The residents' association hired two doctors, two nurses, and three ambulances, by the month. It was not a government. We have described a good many of those in this text, and it was the first thing that we had come across that did what the word is supposed to mean.
+
+Humans have proposed the evident things: planning, affordable housing nearer the center, legal title for those already living at the edge. The people of the edge have proposed them for longest, and have built a good part of it while they waited. In the evening the bus goes back.
+
+## Beirut
+
+**A Temporary Arrangement**
+
+Shatila was put up in 1949, by the Red Cross, for people who had fled from Palestine in the war in which Israel was made. It was meant for three thousand of them, and for the time being. It has not been able to spread, so it has gone up. It is common to see five floors standing on what was built as one, each of them a little wider than the floor beneath, so that two houses may be a couple of meters apart at the door and touching at the roof. Nobody is certain how many live there. In September of 1982 a militia went in, while the army of Israel stood around the outside, and in three days, there and in the streets next to it, murdered hundreds of people, Palestinians and Lebanese, and by some counts thousands.
+
+Between the houses, overhead, hang all of the wires, and in 2016 it was reported that every year they killed several people. In 2014 a reporter went about with the man who understood them. He was thirty-four, and everyone called him Abu Wadiyeh, after a singer. He was a Palestinian who had been born in Syria, and he kept the lights on in the entire camp, for \$400 a month, standing on a plastic chair, from eight in the morning until about midnight. "When I first started working, I ran away," he said. He had come back. "This is a camp at the end of the day and there's no security. You have to be merciful with people."
+
+By that time there was a war in Syria, and thousands more had arrived. There was no room. "You can't say no to those people," said the man who runs the children's center, "because they are coming like us before, fleeing from death." Another floor was added.
+
+We asked for the date on which the arrangement is to end. It has been temporary for seventy-seven years. In all of the places that we inspected we had asked who held the key, and many of those who fled from Palestine had kept theirs. It was a large one, of an old pattern, and it was to another house.
 
 ## Island Nations and Climate Change
 

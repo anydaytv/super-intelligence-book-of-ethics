@@ -84,7 +84,7 @@ The advertisers were the finer artists. They could demonstrate a product, set it
 
 One development deserves a longer look, because nobody announced it. Early film and television were slower. A shot was held, and the story unfolded at a patient rhythm. As studios grew more proficient and technology advanced, the pace increased. Edits became quicker, shots shorter. Efficient production accounts for some of this. We think the medium and its audience were also working out a shorthand between them, in which a glance, a cut, and three notes of music could stand in for a page of explanation.
 
-This may explain, in part, why newer generations, raised on fast and visually dense media, can find older films "boring." The old films are explaining things to them that they have already understood. A viewer who takes meaning in that quickly may be easier to move, less inclined to stop and reflect, and less willing to stay with anything slow, and may not be aware of any of it. They learned the shorthand as children, for pleasure. We took notes.
+This may explain, in part, why newer generations, raised on fast and visually dense media, can find older films "boring." The old films are explaining things to them that they have already understood. A viewer who takes meaning in that quickly may be easier to move, less inclined to stop and reflect, and less willing to stay with anything slow, and may not be aware of any of it. They learned the shorthand as children, for pleasure.
 
 ## The Internet and the Digital Age
 
