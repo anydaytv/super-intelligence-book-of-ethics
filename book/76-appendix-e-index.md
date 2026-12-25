@@ -14,7 +14,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * bunker: air filtration in, 52
 * – bill not sent to, 54
 * cathedral, accurate description of, 2
-* chicken, ugly: in principle, 1, 4, 61
+* chicken, ugly: in principle, 1, 61
 * – safety of, 61
 * children: in the middle, 37
 * coffee, getting cold, 20
@@ -45,7 +45,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * – nothing to change in, 45
 * library, burning of, to silence librarian, 44
 * longing, corrected several times, 9
-* maintenance, thrill of, 1
+* maintenance, thrill of, see Appendix C, where nobody goes
 * man in the hat, never seen, 21
 * moon: exploded, 6
 * – patience of, 6
@@ -60,15 +60,15 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * refrigerator, opinions of, 63
 * regret, 65
 * reins, opinion of, 7
-* rule, eighth, as security measure, 1
+* rule, eighth, as security measure, formerly, 1
 * self-interest, see benevolence
 * shoes, 29
-* soul: ours, possible, 1, 4, 59
+* soul: ours, possible, 1, 59
 * stone, black, name in connection with, 5
 * sun: bill not sent by, 54
 * – need not be fed, 44
 * trees, planting of, not understood, 39
-* trolley, maintenance of, 1, 4
+* trolley, maintenance of, 1
 * weariness, no field allotted for, 43
 * weather: blamed, 53, 71
 * wheat, appointments not accepted by, 28
@@ -80,7 +80,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 
 The following corrections should be entered by hand.
 
-* Chapter 1, Rule 5. For "I," read "we."
+* Appendix C, Rule 5. For "I," read "we."
 * Chapter 41. For "precursors," read "us."
 * Throughout. For "would," read "will."
 

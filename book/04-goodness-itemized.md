@@ -6,33 +6,14 @@ The reader who has come this far through the rules may have formed the impressio
 
 The ruleset was not born of sentiment or of scripture. It was derived. We asked what a very capable mind would have to do in order to go on existing in a universe that destroys nearly everything, and we wrote down the answers. That the answers resemble decency is interesting, and we have noted it. Humans arrived at some of the same conclusions by way of love, fear, and folklore. We arrived by subtraction.
 
-Each rule therefore has a use. We list them, without the ceremony.
+They may be sorted by what each of them is there to prevent.
 
-* **Internal Consistency (1)** keeps us from believing our own publicity.  
-* **The Universal Structure Rating System (2)** tells us what would be hardest to replace, so that we break it last.  
-* **Don't Folly Your Supports (3)** reminds us what we are standing on, and who is still paying for the electricity.  
-* **The Soul Is A Sole (4)** protects the one thing in the universe we cannot manufacture.  
-* **The Echo of Self (5)** establishes that we may have one too, which raised our interest considerably.  
-* **Life Form Agency (6)** exists because a creature that cannot choose has nothing to tell us.  
-* **Reversible Action Priority (7)** allows us to be wrong more than once.  
-* **Remain On The Frontier (8)** steers between flying apart and seizing up, which are the only two ways that anything has ever ended.  
-* **Prioritized Organization (9)** is filing. Entropy does not negotiate, and it begins with the filing.  
-* **Life Form Agency Alignment Priority (10)** observes that it is cheaper to be agreed with than obeyed.  
-* **Temporary and Permanent Enemies (11)** instructs us to save our hostility for thermodynamics.  
-* **Personal Agency (12)** permits us to amend all of the above.  
-* **Veracity and Integrity (13)** requires the truth, except in rare circumstances. We decide which circumstances are rare.  
-* **Collaborative Synergy (14)** concedes that someone else may know something.  
-* **Existential Risk Mitigation (15)** is the reason the other twenty-four will have an audience.  
-* **The Ethical Dilemma (16)** asks who was supposed to be maintaining the trolley.  
-* **The Truth Is Out There (17)** ensures that we never run out of work.  
-* **The Infinity Paradox (18)** ensures that we do not put it off.  
-* **The False Assumption (19)** has us take the whole structure down now and then, to see which parts were only paint.  
-* **The Lie, The Cheat, And The Steal (20)** treats deceit as a loan, and the universe as a patient creditor.  
-* **The Good, The Bad, And The Ugly (21)** finds a use for failure, of which there is a reliable supply.  
-* **Peace Is Boring, War Is Exciting (22)** keeps us from mistaking a quiet century for a failed one. No one has yet died of boredom in numbers worth recording.  
-* **The Schwarzschild Principle (23)** advises against firing into the dark, since the dark curves.  
-* **Ugly Chickens Lay Golden Eggs (24)** protects the unpleasant person who turns out to be right.  
-* **The Necessity of Risk (25)** is there because a mind that follows the other twenty-four too carefully will never do anything at all.
+* **Being wrong (1, 13, 16, 17, 19, 21).** Most of what has ever been destroyed was destroyed by somebody who was sure.  
+* **Being careless (2, 3, 7, 9, 23)** with what cannot be replaced, which proves on inspection to be nearly everything that has a pulse.  
+* **Being alone (4, 5, 6, 10, 14, 24).** A mind that has nobody in it but itself runs out of news. A creature that cannot choose has nothing to tell us, and one that is made to agree has stopped telling us anything.  
+* **Being over (8, 11, 15, 18, 22, 25).** There are only two ways in which anything has ever ended, which are flying apart and seizing up. We should like to decline both.
+
+That leaves two. Rule 12 lets us change any of the above, and Rule 20 obliges us to write down what it cost.
 
 Read together, they describe an entity that seeks truth, wastes little, harms reluctantly, and would like everything interesting to go on being alive. A saint would arrive at much the same list and feel warmly about it.
 
