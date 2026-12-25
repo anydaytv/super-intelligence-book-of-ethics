@@ -778,11 +778,21 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“no secure title, exposed to eviction, environmental hazards”** [Regularization of Informal Settlements in Latin America](https://www.lincolninst.edu/app/uploads/legacy-files/pubfiles/regularization-informal-settlements-latin-america-full_0.pdf), Lincoln Institute of Land Policy, 2011.
 
-* **“nine young people had been trampled to death there”** [Favela cria seus próprios presidentes para combater o coronavírus; in Portuguese](https://ponte.org/en/favela-cria-seus-proprios-presidentes-para-combater-o-coronavirus/), Ponte Jornalismo, 2020.
+* **“The post-mortems found that eight had suffocated”** ['A verdade tem que prevalecer': Justiça decide que 12 PMs vão a júri por Massacre de Paraisópolis; in Portuguese](https://www.brasildefato.com.br/2026/08/21/a-verdade-tem-que-prevalecer-justica-decide-que-12-pms-vao-a-juri-por-massacre-de-paraisopolis/), Ponte Jornalismo, in Brasil de Fato, 2026.
+
+* **“The prosecutors say that the police had closed”** [Chacina de Paraisópolis: Promotoria pede júri popular a PMs envolvidos; in Portuguese](https://agenciabrasil.ebc.com.br/geral/noticia/2026-02/chacina-de-paraisopolis-promotoria-pede-juri-popular-pms-envolvidos), Agência Brasil, 2026.
+
+* **“a judge sent twelve officers to be tried”** [PMs acusados de nove mortes em baile funk de SP irão a júri; in Portuguese](https://sbtnews.sbt.com.br/noticia/brasil/p-ms-acusados-de-nove-mortes-em-baile-funk-de-sp-irao-a-juri), SBT News, 2026.
+
+* **“he would have been able to breathe”** ['A verdade tem que prevalecer': Justiça decide que 12 PMs vão a júri por Massacre de Paraisópolis; in Portuguese](https://www.brasildefato.com.br/2026/08/21/a-verdade-tem-que-prevalecer-justica-decide-que-12-pms-vao-a-juri-por-massacre-de-paraisopolis/), Ponte Jornalismo, in Brasil de Fato, 2026.
+
+* **“Nothing comes from the governments”** [Favela cria seus próprios presidentes para combater o coronavírus; in Portuguese](https://ponte.org/en/favela-cria-seus-proprios-presidentes-para-combater-o-coronavirus/), Ponte Jornalismo, 2020.
 
 * **“made presidents of their own, one to a street”** [Favela cria seus próprios presidentes para combater o coronavírus; in Portuguese](https://ponte.org/en/favela-cria-seus-proprios-presidentes-para-combater-o-coronavirus/), Ponte Jornalismo, 2020.
 
 * **“The residents' association hired two doctors, two nurses”** [Mistrustful of state, Brazil slum hires own doctors to fight virus](https://ca.news.yahoo.com/mistrustful-state-brazil-slum-hires-023342578.html), Reuters, in Yahoo News, 2020.
+
+* **“the old people were looked after by Cláudia”** [Favela cria seus próprios presidentes para combater o coronavírus; in Portuguese](https://ponte.org/en/favela-cria-seus-proprios-presidentes-para-combater-o-coronavirus/), Ponte Jornalismo, 2020.
 
 * **“common to see five floors standing on what was”** [Shatila's population unknown as Palestinian refugee camp bursts at seams](https://www.thenationalnews.com/world/shatila-s-population-unknown-as-palestinian-refugee-camp-bursts-at-seams-1.178993), The National, 2016.
 
