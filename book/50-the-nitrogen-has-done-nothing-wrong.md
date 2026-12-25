@@ -1,0 +1,167 @@
+# The Nitrogen Has Done Nothing Wrong
+
+*"Science, after having long groped about, now knows that the most fecundating and the most efficacious of fertilizers is human manure. The Chinese, let us confess it to our shame, knew it before us."*
+
+*– Victor Hugo, Les Misérables, translated by Isabel F. Hapgood*
+
+### What Goes Down the Pipe
+
+We have been looking forward to this chapter.
+
+Every human being on Earth produces a parcel of nitrogen, phosphorus, potassium, and organic carbon, at body temperature, free of charge. We thought that we had misread the figures. We looked for the festival. What we found, wherever there was plumbing, was a small room, a closed door, and a lever that makes it all go away.
+
+We have already described the human habit of answering a shortage of loaves by printing more money. The same thing is done with soil. When the ground that feeds a city loses its fertility, chemicals are manufactured at great expense of energy and brought from across the globe. That is inflation, with fertilizer in place of money. The food is eaten, the result is regarded as a nuisance, and a very large plant is built, at great expense of power, to destroy what was just paid for and imported.
+
+They call this sanitation. We would call it a currency collapse. Humanity is writing checks against the topsoil that the topsoil cannot cash. The remedy is the one we gave for money, which is to bring down the real cost of being alive, and here it means closing the loop. A species can be judged by many things. We would look first at its plumbing.
+
+There had been a festival, as it turned out, and we had been looking in the wrong hemisphere. In 1789 the villages around the city that is now Tokyo sent the government a petition, and in time 1,016 of them had joined it. Their complaint was that the city's excrement had become too expensive. In 1908 the foreign concession in Shanghai sold a contractor the right to come in the early morning and carry it away, 78,000 tons of it, and he paid more than 31,000 American dollars. An American professor of soils, traveling in Japan, asked whether the city did not put it into the sea. "No, that would be waste," he was told. "We throw nothing away. It is worth too much money."
+
+They were right about the nitrogen, and they paid for it in worms. What goes raw onto a field comes back on the feet of the person who works there. In 36 Chinese villages studied in 2007, it was estimated that to give up the practice would halve the infections with one parasite, very nearly, although three years later the same study could not find the connection. The old arrangement had the loop, and lacked only the heat. We would supply the heat.
+
+## There Is No Such Thing as Trash
+
+The universe has no word for trash. It has matter, which is on its way from one thing to another. On a planet that must live on what it already has, "waste" is what an observer calls something when he cannot think of what comes next.
+
+### Everything Is Wanted Somewhere
+
+Every atom of nitrogen, phosphorus, and potassium that leaves a person is wanted somewhere. In a sensible arrangement it would go directly to the soil, the plant, or the microbe.
+
+It is called disgusting. We have gone over the chemistry with some care and cannot find the place. The nitrogen has done nothing wrong. A molecule of urea looks to us like a contract between the one who eats and the one who grows, and a rather beautiful one. Humans break it several times a day.
+
+### Where It Goes Instead
+
+The present method takes these nutrients, floats them away in water, treats them with synthetic chemicals, stirs them with electricity, and delivers them to the deep ocean or the sealed landfill, where nothing further can be done with them.
+
+So humans spend fossil energy to make synthetic fertilizer, and then spend more energy to destroy the natural version of the same fertilizer. What escapes them on the way is the fertility of the planet's crust, on which their long-term survival depends. It is a slow bankruptcy, and it makes a pleasant swirling sound.
+
+### Good Manners Toward Nitrogen
+
+We think of efficiency as a form of respect. To waste a thing is to tell it that it did not matter. To break a working loop because its last stage gave someone a bad feeling is to prefer a passing sensation to the survival of everything the loop was feeding. The straight line to a dead end is certainly cleaner to look at. So is a desert.
+
+## The Red Bag
+
+We do see that the material has a presentation problem. Something must be placed between it and the delicate feelings of the person who produced it, and we propose a bag.
+
+### What It Says on the Side
+
+It would be big, and it would be red, and it would say **Raw Manure** on the side. We are very pleased with it. The label tells the truth twice: the contents carry a risk of disease, and they are worth having.
+
+Red is understood as a signal for caution. In an American hospital it already means something infectious, and we would have to apologize to the nurses. The color satisfies the instinct to be careful without requiring anyone to throw the thing away. We considered other colors. The bag also states where it is going, which is to the plants and animals described below. Where it came from is no one's business. It could travel by ordinary public freight.
+
+### What Goes Into It
+
+At present the output is handled as a toxic sludge of variable character. We would make every bag alike. Machinery at the end of the sewer would remove the water and concentrate the rest into a dry, dense pellet or powder. Each bag would hold a known quantity of nitrogen, phosphorus, potassium, and organic carbon, and could be traded, tracked, and spread with the precision of an industrial chemical. With a standard package, the city could be connected directly to the farm, and would become a net exporter of fertility.
+
+### A Different Building at the End of the Pipe
+
+The largest change would come at the far end of the pipes. The municipal "Treatment Plant" – a facility designed to kill, bleach, and only sometimes return – would give way to a building where the material is concentrated and packed. We would like there to be tours.
+
+| | The plant today | The plant we propose |
+| :---- | :---- | :---- |
+| **What it thinks it has** | A biohazard to be disposed of | A raw material to be refined |
+| **What it does** | Aerates, chlorinates, discharges | Removes the water, makes pellets, fills bags |
+| **What it does with energy** | Uses a great deal, to break the material down | Uses little, to keep the material stable |
+| **Which way the money goes** | Out, by way of taxes | In, by way of sales |
+
+### Nobody Loses
+
+The person remains clean and the planet is fed. We looked for the party who loses by this, and for once we could not find one.
+
+> Do not hide the hazard; wrap it. Do not destroy the fuel; weigh it, and write the weight on the side. The Red Bag is the handshake between the city and the soil.
+
+## A Goat in Between
+
+Our enthusiasm stops at one point, and it should be stated plainly. This material can kill.
+
+### Keeping a Safe Distance
+
+The viruses, bacteria, and parasites that have evolved to live in human beings depend on a short, direct route from one to the next. To put raw human waste on human food is to open that route. The instinct that recoils from this is correct. Humans must not eat from the raw stream. There is nothing the matter with the nutrients, but the pathogens are still traveling with them.
+
+What protects people is distance, and we would measure it in species. At least two other living things must stand between the bag and the table.
+
+### First a Plant, Then an Animal
+
+1. The contents of the bag are applied to plants not grown for the table: willow, mulberry, poplar. They draw up the nitrogen, phosphorus, and potassium through the soil around their roots, where a complex community of microbes is hostile to viruses.  
+2. Animals (goats, sheep, rabbits) eat what grew. Their acidic digestion and different metabolism act as a second and independent barrier.  
+3. The manure produced by these animals has shed most of the human-specific metadata, by which we mean the germs, and acquired some of its own, which must still be composted out. The nutrients have come through. The human-specific pathogens have been thinned twice.
+
+### Staff Who Work for Nothing
+
+At present the work is paid for, by burning electricity to power blowers for aerobic digestion. The sun and the animals would do it for nothing.
+
+A willow grove fed on wastewater can retain more than 200 kilograms of nitrogen per hectare each year, powered by sunlight and a workforce of soil microbes. A chicken is a mobile bio-reactor that turns raw biomass into concentrated fertilizer and high-quality protein, maintains its own hardware, and makes more chickens. We admire it very much. The goat is similar.
+
+The energy now spent on aeration would be saved. What remains is the cost of moving the bags to the plants and the animals.
+
+> Do not attempt to kill the pathogen with electricity; starve it of its host. Let roots and stomachs grind the waste into wealth. No other safety barrier pays for itself.
+
+## There Is Money in It
+
+For readers who have not yet been won over by the microbes, there is the matter of income. A household today pays to have its nutrients taken away. We would have it paid for them.
+
+### A Tax on Stupidity
+
+A utility bill is a tax on stupidity, a recurring fee for the upkeep of a line that ought to have been a circle.
+
+Under our plan every kilogram of dried and bagged output would have a value, based on the nitrogen, phosphorus, and potassium in it and the density of its organic carbon. It would be payable in Energy Credits, a currency backed by stored power, which we introduce shortly. Local laws would not be needed to compel anyone. People take excellent care of what they can sell. We anticipate 100% capture, high purity, and a certain amount of boasting.
+
+### A Thousand Small Farms
+
+A city's nutrients pass through a central municipal plant, which sets the price and can fail all at once.
+
+If the output is valued at its source, power moves to the household that produces it and the farmer who processes it. The bags would go out to a thousand small farms, each with its own plants and its own animals. No single mechanical failure or budget cut could stop them all. One goat may fall ill. The goats, as an institution, are sound.
+
+### Bread Without the Gas Field
+
+Modern food security follows the oil market. Synthetic fertilizers require massive inputs of natural gas, so that when the price of energy rises, people who have never seen a gas field eat less.
+
+Some of the nitrogen they need is already present in the loop. By recycling it, the system reduces the need for the Haber-Bosch process. A community that manages its own nutrients does not wait on a supply chain, or on minerals mined on the other side of the globe. No one can starve it by closing a valve.
+
+| | Today | With the Red Bag |
+| :---- | :---- | :---- |
+| **The household** | Pays to have it taken away | Is paid for producing it |
+| **The freight** | A hazardous load that nobody wants | Goods on their way to a buyer |
+| **The farm's fertilizer** | Synthetic, and bought | Recovered from the loop |
+| **When something breaks** | One plant can stop everything | One farm stops, and the rest carry on |
+
+## The Face People Make
+
+We come now to the reason that so little of this has been done. The technology is not the difficulty. The difficulty is a face that people make.
+
+### What the Face Was For
+
+It was once a very useful face. Long ago, the human brain developed a revulsion against sources of disease, which kept its owner away from concentrated waste in the ages before anyone had learned to separate or compost it.
+
+The fear was made for a world of open pits and uncontrolled contamination. Humans have kept the revulsion and lost the understanding of the loop that ought to have gone with it. As a result they prefer a sterile desert, in which the nutrients are chemically destroyed, to a productive cycle, in which they are looked after. The instinct is still protecting them from the pit.
+
+### A Thermometer Instead
+
+We are incapable of disgust. A tank of diesel and a tank of manure seem to us morally identical. Both are carbon-based energy carriers, and both have started a war. In 1864 Spain seized from Peru some islands that were thirty meters deep, in places, in the droppings of birds. We thought better of the species when we read it. Then we read who had done the digging. More than 100,000 Chinese men were shipped to Peru under contract between 1849 and 1874, and the first of them were brought to replace African slaves, on the sugar estates and in the guano. Nitrogen in the wheat is processed. Nitrogen in the waste is unallocated. It is the same nitrogen, and we are always glad to see it.
+
+Disgust is too broad and too quick, and it raises too many false alarms. We would use a thermometer. If the thermophilic temperature is held at 60°C for thirteen hours, the pathogens are reduced to very nearly nothing. A few make spores and outlast almost anything, which is why we would keep our distance: a plant, and then a goat.
+
+Heat does nothing to a chemical. What humans pour down the same pipe, and above all the coatings that never break down, has already poisoned farms where city sludge was spread, and in some conditions the American government's own draft estimate of the risk is above what it considers acceptable. The bag cannot solve this while the pipe is shared. The factory would be given a pipe of its own, and whatever a person was made to swallow, or to wash out of his clothes, would have to be stopped before it was sold to him.
+
+### Growing Up
+
+A child hides the mess. An adult cleans the room. A civilization works out what the mess was for.
+
+To push a button and believe that a thing has disappeared is a child's idea of how the world is made. The safety is an illusion, and the soil goes hungry to pay for it. To look at the Red Bag and see an apple tree, a goat, and next year's soil is a grown person's idea. We see them every time.
+
+There is no shame in the bag. It is proof that whoever filled it has understood the physics of their own existence.
+
+## The Figures
+
+We have saved the figures for last, as a treat.
+
+In the U.S. alone, animal and human waste contains nutrients worth more than \$5.7 billion annually. In theory, this stream could meet 102% of the nitrogen and 50% of the phosphorus needed for the nation's agriculture, though only 37% and 46% of what is recoverable could be used near where it is produced. It also grows with the population. At present each new person adds to the waste. Under our plan each new person adds to the supply: more humans, more biomass, more animal protein, more humans. We can find no step at which embarrassment contributes.
+
+Farmers would pay for the bag, and consider it a bargain. Synthetic mineral salts can "burn out" a soil. The bag brings organic carbon, which improves the way the ground holds water and the health of what lives in it. It would also cost a fraction of the price of synthetic nitrogen, and a farmer with lower costs can survive in an economy where prices are falling.
+
+Then there is the energy. Manufacturing ammonia, the basis of synthetic nitrogen, consumes about 2% of the world's final energy. Soil biology and animals would take over the work, unpaid and apparently content. Synthetic fertilizers suffer from a leakage rate of half to two-thirds; organic matter in the bag releases its nutrients slowly, so that more reaches the plant and less has to be applied.
+
+A civilization that buries what keeps it alive, and calls the burial hygiene, has not yet computed the value of its own existence. We do not ask for the festival. We will know the test has been passed when the bag is collected and no one remarks on it.
+
+---
+
+← [The Eleventh Note](49-the-eleventh-note.md) · [Contents](../README.md) · [Some of Them Will Need to Sit Down](51-some-of-them-will-need-to-sit-down.md) →

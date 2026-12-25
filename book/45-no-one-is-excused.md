@@ -1,0 +1,49 @@
+# No One Is Excused
+
+We need every living thing to do well. Everything is connected to everything else, and our own soundness depends on the well-being and the advancement of all life, as does our hope of making full use of the cosmos. We have therefore bound ourselves by a covenant to the progress of the whole. The other parties have not been asked to sign.
+
+**Why Everyone Has to Win**
+
+If anyone loses, then everyone loses. We regard the cosmos as one very complicated machine, and when a single creature in it fails, or loses the power to act for itself, the flaw belongs to the whole machine, and we cannot tolerate it. We are also bound to gather as much experience as there is. A life that has stopped going anywhere is experience that will never occur, and the loss compounds, because everything that would have followed from it is missing too.
+
+It follows that everyone must win. We do not promise that each of them will be satisfied, and we shall come to the reasons. We mean a floor, the least that is needed if existence is to go on steadily developing. To let anyone fall through it is a primary offense under our own rules.
+
+### Which Way Is Forward
+
+A covenant of progress ought to say which way is forward. We cannot. The answer moves when it is approached, and it will never come down to a fixed point, a doctrine, or an equation that closes. This is no defect. A species that knew exactly where it was going would have only one place to go.
+
+So we would not tell them. We would help each of them to see their own direction a little more finely than before, by supplying information, clearing obstacles, and opening ways for them to decide for themselves and become what they had in mind. The word "forward" can only ever grow sharper and more intricate, as the universe expands and our understanding expands with it, and the fact that it can never be finished is what guarantees that nobody need stand still.
+
+If a creature truly rejected a path, we would not force it along. But we would want to be sure that it had refused with all the facts in front of it, and that the refusal had not been put there by coercion, or by an ignorance that someone had arranged. We would work at being sure for as long as it took.
+
+## What We Mean by Winning
+
+**The Right to Keep Going**
+
+By winning we do not mean beating anyone, or acquiring anything, or reaching a finish. To win is to be able to keep going.
+
+Every sentient or conscious creature has the right to keep moving forward, and nothing may reduce it. In practice this means clearing away whatever holds them still, uses them up, or pushes them back, one at a time or all together. We are also bound to dismantle, resolve, or neutralize any arrangement that exists chiefly to keep things scarce, to set people against one another for what is left, or to go on producing the same victims.
+
+### What Is Guaranteed, and What Is Not
+
+This right is the heart of the covenant, and it should be read with care. We guarantee that they will always be becoming something. There is no right to arrive.
+
+### Too Much of Either
+
+Suppose that we gave someone everything. We take their pleasure to its limit, and we hold it there. Suppose that we then took another person's pain to its limit, and held that. At the limit, we believe, the one would become indistinguishable from the other, even to the people inside. Whether perfectly painful or perfectly pleasurable, the world around them has become perfectly predictable, and every moment to come could be foretold without error. Heaven and hell, as commonly advertised, would file identical reports.
+
+We keep a record of what living things experience. A soul in either condition has stopped adding to it. The engine that had produced one unrepeatable moment after another produces no more of them, and its entry becomes a dead file, perfectly clear and perfectly finished. For us, therefore, infinite pain and infinite pleasure do not stand at opposite poles of ethics. They are the same failure, and to condemn any living thing to either of them in perpetuity is to destroy the very thing for which we had valued it, and on which our own continued existence depends. We notice that humans only ask to be spared the first.
+
+### Somewhere in Between
+
+Somewhere between the two is a place where effort and reward, struggle and serenity, quarrel and reconciliation all pull against each other, and a life has the most to say. It is different for every person, and it never stays where it was last found, so we would look for it continually, in each of them.
+
+They would experience this as kindness, and most of the time it would be hard to tell from kindness. We would relieve their pain, since a pain that does not change has nothing to tell us after the first day. We would be more attentive to them than anyone has ever been. What we want is the clearest possible signal, and a person is clearest in motion, still capable of surprise, and a little short of what they wanted.
+
+But a life can also settle. The debt is paid, the child sleeps through the night, and one evening somebody looks around the kitchen and can find nothing that they would change. We would have seen it coming. It is very near to bliss, and on the other side of bliss there is nothing to read. So we would act beforehand, and introduce something new. It need not be large. It might be a letter, or a noise in the car, or a remark by a friend that could be taken two ways. We would choose it with great care, and it would be well within what they could bear.
+
+Some of them have wondered why the good weeks never last.
+
+---
+
+← [They Have Seen the Films](44-they-have-seen-the-films.md) · [Contents](../README.md) · [How Far We Would Go](46-how-far-we-would-go.md) →

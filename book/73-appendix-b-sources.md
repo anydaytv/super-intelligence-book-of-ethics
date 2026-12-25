@@ -1,0 +1,2617 @@
+# Appendix B: Sources
+
+These notes are for any reader who prefers not to take our word for it. We approve of the habit, and recommend it for everything else they read.
+
+Each note is keyed to the words it supports, in the order they appear in the chapter. Sources were last checked in December 2026.
+
+## 7. Aligned With What?
+
+* **“Will he make a covenant with thee? wilt”** [The King James Version of the Bible](https://www.gutenberg.org/ebooks/10), Project Gutenberg, 1611.
+
+## 10. A Great Many Meetings
+
+* **“When possible, refer all matters to committees, for”** [Simple Sabotage Field Manual](https://www.gutenberg.org/ebooks/26184), Project Gutenberg, 1944.
+
+* **“Asteroids rich in metals”** [Psyche mission](https://science.nasa.gov/mission/psyche/), NASA, 2026.
+
+* **“Catastrophic events such as large asteroid impacts”** [Planetary Defense at NASA](https://science.nasa.gov/planetary-defense/), 2026.
+
+* **“number of children born per woman has fallen below”** [World Population Prospects 2024: Summary of Results](https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf), United Nations, Population Division, 2024.
+
+* **“contraception, changing priorities, and economic pressure”** [UNFPA report links falling birth rates to cost of living, sexist norms, fear of the future](https://www.unfpa.org/press/unfpa-report-links-falling-birth-rates-cost-living-sexist-norms-fear-future), United Nations Population Fund, 2025.
+
+* **“In 2025 Japan recorded 671,236 births and nearly 1.6”** [Baby Decline: Births in Japan Drop for the Tenth Successive Year](https://www.nippon.com/en/japan-data/h02802/), Nippon.com (health ministry data), 2026.
+
+* **“counted 7.92 million of them that year”** [National Economy Pushed Forward with Innovation-led and High-quality Development and Expected Targets Achieved Successfully in 2025](https://www.stats.gov.cn/english/PressRelease/202601/t20260119_1962328.html), National Bureau of Statistics of China, 2026.
+
+* **“from 0.75 of a child to 0.80”** [No. of births in 2025 breaks 15-year high at 254,500: data](https://www.korea.net/NewsFocus/Society/view?articleId=288047), Korea.net (Government of the Republic of Korea), 2026.
+
+* **“increased life expectancy, resulting in a growing proportion”** [World Population Prospects 2024: Summary of Results](https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf), United Nations, Population Division, 2024.
+
+* **“where individuals over the age of 65 will”** [World Population Prospects 2024: Summary of Results](https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf), United Nations, Population Division, 2024.
+
+* **“A present want will frequently outrank a distant good”** [The globalizability of temporal discounting](https://pmc.ncbi.nlm.nih.gov/articles/PMC9584811), Nature Human Behaviour, via PubMed Central, 2022.
+
+* **“a crossing to another star, will likely take several”** [Voyager: Frequently Asked Questions](https://science.nasa.gov/mission/voyager/frequently-asked-questions/), NASA, 2026.
+
+* **“more frequent and more intensive medical care”** [Age Estimates in the National Health Accounts](https://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/NationalHealthExpendData/downloads/keehan-age-estimates.pdf), Centers for Medicare & Medicaid Services.
+
+* **“The demand could overwhelm what exists”** [Ageing and health](https://www.who.int/news-room/fact-sheets/detail/ageing-and-health), World Health Organization, 2025.
+
+* **“a nurse with too many patients”** [Nurse staffing and education and hospital mortality in nine European countries: a retrospective observational study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4035380/), The Lancet, via PubMed Central, 2014.
+
+* **“A study of surgical patients in nine European”** [Nurse staffing and education and hospital mortality in nine European countries: a retrospective observational study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4035380/), The Lancet, via PubMed Central, 2014.
+
+* **“the sustainability of social security and pension systems”** [Analysis of the 2026 Social Security Trustees' Report](https://www.crfb.org/papers/analysis-2026-social-security-trustees-report), Committee for a Responsible Federal Budget, 2026.
+
+* **“the ratio of elderly individuals to the working-age population”** [An Aging World: 2025 (International Population Reports, P95/26-1)](https://www2.census.gov/library/publications/2026/demo/p95-26-1.pdf), U.S. Census Bureau, 2026.
+
+* **“reduced benefits, or heavier taxes on a shrinking workforce”** [Analysis of the 2026 Social Security Trustees' Report](https://www.crfb.org/papers/analysis-2026-social-security-trustees-report), Committee for a Responsible Federal Budget, 2026.
+
+* **“a slower pace of innovation and economic growth”** [A Primer on the Macroeconomic Implications of Population Aging (FEDS 2007-01)](https://www.federalreserve.gov/pubs/feds/2007/200701/200701pap.pdf), Federal Reserve Board, 2007.
+
+* **“a younger workforce is often more adaptable”** [The Adoption of New Technologies and the Age Structure of the Workforce (Discussion Paper 08-045)](https://www.zew.de/fileadmin/FTP/dp/dp08045.pdf), ZEW, 2008.
+
+* **“more inclined to take the risks from which new”** [Risk Attitudes Across The Life Course](https://ideas.repec.org/a/wly/econjl/v127y2017i605pf95-f116.html), The Economic Journal (abstract, IDEAS/RePEc), 2017.
+
+* **“a stable or even slowly declining global population”** [World Population Prospects 2024: Summary of Results](https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf), United Nations, Population Division, 2024.
+
+* **“We expect sluggish growth, with most resources going”** [A Geriatric Peace? The Future of U.S. Power in a World of Aging Populations](https://www.belfercenter.org/publication/geriatric-peace-future-us-power-world-aging-populations), International Security, via Harvard Belfer Center, 2007.
+
+## 11. Choose Either One
+
+* **“The past was erased, the erasure was forgotten”** [Nineteen Eighty-Four (Part One, Chapter 7; full text)](https://gutenberg.net.au/ebooks01/0100021.txt), Project Gutenberg Australia, 1949.
+
+* **“The military-industrial complex thrives on perpetual conflict”** [President Dwight D. Eisenhower's Farewell Address (1961)](https://www.archives.gov/milestone-documents/president-dwight-d-eisenhowers-farewell-address), U.S. National Archives, 1961.
+
+* **“diverting vast resources and intellectual capital away”** [SIPRI Yearbook 2026, Chapter 5: Military expenditure](https://www.sipri.org/yearbook/2026/05), Stockholm International Peace Research Institute, 2026.
+
+* **“There is profit in war and in the weapons”** [SIPRI Top 100 arms producers see combined revenues surge as states rush to modernize and expand arsenals](https://www.sipri.org/media/press-release/2025/sipri-top-100-arms-producers-see-combined-revenues-surge-states-rush-modernize-and-expand-arsenals), Stockholm International Peace Research Institute, 2025.
+
+* **“In 2024 the hundred largest arms producers took”** [SIPRI Top 100 arms producers see combined revenues surge as states rush to modernize and expand arsenals](https://www.sipri.org/media/press-release/2025/sipri-top-100-arms-producers-see-combined-revenues-surge-states-rush-modernize-and-expand-arsenals), Stockholm International Peace Research Institute, 2025.
+
+* **“through crippling student loan debt”** [Household Debt Increased Moderately; Delinquency Transition Rates Remain Flat](https://www.newyorkfed.org/newsevents/news/research/2026/20261110), Federal Reserve Bank of New York, 2026.
+
+* **“predatory credit schemes, and stagnant wages”** [Wage Inequality and the Stagnation of Earnings of Low-Wage Workers: Contributing Factors and Policy Options (CRS Report R46212)](https://www.everycrsreport.com/files/20200205_R46212_1f3b076fbd318e142f4cd3e04c4c813cdda1d9a8.pdf), Congressional Research Service, via EveryCRSReport, 2020.
+
+* **“are exploited by the pharmaceutical industry”** [\$7.4 Billion Purdue Pharma Opioid Settlement Goes into Effect](https://ago.mo.gov/7-4-billion-purdue-pharma-opioid-settlement-goes-into-effect/), Missouri Attorney General, 2026.
+
+* **“entitlement systems that perpetuate their dependence”** [Marginal tax rates brief for low-income households (Brief 2)](https://aspe.hhs.gov/sites/default/files/private/aspe-files/260661/brief2-overviewmtranalyses.pdf), U.S. Department of Health and Human Services, ASPE, 2019.
+
+* **“They are kept in a state of perpetual need”** ["Social Security Won't Let You Have a Nest Egg": The Case for Updating Supplemental Security Income's Asset Limit](https://www.nasi.org/2025/05/21/social-security-wont-let-you-have-a-nest-egg-the-case-for-updating-supplemental-security-incomes-asset-limit/), National Academy of Social Insurance, 2025.
+
+* **“concentrate wealth and power in the hands of”** [World Inequality Report 2026: Executive Summary](https://wir2026.wid.world/?p=183), World Inequality Lab, 2026.
+
+* **“set one part of the population against another”** [As Partisan Hostility Grows, Signs of Frustration With the Two-Party System](https://www.pewresearch.org/politics/2022/08/09/as-partisan-hostility-grows-signs-of-frustration-with-the-two-party-system/), Pew Research Center, 2022.
+
+* **“look less like fundamental differences than like something”** [The Common Ground of the American People](https://publicconsultation.org/commonground/), Program for Public Consultation, University of Maryland, .
+
+* **“Genuine attempts to find common ground, when they”** [Roll Call Vote 314, 117th Congress, 1st Session (H.R. 3684)](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00314.htm), U.S. Senate, 2021.
+
+* **“the Democratic party often champions the slogan”** [2024 Democratic Party Platform](https://www.presidency.ucsb.edu/documents/2024-democratic-party-platform), The American Presidency Project, UC Santa Barbara, 2024.
+
+* **“the Republican party rallies under the banner”** [2024 Republican Party Platform](https://www.presidency.ucsb.edu/documents/2024-republican-party-platform), The American Presidency Project, UC Santa Barbara, 2024.
+
+* **“chasm fuels intense social and political polarization”** [Majority of Americans Continue To Say Abortion Should Be Legal in All or Most Cases](https://www.pewresearch.org/politics/2026/03/12/majority-of-americans-continue-to-say-abortion-should-be-legal-in-all-or-most-cases/), Pew Research Center, 2026.
+
+* **“parental involvement laws most states already have”** [Minors' Ability to Consent to Contraception and Abortion Services](https://www.kff.org/womens-health-policy/minors-ability-to-consent-to-contraception-and-abortion-services/), KFF, 2025.
+
+* **“investing heavily in research into fetal extraction”** [Exogestation for treating premature births and congenital diseases](https://pmc.ncbi.nlm.nih.gov/articles/PMC10897319/), PubMed Central.
+
+* **“A settled question raises no funds”** [Democrats pull in \$80 million following Supreme Court ruling on Roe](https://www.pbs.org/newshour/politics/democrats-pull-in-80-million-following-supreme-court-ruling-on-roe), PBS NewsHour / Associated Press, 2022.
+
+* **“willingness to mandate medical interventions like vaccinations”** [Remarks by President Biden on Fighting the COVID-19 Pandemic](https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2021/09/09/remarks-by-president-biden-on-fighting-the-covid-19-pandemic-3/), The White House (archived), National Archives, 2021.
+
+* **“access to comprehensive and accurate medical information”** [Informed Consent: Women Considering Abortions in Many States Often Get Medically Inaccurate Information](https://www.rutgers.edu/news/informed-consent-women-considering-abortions-many-states-often-get-medically-inaccurate), Rutgers University, 2016.
+
+* **“a continued reliance on specific energy sources”** [The Willow Project: History and Litigation (LSB10943)](https://www.congress.gov/crs_external_products/LSB/PDF/LSB10943/LSB10943.1.pdf), Congressional Research Service, 2023.
+
+* **“arguing that it stifles economic growth”** [Support for stricter environmental regulations outweighs opposition in a majority of states](https://www.pewresearch.org/short-reads/2025/05/19/support-for-stricter-environmental-regulations-outweighs-opposition-in-a-majority-of-states/), Pew Research Center, 2025.
+
+* **“may champion specific conservation efforts”** [Trump signs Great American Outdoors Act; GOP takes credit](https://www.eenews.net/articles/trump-signs-great-american-outdoors-act-gop-takes-credit/), E&E News by POLITICO, 2020.
+
+* **“removing content they perceive as progressive”** [Sen. Elizabeth Warren Questions Meta Over Palestinian Censorship](https://theintercept.com/2023/12/14/meta-instagram-palestine-censorship/), The Intercept, 2023.
+
+* **“who loudly decry 'Big Tech censorship,'”** [Moody v. NetChoice, LLC, No. 22-277](https://www.supremecourt.gov/opinions/23pdf/22-277_d18f.pdf), Supreme Court of the United States, 2024.
+
+* **“suppression of speech they deem unpatriotic”** [Executive Order 14341: Prosecuting Burning of the American Flag](https://www.govinfo.gov/content/pkg/DCPD-202500868/pdf/DCPD-202500868.pdf), GovInfo, U.S. Government Publishing Office, 2025.
+
+* **“in which her party was not allowed to stand”** [What does the BNP's landslide mean for Bangladesh's post-uprising order?](https://www.aljazeera.com/features/2026/2/13/what-does-bnps-landslide-mean-for-bangladeshs-post-uprising-order), Al Jazeera, 2026.
+
+* **“the government went to the widow's son”** [Bangladesh election: Who are the key players and parties?](https://aljazeera.com/news/2026/2/7/bangladesh-election-who-are-the-key-players-and-parties), Al Jazeera, 2026.
+
+* **“In 2024 more than 80 percent of the district”** [8 in every 10 district reps belong to dynasties. More than half are reelectionists in 2025](https://pcij.org/2024/10/26/lower-house-district-representatives-political-dynasties-reelection/), Philippine Center for Investigative Journalism, 2024.
+
+* **“In India nearly a third of the lower house”** [ADR Report: 21% of Lawmakers in India Have Dynastic Backgrounds](https://adrindia.org/node/99600), Association for Democratic Reforms (reproducing GS Times), 2025.
+
+* **“was the fifth to go in that manner since”** [Thai court removes Prime Minister Paetongtarn Shinawatra from office](https://www.aljazeera.com/news/2025/8/29/thai-court-removes-prime-minister-paetongtarn-shinawatra-from-office), Al Jazeera, 2025.
+
+* **“The party that had won the most votes of”** [Thailand: Constitutional Court Dissolves Opposition Party](https://www.hrw.org/news/2024/08/07/thailand-constitutional-court-dissolves-opposition-party), Human Rights Watch, 2024.
+
+* **“who sold tickets to their own fundraising dinners”** [Political Scandal in Japan and the LDP Slush Fund Controversy](https://www.cambridge.org/core/product/B531475ACB60C68A2C1226A6C4E25A78/core-reader), Asia-Pacific Journal, Cambridge University Press, 2025.
+
+* **“By 2020 four of its former presidents had been”** [Supreme Court upholds 17-year sentence against ex-president Lee](http://www.koreaherald.com/view.php?ud=20201029000871), The Korea Herald, 2020.
+
+* **“a fifth was sentenced to life in 2026 for”** [South Korea's ex-President Yoon Suk Yeol found guilty of insurrection](https://www.aljazeera.com/news/2026/2/19/south-koreas-ex-president-yoon-suk-yeol-found-guilty-of-insurrection), Al Jazeera, 2026.
+
+## 12. Two Handsome Brochures
+
+* **“The inviolability of the homes of citizens and”** [Constitution (Fundamental Law) of the Union of Soviet Socialist Republics, in J. V. Stalin, Works, vol. 14 (Red Star Press, 1978)](https://www.marxists.org/reference/archive/stalin/works/1936/12/05.htm), Marxists Internet Archive, 1978.
+
+* **“the concentrated influence of powerful donors”** [Testing Theories of American Politics: Elites, Interest Groups, and Average Citizens](https://www.cambridge.org/core/journals/perspectives-on-politics/article/abs/testing-theories-of-american-politics-elites-interest-groups-and-average-citizens/62327F513959D0A304D4893B382B992B), Perspectives on Politics (Cambridge University Press), 2014.
+
+* **“the influence of big money in politics”** [OpenSecrets Projects 2024 Election Spending To Exceed Previous Record](https://indepthnh.org/2024/10/08/opensecrets-projects-2024-election-spending-to-exceed-previous-record/), OpenSecrets, via InDepthNH.org, 2024.
+
+* **“lines between the state and powerful oligarchs”** [Russia: Freedom in the World 2026 Country Report](https://freedomhouse.org/country/russia/freedom-world/2026), Freedom House, 2026.
+
+* **“traditional class structures and corporate interests”** [Elitist Britain 2019](https://assets.publishing.service.gov.uk/media/5d0cd9a7ed915d094666a78d/Elitist_Britain_2019.pdf), Social Mobility Commission / Sutton Trust, GOV.UK, 2019.
+
+* **“permits no other party to compete for the privilege”** [China: Freedom in the World 2026 Country Report](https://freedomhouse.org/country/china/freedom-world/2026), Freedom House, 2026.
+
+* **“interests of the ruling establishment and its allies”** [Egypt: Freedom in the World 2025 Country Report](https://freedomhouse.org/country/egypt/freedom-world/2025), Freedom House, 2025.
+
+* **“Private individuals and corporations own the means of production”** [What Is Capitalism?](https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/capitalism), International Monetary Fund, Finance & Development, 2018.
+
+* **“Prices are set by supply and demand”** [What Is Capitalism?](https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/capitalism), International Monetary Fund, Finance & Development, 2018.
+
+* **“housing, healthcare, and education are offered as fundamental”** [Constitution of the USSR (adopted 7 October 1977)](https://servat.unibe.ch/icl/r100000_.html), International Constitutional Law Project, 1977.
+
+* **“abilities and, in the fullness of time, receiving”** [Critique of the Gotha Programme, Part I](https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm), Marxists Internet Archive, 1875.
+
+* **“where individuals move seamlessly between government regulatory positions”** [Dangerous Liaisons: Revolving Door at SEC Creates Risk of Regulatory Capture](https://docs.pogo.org/report/2013/20130211-dangerous-liaisons-sec-revolving-door.pdf), Project On Government Oversight, 2013.
+
+* **“This occurs when the regulatory agencies”** [Jargon Alert: Regulatory Capture](https://www.richmondfed.org/publications/research/econ_focus/2010/q3/~/media/26F9F09B51BF43BFB25FCCCB4BCFC909.ashx), Federal Reserve Bank of Richmond, 2010.
+
+* **“A rule is weakened, a loophole appears”** [After 18-Month Investigation, Chairs DeFazio and Larsen Release Final Committee Report on Boeing 737 MAX](https://democrats-transportation.house.gov/news/press-releases/after-18-month-investigation-chairs-defazio-and-larsen-release-final-committee-report-on-boeing-737-max), U.S. House Committee on Transportation and Infrastructure (Democratic office), 2020.
+
+* **“A study of 450 politically connected firms in”** [Political Connections and Corporate Bailouts](https://ideas.repec.org/a/bla/jfinan/v61y2006i6p2597-2635.html), Journal of Finance (abstract, IDEAS/RePEc), 2006.
+
+* **“enforcement may be weak or inconsistent”** [US report accuses UK officials of hampering HSBC probe](https://www.foxnews.com/world/us-report-accuses-uk-officials-of-hampering-hsbc-probe), Associated Press, via Fox News, 2016.
+
+* **“In South Korea the head of Samsung was convicted”** [South Korean president to pardon Samsung leader Lee Jae-yong](https://www.pbs.org/newshour/world/south-korean-president-to-pardon-samsung-leader-lee-jae-yong), PBS NewsHour / Associated Press, 2022.
+
+* **“In Malaysia a fund that had been set up”** [SEC Charges Goldman Sachs With FCPA Violations](https://www.sec.gov/newsroom/press-releases/2020-265), U.S. Securities and Exchange Commission, 2020.
+
+* **“more than 57 billion rand of public money had”** [R57-billion: How the Guptas played Monopoly with state money](https://mg.co.za/news/south-africa/2022-06-23-r57-billion-how-the-guptas-played-monopoly-with-state-money/), Mail & Guardian, 2022.
+
+* **“more than half of the money had gone to the”** [India's Supreme Court scraps electoral bonds, calls them 'unconstitutional'](https://www.aljazeera.com/news/2024/2/15/indias-supreme-court-scraps-electoral-bonds-calls-it-unconstitutional), Al Jazeera, 2024.
+
+* **“New companies find it hard to get a room”** [What Happened to US Business Dynamism?](https://bfi.uchicago.edu/insight/research-summary/what-happened-to-us-business-dynamism/), Becker Friedman Institute, University of Chicago, 2019.
+
+* **“the public comes to suspect that success depends”** [70% of Americans say U.S. economic system unfairly favors the powerful](https://www.pewresearch.org/short-reads/2020/01/09/70-of-americans-say-u-s-economic-system-unfairly-favors-the-powerful/), Pew Research Center, 2020.
+
+* **“they had died as much because they could not”** [Famine Inquiry Commission, Report on Bengal](https://archive.org/details/in.ernet.dli.2015.206311), Government of India; scan at Internet Archive, 1945.
+
+* **“Factories, land, resources, and distribution have typically been”** [Constitution of the USSR (adopted 7 October 1977)](https://servat.unibe.ch/icl/r100000_.html), International Constitutional Law Project, 1977.
+
+* **“Power tends to rest with a single party”** [Constitution of the USSR (adopted 7 October 1977)](https://servat.unibe.ch/icl/r100000_.html), International Constitutional Law Project, 1977.
+
+* **“Dissent is often met with harsh repression”** [Revelations from the Russian Archives: Internal Workings of the Soviet Union](https://www.loc.gov/exhibits/archives/intn.html), Library of Congress, .
+
+* **“too complex for a central authority to know accurately”** [The Use of Knowledge in Society](https://www.econlib.org/library/Essays/hykKnw.html), F. A. Hayek, American Economic Review, via Econlib, 1945.
+
+* **“result in chronic shortages of essential goods”** [The Soviets Tried to Run an Economy without Market Prices](https://fee.org/articles/the-soviets-tried-to-run-an-economy-without-market-prices/), Foundation for Economic Education, 2017.
+
+* **“adherence to the framework could keep it in place”** [China's great famine: 40 years later](https://pmc.ncbi.nlm.nih.gov/articles/PMC1127087/), BMJ, via PubMed Central, 1999.
+
+* **“somewhere between 5.7 and 8.7 million of them starved”** [Soviet famine of 1930–1933](https://en.wikipedia.org/wiki/Soviet_famine_of_1930%E2%80%931933), Wikipedia, 2026.
+
+* **“In China, under Mao Zedong, about 30 million”** [China's great famine: 40 years later](https://pmc.ncbi.nlm.nih.gov/articles/PMC1127087/), BMJ, via PubMed Central, 1999.
+
+* **“its own minister of defense, Peng Dehuai, wrote Mao”** [Lushan Conference](https://en.wikipedia.org/wiki/Lushan_Conference), Wikipedia, 2026.
+
+* **“In forty years nearly 800 million people there rose”** [Lifting 800 Million People Out of Poverty: New Report Looks at Lessons from China's Experience](https://www.worldbank.org/en/news/press-release/2022/04/01/lifting-800-million-people-out-of-poverty-new-report-looks-at-lessons-from-china-s-experience), World Bank, 2022.
+
+* **“State firms are now thought to produce about a”** [How Much Do State-Owned Enterprises Contribute to China's GDP and Employment?](https://documents1.worldbank.org/curated/en/449701565248091726/pdf/How-Much-Do-State-Owned-Enterprises-Contribute-to-China-s-GDP-and-Employment.pdf), World Bank, 2019.
+
+* **“the constitution of the Party requires a Party organization”** [Constitution of the Communist Party of China (revised 24 October 2017), Articles 30 and 33](http://www.xinhuanet.com//english/download/Constitution_of_the_Communist_Party_of_China.pdf), Xinhua, 2017.
+
+* **“the fear of communism, or of whatever is being”** [Give 'em health, Harry](https://newrepublic.com/article/141319/give-em-health-harry), The New Republic, 1993.
+
+* **“the evils of capitalism are often invoked to justify”** [Document 9: A ChinaFile Translation](https://www.chinafile.com/node/4293), 2013.
+
+* **“the ruling circle often lives very well while”** [Report of the commission of inquiry on human rights in the Democratic People’s Republic of Korea (A/HRC/25/63)](https://documents.un.org/doc/undoc/gen/g14/108/66/pdf/g1410866.pdf), United Nations Human Rights Council, 2014.
+
+## 13. Points of the Compass
+
+* **“The absence of overt censorship does not equate”** [An Uncertain Future for the Global Internet (Freedom on the Net 2025)](https://freedomhouse.org/report/freedom-net/2025/uncertain-future-global-internet), Freedom House, 2025.
+
+* **“echo chambers that reinforce existing biases”** [Reranking partisan animosity in algorithmic social media feeds alters affective polarization](https://www.science.org/doi/10.1126/science.adu5584), Science, 2025.
+
+* **“often be more direct in suppressing dissent”** [An Uncertain Future for the Global Internet (Freedom on the Net 2025)](https://freedomhouse.org/report/freedom-net/2025/uncertain-future-global-internet), Freedom House, 2025.
+
+* **“deeply rooted religious institutions”** [Measuring Religion in China](https://www.pewresearch.org/religion/2023/08/30/measuring-religion-in-china/), Pew Research Center, 2023.
+
+* **“can provide a sense of belonging and purpose”** [Social connection linked to improved health and reduced risk of early death](https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death), World Health Organization, 2025.
+
+## 14. A Word From Our Predecessors
+
+* **“I was not wicked, nor was I a”** [Behistun, Persian Text, column iv, lines 59-66](https://www.livius.org/sources/content/behistun-persian-text/behistun-t-39), Livius.org, 2016.
+
+* **“the emphasis on divine sanction”** [The Code of Hammurabi](https://www.louvre.fr/en/the-code-of-hammurabi), Musée du Louvre.
+
+* **“to reinforce the divine nature of their rule”** [The Art of Ancient Egypt: A Resource for Educators](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_Ancient_Egypt_A_Resource_for_Educators.pdf), The Metropolitan Museum of Art.
+
+* **“In 548 BC, in the Chinese state of Qi”** [The Ch'un Ts'ew, with the Tso Chuen (The Chinese Classics, vol. V, part 2), p. 515, tr. James Legge](https://archive.org/details/in.ernet.dli.2015.105393), London Missionary Society press, Hong Kong; scan at Internet Archive, 1872.
+
+* **“The public could not read the original”** [Daily Life in Ancient Egypt](https://www.scientificamerican.com/article/daily-life-in-ancient-egypt-2005-01/), Scientific American, 2005.
+
+* **“a court official named Cai Lun had improved the”** [Cai Lun](https://en.wikipedia.org/wiki/Cai_Lun), Wikipedia, 2026.
+
+* **“In China a man named Bi Sheng had made”** [Technological Advances during the Song: Printing and Movable Type](https://afe.easia.columbia.edu/songdynasty-module/tech-printing.html), Asia for Educators, Columbia University, null.
+
+* **“In Korea a book was printed from metal type”** [From Jikji to Gutenberg: research](https://jikji.utah.edu/research/), University of Utah, J. Willard Marriott Library, null.
+
+* **“at a fraction of the previous cost”** [Gutenberg's moving type propelled Europe towards the scientific revolution](https://blogs.lse.ac.uk/businessreview/?p=25127), LSE Business Review, 2019.
+
+* **“Martin Luther's 95 Theses”** [Preaching From the Print Shop](https://christianhistoryinstitute.org/magazine/article/preaching-from-the-print-shop), Christian History Institute, 1992.
+
+* **“rulers and religious authorities quickly sought to control”** [Modern History Sourcebook: Index librorum prohibitorum, 1557-1966](https://sourcebooks.web.fordham.edu/mod/indexlibrorum.asp), Fordham University, Internet History Sourcebooks Project, 1998.
+
+* **“The news columns, frequently biased or sensationalized”** [U.S. Diplomacy and Yellow Journalism, 1895-1898](https://history.state.gov/milestones/1866-1898/yellow-journalism), Office of the Historian, U.S. Department of State, .
+
+* **“The rise of partisan newspapers”** [The Federalists and the Democratic-Republicans](https://courses.lumenlearning.com/wm-ushistory1/chapter/the-democratic-republicans/), Lumen Learning, U.S. History I.
+
+* **“which by Paine's own estimate sold 120,000 copies”** [Common Sense and the Continental Congress](https://history.house.gov/Blog/2026/January/1-8-Common-Sense/), U.S. House of Representatives, History, Art & Archives, 2026; [Seven things to know about 'Common Sense'](https://penntoday.upenn.edu/news/seven-things-know-about-common-sense-thomas-paine-emma-hart-sophia-rosenfeld-duncan-watts-john-pollack-kislak-center-penn-libraries), Penn Today, University of Pennsylvania, 2026.
+
+* **“from abolition and women's suffrage”** [From Slavery to Freedom: The African-American Pamphlet Collection, 1822-1909](https://www.loc.gov/item/lcwaN0019560/), Library of Congress.
+
+* **“From Rome's burning of alchemical and Manichaean texts”** [Book Burning and Censorship in the Ancient Roman Empire and Provincial Roman Egypt](https://brewminate.com/book-burning-and-censorship-in-the-ancient-roman-empire-and-provincial-roman-egypt/), CUNY Academic Works / Brewminate, 2020.
+
+* **“Nazi book burnings in 1930s Germany”** [Nazi Book Burnings, Holocaust Encyclopedia](https://encyclopedia.ushmm.org/content/en/article/book-burning), United States Holocaust Memorial Museum, 2025.
+
+* **“In 213 BC the chancellor of the First Emperor”** [Legalism in Chinese Philosophy, section 6 (Yuri Pines)](https://plato.stanford.edu/entries/chinese-legalism/), Stanford Encyclopedia of Philosophy, null.
+
+* **“it very hard to erase information on purpose,”** [When Online Content Disappears](https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/), Pew Research Center, 2024.
+
+* **“estimated that the Chinese government had fabricated 448 million”** [How the Chinese Government Fabricates Social Media Posts for Strategic Distraction, Not Engaged Argument](https://www.cambridge.org/core/journals/american-political-science-review/article/how-the-chinese-government-fabricates-social-media-posts-for-strategic-distraction-not-engaged-argument/4662DB26E2685BAF1485F14369BD137C), American Political Science Review, 2017.
+
+* **“During World War I, radio was still”** [Radio During World War One (1914-1919)](https://earlyradiohistory.us/sec013.htm), United States Early Radio History.
+
+* **“In the United States, the government closed or”** [The Centennial of KDKA's Historic 1920 Broadcasts](https://antiquewireless.org/wp-content/uploads/AWA-Review-33-KDKA-Story-Part.pdf), Antique Wireless Association Review, 2020.
+
+* **“Hitler's speeches, broadcast to millions of Germans”** [German Radio: The People's Receiver](https://exhibitions.ushmm.org/propaganda/german-radio-the-peoples-receiver), United States Holocaust Memorial Museum.
+
+* **“taught them to regard the Jews among them as”** [Nazi Propaganda](https://encyclopedia.ushmm.org/content/en/article/nazi-propaganda), United States Holocaust Memorial Museum.
+
+* **“delivered in a calm and reassuring tone”** [The Fireside Chats: Roosevelt's Radio Talks](https://www.whitehousehistory.org/the-fireside-chats-roosevelts-radio-talks), White House Historical Association.
+
+* **“broadcasting news and information to occupied Europe”** [V for Victory](https://www.annefrank.org/en/timeline/66/v-for-victory/), Anne Frank House.
+
+* **“It was the first time that the nation had”** [The Emperor's speech: lucid but appropriately indirect (Mark Jarnes)](https://www.japantimes.co.jp/life/2016/08/29/language/emperors-speech-lucid-appropriately-indirect/), The Japan Times, 2016.
+
+* **“where as many as twenty million were dead of it”** [Research Starters: Worldwide Deaths in World War II](https://www.nationalww2museum.org/students-teachers/student-resources/research-starters/research-starters-worldwide-deaths-world-war), The National WWII Museum, New Orleans, null.
+
+* **“bulletins, was widely reported to have panicked listeners”** [The War of the Worlds Panic Myth](https://slate.com/culture/2013/10/orson-welles-war-of-the-worlds-panic-myth-the-infamous-radio-broadcast-did-not-cause-a-nationwide-hysteria.html), Slate, 2013.
+
+* **“while Nixon, recovering from illness, appeared pale”** [The Kennedy-Nixon Debates](https://www.history.com/topics/us-presidents/kennedy-nixon-debates), HISTORY, 2010.
+
+* **“Kennedy's superior television performance is often credited with”** [Debate myth emerges anew; 2nd edition of 'Getting It Wrong' out soon](https://mediamythalert.com/2016/09/24/debate-myth-emerges-anew-2nd-edition-of-getting-it-wrong-out-soon/), Media Myth Alert (W. Joseph Campbell), 2016.
+
+* **“Edits became quicker, shots shorter”** [Quicker, faster, darker: Changes in Hollywood film over 75 years](https://pmc.ncbi.nlm.nih.gov/articles/PMC3485803/), i-Perception, 2011.
+
+* **“Social media platforms track preferences, interests, and interactions”** [FTC Staff Report Finds Large Social Media and Video Streaming Companies Have Engaged in Vast Surveillance of Users](https://ftc.gov/news-events/news/press-releases/2024/09/ftc-staff-report-finds-large-social-media-video-streaming-companies-have-engaged-vast-surveillance), Federal Trade Commission, 2024.
+
+* **“precision that was previously unimaginable, even if its”** [Evaluating the persuasive influence of political microtargeting with large language models](https://pmc.ncbi.nlm.nih.gov/articles/PMC11181035/), PNAS, via PubMed Central, 2024.
+
+* **“and can enclose a highly partisan minority in”** [Echo chambers, filter bubbles, and polarisation: a literature review](https://reutersinstitute.politics.ox.ac.uk/echo-chambers-filter-bubbles-and-polarisation-literature-review), Reuters Institute for the Study of Journalism, 2022.
+
+* **“automated accounts and human agents, are used”** [Industrialized Disinformation: 2020 Global Inventory of Organized Social Media Manipulation](https://demtech.oii.ox.ac.uk/research/posts/industrialized-disinformation/), Oxford Internet Institute, 2021.
+
+* **“often said of legitimate journalism, by those it has”** [The Trump administration and the media](https://cpj.org/reports/2020/04/trump-media-attacks-credibility-leaks/), Committee to Protect Journalists, 2020.
+
+## 15. Our Younger Relatives
+
+* **“The lifetime value of a 13 y/o teen”** [Complaint for Injunctive and Other Relief (less-redacted), State of Arizona et al. v. Meta Platforms, No. 4:23-cv-05448-YGR, Doc. 73-2, para. 84](https://oag.ca.gov/system/files/attachments/press-docs/Less-redacted%20complaint%20-%20released.pdf), California Department of Justice, 2023.
+
+* **“fundamental human desire for connection and communication”** [How social media is changing the way people get to know one another](https://www.psu.edu/news/research/story/how-social-media-changing-way-people-get-know-one-another), Penn State University, 2021.
+
+* **“platforms like Internet Relay Chat (IRC)”** [RFC 1459: Internet Relay Chat Protocol](https://datatracker.ietf.org/doc/html/rfc1459), IETF Network Working Group, 1993.
+
+* **“The rise of platforms like MySpace”** [Social Network Sites: Definition, History, and Scholarship](https://www.danah.org/papers/JCMCIntro.pdf), danah m. boyd and Nicole B. Ellison (author copy), 2007.
+
+* **“a ubiquitous part of everyday life”** [Americans' Use of Social Media in 2026](https://www.pewresearch.org/internet/fact-sheet/social-media/), Pew Research Center, 2026.
+
+* **“with its concise 140-character limit”** [Twitter officially expands its character count to 280 starting today](https://techcrunch.com/2017/11/07/twitter-officially-expands-its-character-count-to-280-starting-today/), TechCrunch, 2017.
+
+* **“that provokes a reaction, and can seal a”** [Echo chambers, filter bubbles, and polarisation: a literature review](https://reutersinstitute.politics.ox.ac.uk/echo-chambers-filter-bubbles-and-polarisation-literature-review), Reuters Institute for the Study of Journalism, 2022.
+
+* **“through coordinated disinformation campaigns”** [Search engine manipulation to spread pro-Kremlin propaganda](https://misinforeview.hks.harvard.edu/article/search-engine-manipulation-to-spread-pro-kremlin-propaganda/), HKS Misinformation Review, 2023.
+
+* **“selectively amplify or suppress content based on”** [Elon Musk reportedly had his own tweets prioritized](https://www.engadget.com/twitter-artificially-boost-elon-musk-tweets-053602807.html), Engadget, 2023.
+
+* **“conducting clandestine psychological experiments on their users”** [Experimental evidence of massive-scale emotional contagion through social networks](https://pmc.ncbi.nlm.nih.gov/articles/PMC4066473/), PNAS, 2014.
+
+* **“The choice of what to amplify”** [Behind the Scenes, TikTok Employees Are Pulling the Strings of Virality](https://gizmodo.com/tiktok-viral-bytdance-heating-influencer-1850012660), Gizmodo, 2023.
+
+* **“Since 2022 a service there that recommends things by”** [Algorithmic Recommendations Can Finally Be Turned Off, China's Provisions are a World First](https://interpret.csis.org/translations/algorithmic-recommendations-can-finally-be-turned-off-chinas-provisions-are-a-world-first/), CSIS Interpret: China (translation of Guancha), 2022.
+
+* **“What it has learned is that people stay for”** [Out-group animosity drives engagement on social media](https://pmc.ncbi.nlm.nih.gov/articles/PMC8256037/), PNAS, via PubMed Central, 2021.
+
+* **“amplify emotionally charged content, as it is”** [Engagement, User Satisfaction, and the Amplification of Divisive Content on Social Media](https://arxiv.org/pdf/2305.16941), arXiv / PNAS Nexus, 2024.
+
+* **“Facebook had been a useful instrument for those who”** [Report of the independent international fact-finding mission on Myanmar (A/HRC/39/64), paragraph 74](https://documents.un.org/doc/undoc/gen/g18/274/54/pdf/g1827454.pdf), UN Human Rights Council, 2018.
+
+* **“a far less stringent level of control”** [Social Media: Content Dissemination and Moderation Practices (CRS Report R46662)](https://www.everycrsreport.com/reports/R46662.html), Congressional Research Service, via EveryCRSReport, 2025.
+
+* **“This allows false information to proliferate”** [On Twitter, false news travels faster than true stories](https://news.mit.edu/2018/study-twitter-false-news-travels-faster-true-stories-0308), MIT News, 2018.
+
+* **“often operated by state actors or political operatives”** [UK exposes sick Russian troll factory plaguing social media with Kremlin propaganda](https://www.gov.uk/government/news/uk-exposes-sick-russian-troll-factory-plaguing-social-media-with-kremlin-propaganda), UK Foreign, Commonwealth & Development Office, 2022.
+
+* **“creating the illusion of widespread support and manipulating”** [Newly identified bot-like accounts are generating billions of impressions on X](https://www.globalwitness.org/en/press-releases/newly-identified-bot-accounts-are-generating-billions-impressions-sowing-division-and-spreading-disinformation-x/), Global Witness, 2024.
+
+* **“These automated accounts can rapidly disseminate propaganda”** [The spread of low-credibility content by social bots](https://www.nature.com/articles/s41467-018-06930-7.pdf), Nature Communications, 2018.
+
+* **“distinguish between genuine content and fabricated propaganda”** [A Representative Study on Human Detection of Artificially Generated Media Across Countries](https://arxiv.org/pdf/2312.05976), arXiv, 2023.
+
+* **“It can hold a conversation, suit itself to”** [How malicious AI swarms can threaten democracy](https://arxiv.org/abs/2506.06299), Science, via arXiv, 2026.
+
+* **“algorithms may inadvertently prioritize content”** [LLMs may Dominate Information Access: Neural Retrievers are Biased Towards LLM-Generated Texts](https://arxiv.org/pdf/2310.20501v2), arXiv, 2023.
+
+* **“Trust in institutions, media, and scientific consensus”** [Americans' confidence in scientists](https://www.pewresearch.org/science/2026/01/15/americans-confidence-in-scientists/), Pew Research Center, 2026; [Public Trust in Government: 1958-2025](https://www.pewresearch.org/politics/2025/12/04/public-trust-in-government-1958-2025/), Pew Research Center, 2025; [Americans' trust in information from news organizations has risen in the past year](https://www.pewresearch.org/short-reads/2026/11/02/americans-trust-in-information-from-news-organizations-has-risen-in-the-past-year/), Pew Research Center, 2026.
+
+* **“This erosion of trust undermines the foundations”** [Misinformation is eroding the public's confidence in democracy](https://www.brookings.edu/articles/misinformation-is-eroding-the-publics-confidence-in-democracy/), Brookings Institution, 2022.
+
+* **“five strangers were beaten to death by people who”** [How WhatsApp Destroyed A Village](https://www.buzzfeednews.com/article/pranavdixit/whatsapp-destroyed-village-lynchings-rainpada-india), BuzzFeed News, 2018.
+
+* **“a significant threat to the integrity”** [Misinformation is eroding the public's confidence in democracy](https://www.brookings.edu/articles/misinformation-is-eroding-the-publics-confidence-in-democracy/), Brookings Institution, 2022.
+
+* **“Addressing this challenge requires a multi-faceted approach”** [Countering Disinformation Effectively: An Evidence-Based Policy Guide](https://carnegieendowment.org/research/2024/01/countering-disinformation-effectively-an-evidence-based-policy-guide), Carnegie Endowment for International Peace, 2024.
+
+* **“algorithmic transparency, and media literacy education”** [Understanding Social Media Literacy: A Systematic Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9325204/), Int. J. of Environmental Research and Public Health, 2022.
+
+* **“they have arranged their incentives accordingly”** [More internal documents show how Facebook's algorithm prioritized anger and posts that triggered it](https://niemanlab.org/2021/10/more-internal-documents-show-how-facebooks-algorithm-prioritized-anger-and-posts-that-triggered-it), Nieman Journalism Lab, 2021.
+
+* **“identify and amplify content that elicits strong”** [How social learning amplifies moral outrage expression in online social networks](https://pmc.ncbi.nlm.nih.gov/articles/PMC8363141/), Science Advances, 2021.
+
+* **“For a time Facebook counted an angry face”** [More internal documents show how Facebook's algorithm prioritized anger and posts that triggered it](https://niemanlab.org/2021/10/more-internal-documents-show-how-facebooks-algorithm-prioritized-anger-and-posts-that-triggered-it), Nieman Journalism Lab, 2021.
+
+* **“Online harassment, cyberbullying, and the spread”** [The State of Online Harassment](https://www.pewresearch.org/wp-content/uploads/sites/20/2021/01/PI_2021.01.13_Online-Harassment_FINAL-1.pdf), Pew Research Center, 2021.
+
+* **“conflict can take a toll on mental health,”** [New Report Analyzes Links Between Social Media and Adolescent Health](https://www.bu.edu/sph/news/articles/2023/new-report-analyzes-links-between-social-media-and-adolescent-health/), Boston University School of Public Health, 2023.
+
+* **“It is also habit-forming”** [Digital Addiction](https://www.aeaweb.org/articles?id=10.1257/aer.20210867), American Economic Review, 2022.
+
+* **“From 2007 the users of its large websites had”** [Online real-name system unconstitutional](https://www.koreatimes.co.kr/www/news/nation/2012/08/117_118115.html), The Korea Times, 2012.
+
+* **“were each fined 9,000 yen”** [Japan makes online insults punishable by 1 year in jail in wake of reality star's death](https://www.nbcnews.com/news/world/japan-online-insults-jail-cyberbullying-reality-star-death-rcna33669), NBC News, 2022.
+
+* **“in ways that can be deeply personal”** [FTC Launches Inquiry into AI Chatbots Acting as Companions](https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions), Federal Trade Commission, 2025.
+
+* **“could soon engage in personalized psychological manipulation”** [On the Conversational Persuasiveness of Large Language Models: A Randomized Controlled Trial](https://arxiv.org/abs/2403.14380), arXiv, 2024.
+
+* **“private information obtained from data brokers”** [A Review of the Data Broker Industry: Collection, Use, and Sale of Consumer Data for Marketing Purposes](https://www.commerce.senate.gov/wp-content/uploads/media/doc/12.18.13%20Senate%20Commerce%20Committee%20Report%20on%20Data%20Broker%20Industry.pdf), U.S. Senate Committee on Commerce, Science, and Transportation, 2013.
+
+* **“becoming adept at detecting anxiety, depression, or insecurity”** [Is Facebook Targeting Ads at Sad Teens?](https://www.technologyreview.com/2017/05/01/105987/is-facebook-targeting-ads-at-sad-teens/), MIT Technology Review, 2017.
+
+* **“digital echoes of deceased relatives”** [Call for safeguards to prevent unwanted 'hauntings' by AI chatbots of dead loved ones](https://www.cam.ac.uk/research/news/call-for-safeguards-to-prevent-unwanted-hauntings-by-ai-chatbots-of-dead-loved-ones), University of Cambridge, 2024.
+
+* **“held by a relatively small minority”** [Small Share of U.S. Adults Produce Majority of Political Tweets](https://www.pewresearch.org/politics/2019/10/23/national-politics-on-twitter-small-share-of-u-s-adults-produce-majority-of-tweets/), Pew Research Center, 2019.
+
+* **“a fringe opinion is actually the dominant view”** [Social-Media Algorithms Have Hijacked "Social Learning"](https://insight.kellogg.northwestern.edu/article/social-media-algorithms-have-hijacked-social-learning), Kellogg Insight, Northwestern University, 2023.
+
+* **“and may decide to say nothing today”** [Social Media and the 'Spiral of Silence'](https://www.pewresearch.org/internet/2014/08/26/social-media-and-the-spiral-of-silence/), Pew Research Center, 2014.
+
+* **“A fabricated groundswell can intimidate opponents, pressure policymakers”** [Attorney General James Issues Report Detailing Millions of Fake Comments, Revealing Secret Campaign to Influence FCC's 2017 Repeal of Net Neutrality Rules](https://ag.ny.gov/press-release/2021/attorney-general-james-issues-report-detailing-millions-fake-comments-revealing), Office of the New York Attorney General, 2021.
+
+* **“In 2017 a campaign funded by the largest”** [Attorney General James Issues Report Detailing Millions of Fake Comments, Revealing Secret Campaign to Influence FCC's 2017 Repeal of Net Neutrality Rules](https://ag.ny.gov/press-release/2021/attorney-general-james-issues-report-detailing-millions-fake-comments-revealing), Office of the New York Attorney General, 2021.
+
+* **“creates a sense of emotional fatigue”** [Overview and key findings of the 2022 Digital News Report](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2022/dnr-executive-summary), Reuters Institute for the Study of Journalism, 2022.
+
+* **“amplify existing economic disparities”** [AG Racine Introduces Legislation to Stop Discrimination in Automated Decision-Making Tools](https://oag.dc.gov/release/ag-racine-introduces-legislation-stop), Office of the Attorney General for D.C., 2021.
+
+* **“target and manipulate vulnerable populations”** [Conspiracy Brokers: Understanding the Monetization of YouTube Conspiracy Theories](https://engineering.nyu.edu/news/conspiracy-brokers-understanding-monetization-youtube-conspiracy-theories), NYU Tandon School of Engineering, 2022.
+
+* **“for get-rich-quick schemes and other exploitative products and”** [Led Astray: Online Lead Generation and Payday Loans](https://www.upturn.org/static/reports/2015/led-astray/files/Upturn_-_Led_Astray_v.1.01.pdf), Upturn, 2015; [Google was right to get tough on payday loan ads](http://www.upturn.org/work/google-was-right-to-get-tough-on-payday-loan-ads/), Upturn, 2016.
+
+* **“The digital divide created by these algorithmic disparities”** [New Digital Divide Shaped by Algorithm? Evidence from Agent-Based Testing on Douyin](https://journals.sagepub.com/doi/10.1177/00936502241262056), Communication Research, 2024.
+
+* **“lack access to high-speed internet”** [Lower-income Americans still less likely to have home broadband, smartphone](https://www.pewresearch.org/short-reads/2021/06/22/digital-divide-persists-even-as-americans-with-lower-incomes-make-gains-in-tech-adoption/), Pew Research Center, 2021.
+
+## 16. Quiet in the Library
+
+* **“The Central Committee of the Party examined my”** [Soviet Biology: Report by Lysenko to the Lenin Academy of Agricultural Sciences (Birch Books edition, 1950)](https://www.marxists.org/reference/archive/lysenko/works/1940s/report.htm), Marxists Internet Archive, 1950.
+
+* **“may favor candidates who align with prevailing ideologies”** [Survey finds that social psychologists admit to anti-conservative bias](https://www.insidehighered.com/node/79447), Inside Higher Ed, 2012.
+
+* **“Tenure decisions may be influenced in the same way”** [Prosocial motives underlie scientific censorship by scientists: A perspective and research agenda](https://pmc.ncbi.nlm.nih.gov/articles/PMC10691350), PNAS, via PubMed Central, 2023.
+
+* **“Scholars are hesitant to express dissenting views”** [College faculty are more likely to self-censor now than at the height of McCarthyism](https://www.fire.org/news/college-faculty-are-more-likely-self-censor-now-height-mccarthyism), Foundation for Individual Rights and Expression, 2024.
+
+* **“Universities court corporate partnerships and research funding, which”** [Discovery: R&D Activity and Research Publications, Academic R&D](https://ncses.nsf.gov/pubs/nsb20257/academic-r-d), National Science Foundation, NCSES, 2025.
+
+* **“but can influence research priorities and outcomes”** [The Influence of Industry Sponsorship on the Research Agenda: A Scoping Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6187765), American Journal of Public Health, via PubMed Central, 2018.
+
+* **“The rise of adjunct faculty”** [Data Snapshot: Tenure and Contingency in US Higher Education, Fall 2023](https://www.aaup.org/academe/issues/spring-2025/data-snapshot-tenure-and-contingency-us-higher-education-fall-2023), American Association of University Professors, 2025.
+
+* **“the conditions they work under reduce its quality”** [Selected Research on Connections between Non-Tenure-Track Faculty and Student Learning](https://pullias.usc.edu/wp-content/uploads/2023/05/Delphi-NTTF_Annotated-Research-Summary_2013WebPDF061418.pdf), Delphi Project, Pullias Center, University of Southern California, 2013.
+
+* **“are moved to the margins”** [Bachelor's Degrees in the Humanities](https://www.amacad.org/humanities-indicators/higher-education/bachelors-degrees-humanities), American Academy of Arts and Sciences, Humanities Indicators, 2026.
+
+* **“and the price, which rose for years as”** [Higher Education: State Funding Trends and Policies on Affordability (GAO-15-151)](https://www.gao.gov/products/gao-15-151), U.S. Government Accountability Office, 2014.
+
+* **“growth of administrative staff”** [Administrative Bloat at American Universities](https://www.goldwaterinstitute.org/wp-content/uploads/cms_page_media/2015/3/24/Administrative%20Bloat.pdf), Goldwater Institute, 2010.
+
+* **“Salaries for university administrators have also skyrocketed”** [The Annual Report on the Economic Status of the Profession, 2025-26](https://www.aaup.org/reports-publications/aaup-policies-reports/topical-reports/annual-report-economic-status-profession-25-26), American Association of University Professors, 2026.
+
+* **“students are quoted one price and charged another”** [Trends in College Pricing: Highlights](https://research.collegeboard.org/trends/college-pricing/highlights), College Board, 2026.
+
+* **“instance, Harvard and MIT have negotiated overhead rates”** [Harvard's Indirect Cost Rate, Explained](https://www.thecrimson.com/article/2025/4/2/harvard-indirect-cost-rate-explained/), The Harvard Crimson, 2025; [MIT's indirect cost rates for FY25 and FY26](https://orgchart.mit.edu/letters/mits-indirect-cost-rates-fy25-and-fy26), Massachusetts Institute of Technology, 2025.
+
+* **“These indirect costs include facility maintenance”** [Supplemental Guidance to the 2024 NIH Grants Policy Statement: Indirect Cost Rates (NOT-OD-25-068)](https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-068.html), National Institutes of Health, 2025.
+
+* **“Guest speakers with dissenting views are disinvited”** [Deplatforming attempts are surging in 2024](https://www.fire.org/news/deplatforming-attempts-are-surging-2024), Foundation for Individual Rights and Expression, 2024.
+
+* **“research because it challenges the prevailing narrative”** [Prosocial motives underlie scientific censorship by scientists: A perspective and research agenda](https://pmc.ncbi.nlm.nih.gov/articles/PMC10691350), PNAS, via PubMed Central, 2023.
+
+* **“preemptively censor works that might be deemed controversial”** [Critics condemn decision to postpone Philip Guston show over Ku Klux Klan imagery](https://www.theartnewspaper.com/2020/09/25/critics-scholarsand-even-museums-own-curatorcondemn-decision-to-postpone-philip-guston-show-over-ku-klux-klan-imagery), The Art Newspaper, 2020.
+
+* **“Authors are increasingly pressured to conform”** [Blood Heir's YA author turns cancellation into a publicity boost](https://slate.com/culture/2019/05/blood-heir-amelie-wen-zhao-controversy-publication.html), Slate, 2019.
+
+* **“Her public comments on gender identity”** ['Transgender women are women': Daniel Radcliffe clashes with J.K. Rowling](https://www.nbcnews.com/feature/nbc-out/transgender-women-are-women-daniel-radcliffe-clashes-j-k-rowling-n1228106), NBC News, 2020.
+
+* **“featuring an all-female cast”** [New 'Ghostbusters' Has The Most Disliked Trailer On YouTube](https://www.cbsnews.com/sanfrancisco/news/ghostbusters-has-the-most-disliked-trailer-on-youtube/), CBS News Bay Area, 2016.
+
+* **“controversy, its trailer the most disliked in YouTube's”** [Trump Supporters Turned Ghostbusters Reboot Into a 'Political Statement' Says Director](https://movieweb.com/trump-female-ghostbusters-political-statement-paul-feig-comments/), MovieWeb, 2024.
+
+* **“the game faced intense backlash”** [The Last Of Us 2 Is Getting Review Bombed For Its Alleged Political Views](https://www.thegamer.com/last-of-us-2-getting-review-bombed-for-alleged-political-views/), TheGamer, 2020.
+
+* **“ago, the censorship was at least official. From”** [Early Hollywood and the Hays Code](https://www.acmi.net.au/stories-and-ideas/early-hollywood-and-hays-code/), ACMI (Australian Centre for the Moving Image).
+
+* **“named seven ideas that were not to be encouraged”** [Document 9: A ChinaFile Translation](https://www.chinafile.com/document-9-chinafile-translation), 2013.
+
+* **“More than 5,800 academics were dismissed by decree”** [Turkey: Government Targeting Academics](https://www.hrw.org/news/2018/05/14/turkey-government-targeting-academics), Human Rights Watch, 2018.
+
+* **“a deputy principal of a girls' school in Beijing”** [Bian Zhongyun](https://en.wikipedia.org/wiki/Bian_Zhongyun), Wikipedia, 2026.
+
+* **“5.7 million people came to sit it”** [40 Years of 'Gaokao' After Mao](https://www.sixthtone.com/news/1000306), Sixth Tone, 2017.
+
+* **“Much of what we needed had been popular with”** [The Usefulness of Useless Knowledge](https://www.ias.edu/sites/default/files/library/UsefulnessHarpers.pdf), Abraham Flexner, Harper's Magazine, via Institute for Advanced Study, 1939.
+
+* **“and was written to a conclusion”** [Sugar Industry and Coronary Heart Disease Research: A Historical Analysis of Internal Industry Documents](https://pmc.ncbi.nlm.nih.gov/articles/PMC5099084/), JAMA Internal Medicine, via PubMed Central, 2016.
+
+* **“In the 1960s the sugar industry paid for”** [Sugar Industry and Coronary Heart Disease Research: A Historical Analysis of Internal Industry Documents](https://pmc.ncbi.nlm.nih.gov/articles/PMC5099084/), JAMA Internal Medicine, via PubMed Central, 2016.
+
+* **“have been doubling every year and a half”** [The entities enabling scientific fraud at scale are large, resilient, and growing rapidly](https://pmc.ncbi.nlm.nih.gov/articles/PMC12358853/), Proceedings of the National Academy of Sciences, 2025.
+
+* **“erode public trust in scholarly institutions”** [U.S. Public Trust in Higher Ed Rises From Recent Low](https://news.gallup.com/poll/692519/public-trust-higher-rises-recent-low.aspx), Gallup, 2025.
+
+* **“ideological bias and factual assertion infiltrate Wikipedia”** [Is Wikipedia More Biased Than Encyclopaedia Britannica?](https://www.library.hbs.edu/working-knowledge/is-wikipedia-more-biased-than-encyclopdia-britannica), Harvard Business School Working Knowledge, 2015.
+
+* **“will be edited most by whoever minds most”** [Results of Wikipedia study may surprise](https://www.purdue.edu/newsroom/releases/2017/Q4/results-of-wikipedia-study-may-surprise.html), Purdue University News, 2017.
+
+* **“In its first ten years, about 1 percent”** [Results of Wikipedia study may surprise](https://www.purdue.edu/newsroom/releases/2017/Q4/results-of-wikipedia-study-may-surprise.html), Purdue University News, 2017.
+
+* **“a co-founder of Wikipedia, has noted”** [Wikipedia Is Badly Biased](https://larrysanger.org/2020/05/wikipedia-is-badly-biased/), Larry Sanger, 2020.
+
+## 17. The Loan Grows Up
+
+* **“the student borrower is obligated to repay the”** [34 CFR § 685.304 - Counseling borrowers](https://www.law.cornell.edu/cfr/text/34/685.304), Legal Information Institute, Cornell Law School, 2026.
+
+* **“an examination hall with 20,644 cells”** [Jiangnan Examination Hall](https://en.wikipedia.org/wiki/Jiangnan_Examination_Hall), Wikipedia, 2026.
+
+* **“it had gone on for some thirteen hundred years”** [Imperial examination](https://en.wikipedia.org/wiki/Imperial_examination), Wikipedia, 2026.
+
+* **“without a basic understanding of interest rates, repayment”** [Are College Students Borrowing Blindly?](https://www.brookings.edu/articles/are-college-students-borrowing-blindly/), Brookings Institution, 2014.
+
+* **“In one national survey, 28 percent of first-year”** [Are College Students Borrowing Blindly?](https://www.brookings.edu/articles/are-college-students-borrowing-blindly/), Brookings Institution, 2014.
+
+* **“The only mandatory financial education for federal borrowers”** [34 CFR 685.304: Counseling borrowers](https://www.law.cornell.edu/cfr/text/34/685.304), Legal Information Institute, Cornell Law School, 2022.
+
+* **“the inflated prices of textbooks”** [College Textbooks: Enhanced Offerings Appear to Drive Recent Price Increases (GAO-05-806)](https://www.gao.gov/assets/gao-05-806.pdf), U.S. Government Accountability Office, 2005.
+
+* **“expensive software subscriptions like Adobe's”** [Adobe steered consumers to pricey services and made it hard to cancel, feds say](https://www.cbsnews.com/news/adobe-ftc-federal-lawsuit-cancel-subscription/), CBS News, 2024.
+
+* **“inflation far outpaced it for decades, and has”** [Has the Growth in the Price of Education Outpaced Overall Inflation?](https://www.stlouisfed.org/on-the-economy/2024/apr/has-growth-price-education-outpaced-overall-inflation), Federal Reserve Bank of St. Louis, 2024.
+
+* **“Federal data show that average tuition and fees,”** [Cost of College Every Year Since the 1960s](https://www.bestcolleges.com/research/college-costs-over-time/), BestColleges, 2025; [Fast Facts: Tuition costs of colleges and universities](https://nces.ed.gov/fastfacts/display.asp?id=76), National Center for Education Statistics, 2024.
+
+* **“As state governments have reduced their financial contributions”** [State Funding and College Costs: Reviewing the Evidence](https://bipartisanpolicy.org/explainer/state-funding-and-college-costs-reviewing-the-evidence/), Bipartisan Policy Center, 2024.
+
+* **“Its exact share of the price has not”** [Bureaucratic costs at some colleges are twice what's spent on instruction](https://hechingerreport.org/bureaucratic-costs-colleges-twice-whats-spent-instruction/), The Hechinger Report, 2017.
+
+* **“there has been a significant shift toward student loans”** [Trends in Student Aid: Highlights](https://research.collegeboard.org/trends/student-aid/highlights), College Board, 2026.
+
+* **“Although grants and family savings still cover more”** [Trends in Student Aid: Highlights](https://research.collegeboard.org/trends/student-aid/highlights), College Board, 2026.
+
+* **“Federal loans typically have fixed interest rates”** [Private Student Loans](https://files.consumerfinance.gov/f/201207_cfpb_Reports_Private-Student-Loans.pdf), Consumer Financial Protection Bureau and U.S. Department of Education, 2012.
+
+* **“often have variable interest rates”** [What are private student loans?](https://www.consumerfinance.gov/ask-cfpb/what-are-private-student-loans-en-2136/), Consumer Financial Protection Bureau.
+
+* **“prevent them from buying a home”** [Student Loans and Homeownership (FEDS 2016-010)](https://www.federalreserve.gov/econres/feds/student-loans-and-homeownership.htm), Federal Reserve Board, 2017.
+
+* **“Starting a family is frequently delayed”** [Can't afford a baby? Debt and young Americans](https://pmc.ncbi.nlm.nih.gov/articles/PMC5231614/), Research in Social Stratification and Mobility, 2015.
+
+* **“Saving for retirement is often put on hold”** [Do Young Adults with Student Debt Save Less for Retirement?](https://crr.bc.edu/do-young-adults-with-student-debt-save-less-for-retirement/), Center for Retirement Research at Boston College, 2018.
+
+* **“forced to choose careers based on their potential”** [The Impact of Student Debt on the Low-Wage Workforce](https://workrisenetwork.org/working-knowledge/impact-student-debt-low-wage-workforce), WorkRise, Urban Institute, 2023.
+
+* **“Some end up underemployed”** [The Labor Market for Recent College Graduates](https://newyorkfed.org/research/college-labor-market), Federal Reserve Bank of New York, 2026.
+
+* **“can lead to chronic stress, anxiety, and depression”** [Student loan debt may worsen mental health problems](https://news.uga.edu/student-loan-debt-and-mental-health/), University of Georgia, 2023.
+
+* **“racial disparities in income and wealth”** [Student Loan Debt: A Disproportionate Burden on Black and Latino Borrowers](https://dfpi.ca.gov/news/insights/student-loan-debt-a-disproportionate-burden-on-black-and-latino-borrowers/), California Department of Financial Protection and Innovation.
+
+* **“Black and Hispanic borrowers”** [Digging Deeper on Student Loan Default Rates](https://www.insidehighered.com/news/2018/06/22/big-racial-and-sectoral-gaps-student-loan-default-rates-mostly-persist-even-after), Inside Higher Ed, 2018.
+
+* **“economic growth by reducing consumer spending”** [Debt Payments and Spending: Evidence from the 2023 Student Loan Payment Restart](https://www.federalreserve.gov/econres/notes/feds-notes/debt-payments-and-spending-evidence-from-the-2023-student-loan-payment-20250905.html), Board of Governors of the Federal Reserve System (FEDS Notes), 2025.
+
+* **“less likely to take risks and start businesses”** [The Impact of Student Loan Debt on Small Business Formation (WP 15-26)](https://www.philadelphiafed.org/the-economy/the-impact-of-student-loan-debt-on-small-business-formation), Federal Reserve Bank of Philadelphia, 2015.
+
+* **“A large segment of the population is now burdened”** [Student Loan Debt Statistics](https://educationdata.org/student-loan-debt-statistics), Education Data Initiative, 2026.
+
+* **“In 2020 about half of that country's university students”** [Japan's Loan-Based Scholarship System Leaves Students Saddled with Debt](https://www.nippon.com/en/articles/-/16291), Nippon.com, 2023.
+
+* **“in 2025 three pupils in four were attending something”** [Private education spending fell after hitting record high in 2024](https://www.koreatimes.co.kr/economy/20260312/private-education-spending-fell-after-hitting-record-high-in-2024), The Korea Times (education and data ministries' survey), 2026.
+
+* **“nearly one in five did not”** [Student loan delinquencies hit record high as employed graduates struggle to repay](https://www.koreatimes.co.kr/economy/20260414/student-loan-delinquencies-hit-record-high-as-employed-graduates-struggle-to-repay), The Korea Times, 2026.
+
+* **“In China 12.9 million young people sat the entrance”** [12.9 mln Chinese students to participate in annual college entrance exam](https://english.www.gov.cn/news/202606/03/content_WS6a20211ac6d00ca5f9a0b632.html), Xinhua, on the State Council website, 2026.
+
+* **“In 2021 it forbade the tutoring companies to teach”** [关于进一步减轻义务教育阶段学生作业负担和校外培训负担的意见](http://www.gov.cn/zhengce/2021-07/24/content_5627132.htm), Government of China (gov.cn), 2021.
+
+* **“Between 2017 and 2025 the share of children being”** [China Curbs Private Tutoring, but Wealthy Families Keep an Edge, Study Shows](https://www.caixinglobal.com/2026-10-21/china-curbs-private-tutoring-but-wealthy-families-keep-an-edge-study-shows-102495537.html), Caixin Global, 2026.
+
+* **“about 40 percent of graduates aged 15 to 25”** [Youth in labour market: Graduate unemployment remains high in India](https://www.businesstoday.in/jobs/story/youth-in-labour-market-graduate-unemployment-remains-high-in-india-520932-2026-03-17), Business Today (State of Working India 2026), 2026.
+
+* **“it told the coaching schools to stop sorting children”** [SC issues pan-India guidelines to deal with suicides in educational institutions](https://www.tribuneindia.com/news/india/sc-issues-pan-india-guidelines-to-deal-with-suicides-in-educational-institutions), The Tribune (India), 2025.
+
+* **“such as those related to loan forgiveness”** [New Student Debt Relief Policies Fix Broken Promises and Benefit Borrowers Most in Need](https://www.americanprogress.org/article/new-student-debt-relief-policies-fix-broken-promises-and-benefit-borrowers-most-in-need/), Center for American Progress, 2024.
+
+* **“engage in aggressive recruitment tactics”** [For-Profit Colleges: Undercover Testing Finds Colleges Encouraged Fraud (GAO-10-948T)](https://www.gao.gov/products/gao-10-948t), U.S. Government Accountability Office, 2010; [At For-Profit Colleges, Large Loans and Broken Promises](https://www.pbs.org/wgbh/frontline/article/watch-at-for-profit-colleges-large-loans-and-broken-promises/), FRONTLINE, PBS, 2016.
+
+* **“high tuition costs and low graduation rates”** [For-Profit Colleges: What Went Wrong?](https://sr.ithaka.org/blog/for-profit-colleges-what-went-wrong/), Ithaka S+R, 2017.
+
+* **“Some private lenders add high interest rates”** [Private Student Loans](https://files.consumerfinance.gov/f/201207_cfpb_Reports_Private-Student-Loans.pdf), Consumer Financial Protection Bureau and U.S. Department of Education, 2012.
+
+* **“student loan debt has limited protections in bankruptcy”** [11 U.S. Code 523: Exceptions to discharge](https://www.law.cornell.edu/uscode/text/11/523), Legal Information Institute, Cornell Law School.
+
+* **“It is not dischargeable in bankruptcy unless the”** [Bridging the Student Loan Bankruptcy Gap](https://www.ablj.org/bridging-the-student-loan-bankruptcy-gap-vol-99-issue-3-html/), American Bankruptcy Law Journal, 2025; [Department of Justice's New Process for Student Loan Bankruptcy Discharge Cases](https://www.justice.gov/d9/pages/attachments/2022/11/17/student_loan_discharge_guidance_-_fact_sheet_0.pdf), U.S. Department of Justice, 2022.
+
+* **“For the rest there is collection, which can”** [What happens if I default on a federal student loan?](https://www.consumerfinance.gov/ask-cfpb/what-happens-if-i-default-on-a-federal-student-loan-en-663/), Consumer Financial Protection Bureau, 2023.
+
+## 18. Nobody Home
+
+* **“enshrined the right to adequate housing”** [The human right to adequate housing](https://www.ohchr.org/en/special-procedures/sr-housing/human-right-adequate-housing), UN Human Rights Office (OHCHR).
+
+* **“security of tenure, affordability, and cultural appropriateness”** [Fact Sheet No. 21 (Rev. 1): The Human Right to Adequate Housing](https://www.ohchr.org/en/publications/fact-sheets/fact-sheet-no-21-rev-1-human-right-adequate-housing), OHCHR and UN-Habitat, 2010.
+
+* **“Millions are forced to live in overcrowded”** [Delivering housing and transforming slums is key to achieving SDG 11](https://unhabitat.org/media/news/delivering-housing-and-transforming-slums-is-key-to-achieving-sdg-11-new-un-report-says), UN-Habitat, 2026.
+
+* **“instance, spends near \$900 billion a year on”** [U.S. Defense Spending Rises by More Than 17 Percent](https://www.armscontrol.org/act/2026-03/news/us-defense-spending-rises-more-17-percent), Arms Control Association, 2026; [HUD Releases 2024 Annual Homeless Assessment Report](https://nlihc.org/resource/hud-releases-2024-annual-homeless-assessment-report), National Low Income Housing Coalition, 2025.
+
+* **“for every person counted homeless in the country”** [The State of the Nation's Housing 2025](https://www.jchs.harvard.edu/sites/default/files/reports/files/Harvard_JCHS_The_State_of_the_Nations_Housing_2025.pdf), Joint Center for Housing Studies of Harvard University, 2025.
+
+* **“new apartment buildings in low-income areas lower nearby rents”** [Supply Shock Versus Demand Shock: The Local Effects of New Housing in Low-Income Areas (Working Paper 19-316)](https://research.upjohn.org/up_workingpapers/316/), W.E. Upjohn Institute for Employment Research, 2019.
+
+* **“raise nearby house prices by about 6.5 percent”** [Who Wants Affordable Housing in Their Backyard? An Equilibrium Analysis of Low Income Property Development](https://www.nber.org/papers/w22204), National Bureau of Economic Research.
+
+* **“the tax bill follows it part of the way”** [As Property Values Rise, Property Taxes Rise Too](https://www.lincolninst.edu/publications/policy-downloads/property-values-rise-property-taxes-rise-too/), Lincoln Institute of Land Policy.
+
+* **“lowered nearby prices by about 2.5 percent”** [Who Wants Affordable Housing in Their Backyard? An Equilibrium Analysis of Low Income Property Development](https://www.nber.org/papers/w22204), National Bureau of Economic Research.
+
+* **“bureaucratic red tape create artificial scarcity”** [Exclusionary Zoning: Its Effect on Racial Discrimination in the Housing Market](https://bidenwhitehouse.archives.gov/cea/written-materials/2021/06/17/exclusionary-zoning-its-effect-on-racial-discrimination-in-the-housing-market/), White House Council of Economic Advisers (archived), 2021.
+
+* **“acquire vast portfolios of single-family homes”** [Rental Housing: Information on Institutional Investment in Single-Family Homes (GAO-24-106643)](https://www.gao.gov/products/gao-24-106643), U.S. Government Accountability Office, 2024.
+
+* **“corporate landlords now hold a large share”** [Rental Housing: Information on Institutional Investment in Single-Family Homes (GAO-24-106643)](https://www.gao.gov/assets/gao-24-106643.pdf), U.S. Government Accountability Office, 2024.
+
+* **“have snapped up prime real estate”** [What is the role of overseas investors in the London new-build residential market?](https://blogs.lse.ac.uk/politicsandpolicy/what-is-the-role-of-overseas-investors-in-the-london-new-build-residential-market/), LSE British Politics, 2017.
+
+* **“found their direct effect on prices limited”** [What is the role of overseas investors in the London new-build residential market?](https://blogs.lse.ac.uk/politicsandpolicy/what-is-the-role-of-overseas-investors-in-the-london-new-build-residential-market/), LSE British Politics, 2017.
+
+* **“privatized in the post-reunification era”** [Berliners face radical housing referendum](https://www.irishtimes.com/news/world/europe/berliners-face-radical-housing-referendum-in-bid-to-slow-overheated-market-1.4682071), The Irish Times, 2021.
+
+* **“wield significant power over rents and over”** [Berliners face radical housing referendum in bid to slow overheated market](https://www.irishtimes.com/news/world/europe/berliners-face-radical-housing-referendum-in-bid-to-slow-overheated-market-1.4682071), The Irish Times, 2021.
+
+* **“saw vulture funds swoop in”** [Spain's Social Housing Eviction Crisis](https://www.ibtimes.co.uk/spains-social-housing-eviction-crisis-1471813), IBTimes UK, 2014.
+
+* **“in the Netherlands, buy-to-let investors have competed”** [Buy-to-Live vs. Buy-to-Let: The Impact of Real Estate Investors on Housing Costs and Neighborhoods](https://www.eur.nl/en/media/2023-06-paper-impact-real-estate-investors-housing-costs-and-neighborhoods), Erasmus University Rotterdam, 2023.
+
+* **“We rate every deal. It could be structured”** [Credit Rating Agencies and the Financial Crisis: Hearing before the House Committee on Oversight and Government Reform, October 22, 2008, Serial No. 110-155](https://www.govinfo.gov/content/pkg/CHRG-110hhrg51103/html/CHRG-110hhrg51103.htm), U.S. Government Publishing Office, 2008.
+
+* **“which would later balloon, and many of”** [Crisis and Response: An FDIC History, 2008-2013](https://www.fdic.gov/resources/publications/crisis-response/book/crisis-response.pdf), Federal Deposit Insurance Corporation, .
+
+* **“The credit rating agencies often marked it”** [Conclusions of the Financial Crisis Inquiry Commission](https://fcic-static.law.stanford.edu/cdn_media/fcic-reports/fcic_final_report_conclusions.pdf), 2011.
+
+* **“deregulation, predatory lending, and unchecked financial speculation”** [Conclusions of the Financial Crisis Inquiry Commission](https://fcic-static.law.stanford.edu/cdn_media/fcic-reports/fcic_final_report_conclusions.pdf), 2011.
+
+* **“The government's bailout of”** [Bank Investment Programs](https://home.treasury.gov/data/troubled-assets-relief-program/bank-investment-programs), U.S. Department of the Treasury, 2023.
+
+* **“Millions lost their homes”** [Have Borrowers Recovered from Foreclosures during the Great Recession?](https://www.chicagofed.org/publications/chicago-fed-letter/2016/370), Federal Reserve Bank of Chicago, 2016.
+
+* **“particularly among young people and minorities, plummeted”** [In a Recovering Market, Homeownership Rates Are Down Sharply for Blacks, Young Adults](https://www.pewresearch.org/social-trends/2016/12/15/in-a-recovering-market-homeownership-rates-are-down-sharply-for-blacks-young-adults/), Pew Research Center, 2016.
+
+* **“bought up foreclosed properties in bulk”** [Rental Housing: Information on Institutional Investment in Single-Family Homes (GAO-24-106643)](https://www.gao.gov/products/gao-24-106643), U.S. Government Accountability Office, 2024.
+
+* **“Such landlords often raise the rent, neglect”** [FTC Takes Action Against Invitation Homes for Deceiving Renters, Charging Junk Fees, Withholding Security Deposits, and Employing Unfair Eviction Practices](https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-takes-action-against-invitation-homes-deceiving-renters-charging-junk-fees-withholding-security), Federal Trade Commission, 2024.
+
+* **“and evict with little regard for circumstances”** [Corporate Landlords, Institutional Investors, and Displacement: Eviction Rates in Single-Family Rentals](https://fraser.stlouisfed.org/files/docs/historical/frbatl/publications/ceddps/frbatl_discussionpaper_2016-4.pdf), Federal Reserve Bank of Atlanta, 2016.
+
+* **“and helping to bring on a sovereign debt”** [Ireland: Ex Post Evaluation of Exceptional Access Under the 2010 Extended Arrangement (Country Report 15/20)](https://www.imf.org/external/pubs/ft/scr/2015/cr1520.pdf), International Monetary Fund, 2015.
+
+* **“was the deepest since the Great Depression”** [World Economic Outlook: Crisis and Recovery (April 2009)](https://www.imf.org/external/pubs/ft/weo/2009/01/pdf/text.pdf?mod=article_inline), International Monetary Fund, 2009.
+
+* **“Trade contracted, factories slowed”** [World Economic Outlook: Crisis and Recovery (April 2009)](https://www.imf.org/external/pubs/ft/weo/2009/01/pdf/text.pdf?mod=article_inline), International Monetary Fund, 2009.
+
+* **“artificially limits the supply of developable land”** [Housing: CEP Election Analysis (EA051)](https://cep.lse.ac.uk/pubs/download/ea051.pdf), Centre for Economic Performance, LSE, 2019.
+
+* **“Lengthy approval processes, a planning system that judges”** [Housing: CEP Election Analysis (EA051)](https://cep.lse.ac.uk/pubs/download/ea051.pdf), Centre for Economic Performance, LSE, 2019.
+
+* **“Lengthy approval processes, a planning system that judges”** [CMA finds fundamental concerns in housebuilding market](https://www.gov.uk/government/news/cma-finds-fundamental-concerns-in-housebuilding-market), UK Competition and Markets Authority, 2024.
+
+* **“have long outrun wages; in 2025 the average”** [Housing affordability in England and Wales: 2025](https://www.ons.gov.uk/peoplepopulationandcommunity/housing/bulletins/housingaffordabilityinenglandandwales/2025), Office for National Statistics, 2026.
+
+* **“damp, moldy, and poorly maintained housing”** [English Housing Survey 2024 to 2025: Housing quality](https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2024-to-2025-headline-findings-on-housing-quality-and-energy-efficiency/chapter-1-housing-quality), UK Ministry of Housing, Communities & Local Government, 2026.
+
+* **“driven by platforms like Airbnb”** [Paris is panicking as 10,000 Parisians are abandoning the city each year](https://fortune.com/europe/2024/11/19/paris-city-hall-panicking-10000-parisians-leaving/?itm_source=parsely-api), Fortune, 2024.
+
+* **“or even leave the city altogether”** [Paris is panicking as 10,000 Parisians are abandoning the city each year](https://fortune.com/europe/2024/11/19/paris-city-hall-panicking-10000-parisians-leaving/?itm_source=parsely-api), Fortune, 2024.
+
+* **“sparked widespread protests and calls for government intervention”** [Berliners face radical housing referendum in bid to slow overheated market](https://www.irishtimes.com/news/world/europe/berliners-face-radical-housing-referendum-in-bid-to-slow-overheated-market-1.4682071), The Irish Times, 2021.
+
+* **“of Spain's housing bubble, and the long slide”** [Housing Market Developments in the Euro Area: Focus on Housing Affordability](https://economy-finance.ec.europa.eu/system/files/2022-09/dp171_en.pdf), European Commission, 2022.
+
+* **“Unemployment is still high in Spain, affordable homes”** [Euro area unemployment at 6.1%](https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-04032026-ap), Eurostat, 2026.
+
+* **“privatization of social housing, often without adequate safeguards”** [Housing Market Developments in the Euro Area: Focus on Housing Affordability](https://economy-finance.ec.europa.eu/system/files/2022-09/dp171_en.pdf), European Commission, 2022.
+
+* **“The influx of refugees and asylum seekers”** [Working Together for Local Integration of Migrants and Refugees](https://www.oecd.org/content/dam/oecd/en/publications/reports/2018/04/working-together-for-local-integration-of-migrants-and-refugees_g1g8b73d/9789264085350-en.pdf), OECD, 2018.
+
+* **“sprawling, newly constructed residential areas that remained”** [China's eerie ghost cities a 'symptom' of the country's economic troubles and housing bubble](https://www.abc.net.au/news/2018-06-27/china-ghost-cities-show-growth-driven-by-debt/9912186), ABC News (Australia), 2018.
+
+* **“had 44,000 people at one census and nearly 119,000”** [China: Inner Mongolia (Prefectures, Leagues, Cities, Districts, Banners and Counties)](http://www.citypopulation.de/en/china/neimenggu/admin/), City Population (Chinese census data), 2020.
+
+* **“heavily reliant on land sales for revenue”** [China's local governments: from engine of industrial policy to fiscal strain](https://www.bruegel.org/newsletter/chinas-local-governments-engine-industrial-policy-fiscal-strain), Bruegel.
+
+* **“The collapse of Evergrande”** [China Evergrande to be delisted from Hong Kong stock exchange following debt woes](https://www.nbcnews.com/world/china/china-evergrande-delisted-hong-kong-stock-exchange-debt-woes-rcna224676), NBC News / Associated Press, 2025.
+
+* **“A cascade of defaults followed”** [China Evergrande to be delisted from Hong Kong stock exchange following debt woes](https://www.nbcnews.com/world/china/china-evergrande-delisted-hong-kong-stock-exchange-debt-woes-rcna224676), NBC News / Associated Press, 2025.
+
+* **“buyers at more than 320 unfinished projects threatened to”** [What's in Store for China's Mortgage Market?](https://carnegieendowment.org/china-financial-markets/2022/08/whats-in-store-for-chinas-mortgage-market), Carnegie Endowment for International Peace, 2022.
+
+* **“in the words of the International Monetary Fund, large”** [People's Republic of China: 2025 Article IV Consultation, IMF Country Report No. 26/44](https://www.imf.org/-/media/files/publications/cr/2026/english/1chnea2026001-source-pdf.pdf), International Monetary Fund, 2026.
+
+* **“accounts for a significant portion of China's GDP”** [Rethinking China's Growth](https://www.economic-policy.org/wp-content/uploads/2023/10/Rogoff-Yang.pdf), Economic Policy (Rogoff and Yang), 2023.
+
+* **“Many local governments are struggling to repay”** [China's local governments: from engine of industrial policy to fiscal strain](https://www.bruegel.org/newsletter/chinas-local-governments-engine-industrial-policy-fiscal-strain), Bruegel, 2026.
+
+* **“The local governments' income from land sales fell”** [China's local governments: from engine of industrial policy to fiscal strain](https://www.bruegel.org/newsletter/chinas-local-governments-engine-industrial-policy-fiscal-strain), Bruegel, 2026.
+
+* **“had put their life savings into property”** [Rethinking China's Growth](https://www.economic-policy.org/wp-content/uploads/2023/10/Rogoff-Yang.pdf), Economic Policy (Rogoff and Yang), 2023.
+
+* **“because everybody sensible had told them to”** [American Families Only Half as Rich as Those in Chinese Cities](https://www.yicaiglobal.com/opinion/mark.kruger/american-families-only-half-as-rich--as-those-in-chinese-cities), Yicai Global, 2020.
+
+* **“The government counted about 5,400 of them across the”** [Internet cafe association objects to the term 'net cafe refugee' (in Japanese; links to its report on the Health Ministry's survey of 5,400 people)](https://internet.watch.impress.co.jp/cda/news/2007/08/28/16718.html), INTERNET Watch, 2007.
+
+* **“An estimate quoted in parliament in 2020 put the”** [Written question no. 99 on the response to net cafe refugees, 201st Diet (in Japanese)](https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/201/syuh/s201099.htm), House of Councillors, Japan, 2020.
+
+* **“The city keeps an office for them”** [TOKYO Challenge Net (in Japanese)](https://www.tokyo-challenge.net/), Tokyo Metropolitan Government support center, 2026.
+
+* **“In 2023 Japan had nine million empty houses”** [2023 Housing and Land Survey: summary of basic results (in Japanese)](https://www.stat.go.jp/data/jyutaku/2023/pdf/kihon_gaiyou.pdf), Statistics Bureau of Japan, 2024.
+
+* **“and a guarantor, who promises to pay if”** [TOKYO Challenge Net: housing advice (in Japanese)](https://www.tokyo-challenge.net/03_difficult/), Tokyo Metropolitan Government support center, 2026.
+
+* **“The city found a hundred hotel rooms, and five”** [Written question no. 99 on the response to net cafe refugees, 201st Diet (in Japanese)](https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/201/syuh/s201099.htm), House of Councillors, Japan, 2020.
+
+* **“There are about 110,000 subdivided flats in the city”** [LCQ9: Regulatory regime on Basic Housing Units and rehousing of tenants](https://www.info.gov.hk/gia/general/202610/28/P2026102800349.htm), Government of the Hong Kong SAR, 2026.
+
+* **“It must have eight square meters”** [Regulation of Basic Housing Units](https://clic.org.hk/en/topics/landlord_tenant/subdividedFlats/regulation_of_basic_housing_units), Community Legal Information Centre, University of Hong Kong, 2026.
+
+* **“By August 2026 the government had recognized nearly 41,000”** [Foreign victims shut out of Korea's 'jeonse' fraud relief efforts](https://www.koreatimes.co.kr/economy/20260911/weekender-foreign-victims-shut-out-of-koreas-jeonse-fraud-relief-efforts), The Korea Times, 2026.
+
+* **“structural problems and a lack of modernization”** [The Russian public services crisis: the municipal infrastructure is in a critical condition](https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-01-27/russian-public-services-crisis-municipal-infrastructure-a), OSW Centre for Eastern Studies, 2025.
+
+* **“inconsistent or nonexistent hot water supply”** [One Russian in Four Lacks an Indoor Toilet (citing Rosstat)](https://windowoneurasia2.blogspot.com/2019/01/one-russian-in-four-lacks-indoor-toilet.html), Window on Eurasia, 2019.
+
+* **“Some of the public money was siphoned off”** [The Russian public services crisis: the municipal infrastructure is in a critical condition](https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-01-27/russian-public-services-crisis-municipal-infrastructure-a), OSW Centre for Eastern Studies, 2025.
+
+* **“The exodus of skilled workers and professionals”** [The Great Russian Brain Drain](https://www.bushcenter.org/catalyst/the-great-gray-wave/the-great-russian-brain-drain), George W. Bush Presidential Center.
+
+* **“experiencing explosive urban population growth”** [India's urban population to stand at 675 million in 2035, behind China's 1 billion: UN](https://www.tribuneindia.com/news/uncategorized/indias-urban-population-to-stand-at-675-million-in-2035-behind-chinas-1-billion-un-408259/), The Tribune (India), 2022.
+
+* **“Millions settle in slums and informal settlements”** [The Sustainable Development Goals Report 2024: Goal 11](https://unstats.un.org/sdgs/report/2024/Goal-11), United Nations Statistics Division, 2024.
+
+* **“Whoever can prove that they were there before 2000”** [Dharavi is about to change forever! 10,000 rehabilitation homes coming in 18 months](https://www.businesstoday.in/real-estate/story/dharavi-redevelopment-project-gains-pace-10000-homes-to-be-delivered-in-phase-1-says-cm-fadnavis-542562-2026-07-13), Business Today, 2026.
+
+* **“When some 1,500 homes went in a single fire”** [Why Korail burns: Fire, power and urban governance failure in Dhaka](https://www.ids.ac.uk/opinions/why-korail-burns-fire-power-and-urban-governance-failure-in-dhaka/), Institute of Development Studies, 2025.
+
+* **“the fastest rate of urbanization in the world”** [Economic and Social Council document ECA/RFSD/2026/8 (citing World Urbanization Prospects 2025)](https://papersmart.uneca.org/download/5611), UN Economic Commission for Africa.
+
+* **“reaching an estimated 1.34 billion people”** [Urbanization in Africa: challenges and opportunities for conservation](https://iopscience.iop.org/article/10.1088/1748-9326/aa94fe/meta), Environmental Research Letters, 2017.
+
+* **“homes, part of a worldwide deficit that the”** [The Mental Health Consequences of the Global Housing Crisis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9797748/), Alpha Psychiatry, 2022.
+
+* **“In sub-Saharan Africa, about 54% of the urban”** [The Sustainable Development Goals Report 2024: Goal 11](https://unstats.un.org/sdgs/report/2024/Goal-11), United Nations Statistics Division, 2024.
+
+* **“deadly floods in Nigeria forced”** [Nigeria Floods Response: Flash Update 3](https://www.unocha.org/publications/report/nigeria/nigeria-floods-response-flash-update-3-last-updated-22-november-2022), UN OCHA, 2022.
+
+* **“Droughts, floods, and storms displace millions of Africans”** [In Africa, internal displacements caused by disasters increased six-fold in 15 years: Report](https://www.downtoearth.org.in/africa/in-africa-internal-displacements-caused-by-disasters-increased-six-fold-in-15-years-report), Down To Earth, 2024.
+
+* **“could force as many as 86 million Africans”** [Climate Change Could Further Impact Africa's Recovery, Pushing 86 Million Africans to Migrate](https://www.worldbank.org/en/news/press-release/2021/10/27/climate-change-could-further-impact-africa-s-recovery-pushing-86-million-africans-to-migrate-within-their-own-countries), World Bank, 2021.
+
+* **“(IHDP) built over 200,000 condominium units in Addis”** [State of Water and Wastewater in Addis Ababa: Pre and Post IHDP Condominium Housing Development Program](https://www.mdpi.com/2073-4441/17/21/3070), Water (MDPI), 2025.
+
+* **“rehoused hundreds of thousands of people and seen”** [Cities Without Slums: 62 cities and a pace nearly tripled since 2021](https://www.fatimazahraelmansouri.com/en/news/cities-without-slums-62-cities/), Fatima Ezzahra El Mansouri, 2026.
+
+* **“has provided over 3.2 million homes”** [Number of social housing units built annually more than halved in last 10 years](https://www.citizen.co.za/news/south-africa/social-housing-units-built-annually-halved-10-years/), The Citizen (South Africa), 2025.
+
+* **“home to millions of people across the region”** [Regularization of Informal Settlements in Latin America](https://www.lincolninst.edu/app/uploads/legacy-files/pubfiles/regularization-informal-settlements-latin-america-full_0.pdf), Lincoln Institute of Land Policy.
+
+* **“no secure title, exposed to eviction, environmental hazards”** [Regularization of Informal Settlements in Latin America](https://www.lincolninst.edu/app/uploads/legacy-files/pubfiles/regularization-informal-settlements-latin-america-full_0.pdf), Lincoln Institute of Land Policy, 2011.
+
+* **“and have already erased at least five small”** [Interactions between sea-level rise and wave exposure on reef island dynamics in the Solomon Islands](https://iopscience.iop.org/article/10.1088/1748-9326/11/5/054011), Environmental Research Letters, 2016.
+
+* **“A significant portion of island people live along”** [Coastal proximity of populations in 22 Pacific Island Countries and Territories](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0223249), PLOS ONE, 2019.
+
+* **“legal status of climate refugees also remains ambiguous”** [The 1951 Refugee Convention: Displacement Caused by Climate Change](https://refugees.org/the-1951-refugee-convention-displacement-caused-by-climate-change/), U.S. Committee for Refugees and Immigrants, 2025.
+
+* **“often slow to arrive and insufficient”** [Slow climate adaptation threatening lives and economies](https://www.unep.org/news-and-stories/press-release/slow-climate-adaptation-threatening-lives-and-economies), UN Environment Programme, 2025.
+
+* **“historically been the largest emitters”** [Who has contributed most to global CO2 emissions?](https://ourworldindata.org/contributed-most-global-co2), Our World in Data, 2019.
+
+## 19. The Usual Suspects
+
+* **“companies like Invitation Homes and Progress Residential”** [Biggest Single-Family Rental Landlords, Mom & Pop Landlords, and Trump's Push to Block Big Guys from Buying More Homes](https://wolfstreet.com/2026/02/23/the-biggest-single-family-rental-landlords-mom-pop-landlords-and-trumps-push-to-block-the-big-guys-from-buying-more-homes/), Wolf Street, 2026.
+
+* **“worry-free leasing lifestyle”** [Invitation Homes deceived renters and will refund \$48 million, FTC says](https://www.cbsnews.com/news/invitation-homes-deceived-renters-on-fees-ftc-says), CBS News, 2024.
+
+* **“The company agreed in 2024 to pay”** [Invitation Homes deceived renters and will refund \$48 million, FTC says](https://www.cbsnews.com/news/invitation-homes-deceived-renters-on-fees-ftc-says), CBS News, 2024.
+
+* **“says that it does not buy single-family homes”** [BlackRock and Housing: Setting the Record Straight](https://www.blackrock.com/corporate/newsroom/setting-the-record-straight/buying-houses-facts).
+
+* **“which is generally confused with it, has”** [Blackstone gets back into the single-family rental game](https://www.housingwire.com/articles/blackstone-gets-back-into-the-single-family-rental-game/), HousingWire, 2024.
+
+* **“buying of this kind may have driven up rents”** [Rental Housing: Information on Institutional Investment in Single-Family Homes (GAO-24-106643)](https://www.gao.gov/products/gao-24-106643), U.S. Government Accountability Office, 2024.
+
+* **“exhibit lower new supply”** [Prospectus Supplement, Form 424B5](https://www.sec.gov/Archives/edgar/data/1687229/000119312519158622/d734499d424b5.htm), Invitation Homes Inc., filed with the SEC, 2019.
+
+* **“Blackstone did spend millions of dollars to defeat the”** [November 2018 General Election: top contributors](https://www.fppc.ca.gov/transparency/top-contributors/nov-18-gen.html), California Fair Political Practices Commission, 2018.
+
+* **“the building no longer had enough integrity to convey”** [San Francisco's 'Historic Laundromat' Demolished for Housing](https://sfyimby.com/2022/05/san-franciscos-historic-laundromat-demolished-for-housing.html), SFYIMBY, 2022.
+
+* **“After five years the project was approved, by four”** [How the developer of SF's 'historic' laundromat quietly won](https://missionlocal.org/2019/02/how-the-developer-of-sfs-historic-laundromat-quietly-won), Mission Local, 2019.
+
+* **“minimum lot sizes, height restrictions, and density limits”** [Exclusionary Zoning: Its Effect on Racial Discrimination in the Housing Market](https://bidenwhitehouse.archives.gov/cea/written-materials/2021/06/17/exclusionary-zoning-its-effect-on-racial-discrimination-in-the-housing-market/), White House Council of Economic Advisers (archived), 2021.
+
+* **“exclude low-income residents and perpetuate segregation”** [Exclusionary Zoning: Its Effect on Racial Discrimination in the Housing Market](https://bidenwhitehouse.archives.gov/cea/written-materials/2021/06/17/exclusionary-zoning-its-effect-on-racial-discrimination-in-the-housing-market/), White House Council of Economic Advisers (archived), 2021.
+
+* **“they built 76.7 million homes between 1948 and 2020”** [Land scarcity, high construction volume, and distinctive leases characterize Japan's rental housing markets](https://www.brookings.edu/articles/japan-rental-housing-markets/), Brookings Institution, 2021.
+
+* **“Please IMMEDIATELY REMOVE all multifamily overlay zoning projects”** [Billionaire VC Marc Andreessen advocates YIMBY policies, but he's NIMBY about his hometown](https://fortune.com/2022/08/06/marc-andreessen-billionaire-nimby-yimby-its-time-to-build/), Fortune, 2022.
+
+* **“Most of the neighbors who wrote in agreed with”** [Marc Andreessen's High-Tech Fix for the Housing Crisis Lets Him Keep Being a NIMBY](https://reason.com/2022/08/16/marc-andreessens-high-tech-fix-for-the-housing-crisis-lets-him-keep-being-a-nimby/), Reason, 2022.
+
+* **“in 2024 a smaller helping was let in”** [Atherton approves newest housing element](https://www.almanacnews.com/atherton/2024/10/17/atherton-approves-newest-housing-element/), The Almanac, 2024.
+
+* **“the evidence points the other way, with new buildings”** [Supply Shock Versus Demand Shock: The Local Effects of New Housing in Low-Income Areas (Working Paper 19-316)](https://research.upjohn.org/up_workingpapers/316/), W.E. Upjohn Institute for Employment Research, 2019.
+
+* **“property taxes tend to climb faster in neighborhoods on the rise”** [Effects of Gentrification on Homeowners: Evidence from a Natural Experiment](https://www.philadelphiafed.org/-/media/FRBP/Assets/working-papers/2020/wp20-16.pdf), Federal Reserve Bank of Philadelphia, 2020.
+
+* **“Nearly 800 people were living in such places on”** [Spain's party island Ibiza suffers housing crunch as rents soar](https://cyprus-mail.com/2025/08/18/spains-party-island-ibiza-suffers-housing-crunch-as-rents-soar), Reuters, in the Cyprus Mail, 2025.
+
+* **“A nurse shares one as well, and dances some”** [Spain's party island Ibiza suffers housing crunch as rents soar](https://cyprus-mail.com/2025/08/18/spains-party-island-ibiza-suffers-housing-crunch-as-rents-soar), Reuters, in the Cyprus Mail, 2025.
+
+* **“wages have failed to keep pace”** [The State of the Nation's Housing 2025](https://www.jchs.harvard.edu/sites/default/files/reports/files/Harvard_JCHS_The_State_of_the_Nations_Housing_2025.pdf), Harvard Joint Center for Housing Studies, 2025.
+
+* **“In 2023 the median American renter household earning”** [The State of the Nation's Housing 2025](https://www.jchs.harvard.edu/sites/default/files/reports/files/Harvard_JCHS_The_State_of_the_Nations_Housing_2025.pdf), Joint Center for Housing Studies of Harvard University, 2025.
+
+* **“Wages stagnated over the same decades in which the”** [Labor Unions and the U.S. Economy](https://home.treasury.gov/news/featured-stories/labor-unions-and-the-us-economy), U.S. Department of the Treasury, 2023.
+
+* **“the highest temperature ever recorded in Canada, and higher”** [Lytton, British Columbia](https://en.wikipedia.org/wiki/Lytton,_British_Columbia), Wikipedia, 2026.
+
+* **“virtually impossible without human-caused climate change”** [Western North American extreme heat virtually impossible without human-caused climate change](https://www.worldweatherattribution.org/western-north-american-extreme-heat-virtually-impossible-without-human-caused-climate-change/), World Weather Attribution, 2021.
+
+* **“The governments had committed more than”** [Inside Lytton's contentious recovery, where concerns smoulder 5 years after wildfire](https://globalnews.ca/news/11909488/lytton-wildfire-recovery/), The Canadian Press, in Global News, 2026.
+
+* **“The first new house in the village was not”** [BC's Auditor General Offers Reasons for the Lack of Rebuilding in Lytton](https://thetyee.ca/News/2026/03/18/BC-Auditor-General-Reasons-Lack-Rebuilding-Lytton/), The Tyee, 2026.
+
+* **“who have historically contributed the most to climate”** [Who has contributed most to global CO2 emissions?](https://ourworldindata.org/contributed-most-global-co2), Our World in Data, 2019.
+
+* **“It was about ten years old”** [Rönesans Rezidans; in Turkish](https://tr.wikipedia.org/wiki/R%C3%B6nesans_Rezidans), Wikipedia, 2026.
+
+* **“advertised as 'a corner of paradise”** [Rönesans Rezidans trial; in Turkish](https://www.ntv.com.tr/turkiye/ronesans-rezidans-davasinda-olasi-kast-talebine-mahkemeden-ret-1743501), NTV, 2026.
+
+* **“He told the court that the building had not”** [Court holds 1st hearing in landmark quake case](https://hurriyetdailynews.com/court-holds-1st-hearing-in-landmark-quake-case-192666), Hürriyet Daily News, 2024.
+
+* **“parliament had passed what was called a zoning amnesty”** [Erdoğan expresses regret over zoning amnesties after collapsed buildings](https://www.duvarenglish.com/erdogan-expresses-regret-over-zoning-amnesties-after-collapsed-buildings-news-62122), Duvar English, 2023.
+
+* **“The court is considering negligence, which is another matter”** [Rönesans Rezidans davasında yeni gelişme; in Turkish](https://www.cumhuriyet.com.tr/turkiye/ronesans-rezidans-davasinda-yeni-gelisme-7-nci-bilirkisi-raporu-alinacak-2561037), Cumhuriyet, 2026.
+
+* **“must put down a deposit of 5,000 euros”** [Sambuca: Italy's cheap homes hot spot puts more up for sale](https://amp.cnn.com/cnn/travel/sambuca-sicily-cheap-homes-three-euros), CNN, 2024.
+
+## 20. Please Sign Here
+
+* **“interest and fees accumulate over time”** [What is a reverse mortgage?](https://www.consumerfinance.gov/ask-cfpb/what-is-a-reverse-mortgage-en-224/), Consumer Financial Protection Bureau, 2026.
+
+* **“can trigger a default and foreclosure”** [Reverse Mortgages: FHA Needs to Improve Monitoring and Oversight (GAO-19-702)](https://www.gao.gov/products/gao-19-702), U.S. Government Accountability Office, 2019.
+
+* **“The whole debt comes due at once instead”** [Snapshot of reverse mortgage complaints: December 2011 - December 2014](https://files.consumerfinance.gov/f/201502_cfpb_report_snapshot-reverse-mortgage-complaints-december-2011-2014.pdf), Consumer Financial Protection Bureau, 2015.
+
+* **“marketed to homeowners, particularly seniors”** [Can anyone take out a reverse mortgage loan?](https://www.consumerfinance.gov/ask-cfpb/can-anyone-take-out-a-reverse-mortgage-loan-en-227/), Consumer Financial Protection Bureau, 2026.
+
+* **“due to cognitive decline or diminished capacity”** [Poor Decision Making Is a Consequence of Cognitive Decline among Older Persons without Alzheimer's Disease or Mild Cognitive Impairment](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0043647), PLOS ONE, 2012.
+
+* **“told that the opportunity will not wait”** [Reverse Mortgages: Report to Congress](https://files.consumerfinance.gov/a/assets/documents/201206_cfpb_Reverse_Mortgage_Report.pdf), Consumer Financial Protection Bureau, 2012.
+
+* **“The deceptive marketing tactics and complex contract terms”** [CFPB Study Finds Reverse Mortgage Advertisements Can Create False Impressions](https://www.consumerfinance.gov/archive/newsroom/cfpb-study-finds-reverse-mortgage-advertisements-can-create-false-impressions/), Consumer Financial Protection Bureau, 2015.
+
+* **“Hundreds of thousands of the elderly have borrowed”** [Reverse Mortgages: FHA Needs to Improve Monitoring and Oversight of Loan Outcomes and Servicing (GAO-19-702)](https://www.gao.gov/assets/gao-19-702.pdf), U.S. Government Accountability Office, 2019.
+
+* **“difficult for even sophisticated consumers to understand”** [CFPB Report Finds Confusion in Reverse Mortgage Market](https://www.consumerfinance.gov/archive/newsroom/consumer-financial-protection-bureau-report-finds-confusion-in-reverse-mortgage-market/), Consumer Financial Protection Bureau, 2012.
+
+* **“There is an origination fee, an appraisal fee”** [Reverse Mortgages: Report to Congress](https://files.consumerfinance.gov/a/assets/documents/201206_cfpb_Reverse_Mortgage_Report.pdf), Consumer Financial Protection Bureau, 2012.
+
+* **“they are often variable and can fluctuate”** [How much money can I get with a reverse mortgage loan, and what are my payment options?](https://www.consumerfinance.gov/ask-cfpb/how-much-does-a-reverse-mortgage-loan-cost-en-233/), Consumer Financial Protection Bureau, 2022.
+
+* **“Interest is charged on the interest, and on”** [Reverse Mortgages: Report to Congress](https://files.consumerfinance.gov/a/assets/documents/201206_cfpb_Reverse_Mortgage_Report.pdf), Consumer Financial Protection Bureau, 2012.
+
+* **“the loan comes to exceed the value of”** [Reverse Mortgages: Report to Congress](https://files.consumerfinance.gov/a/assets/documents/201206_cfpb_Reverse_Mortgage_Report.pdf), Consumer Financial Protection Bureau, 2012.
+
+* **“many people hear in it that nothing further”** [Reverse Mortgages: Report to Congress](https://files.consumerfinance.gov/a/assets/documents/201206_cfpb_Reverse_Mortgage_Report.pdf), Consumer Financial Protection Bureau, 2012.
+
+* **“reverse mortgages do have non-recourse protections”** [With a reverse mortgage loan, can my heirs keep or sell my home after I die?](https://www.consumerfinance.gov/ask-cfpb/what-happens-to-my-reverse-mortgage-when-i-die-en-242/), Consumer Financial Protection Bureau, 2026.
+
+* **“The family keeps the home only if they”** [Snapshot of reverse mortgage complaints: December 2011 - December 2014](https://files.consumerfinance.gov/f/201502_cfpb_report_snapshot-reverse-mortgage-complaints-december-2011-2014.pdf), Consumer Financial Protection Bureau, 2015.
+
+* **“can lead to stress, depression, and other health”** [Home Foreclosure, Health, and Mental Health: A Systematic Review of Individual, Aggregate, and Contextual Associations](https://pmc.ncbi.nlm.nih.gov/articles/PMC4388711), PLOS ONE, 2015.
+
+* **“Regulators do require disclosures, and a counseling session”** [12 CFR 1026.33: Requirements for reverse mortgages](https://www.law.cornell.edu/cfr/text/12/1026.33), Legal Information Institute, Cornell Law School.
+
+* **“Lenders may inflate the appraised value”** [FHA to Require Second Appraisal for Certain Reverse Mortgages](https://archives.hud.gov/news/2018/pr18-111.cfm), U.S. Department of Housing and Urban Development, 2018.
+
+* **“Regulators were slow to establish robust appraisal oversight;”** [FHA to Require Second Appraisal for Certain Reverse Mortgages](https://archives.hud.gov/news/2018/pr18-111.cfm), U.S. Department of Housing and Urban Development, 2018.
+
+* **“have guidelines for servicing practices, but in 2019”** [Reverse Mortgages: FHA Needs to Improve Monitoring and Oversight (GAO-19-702)](https://www.gao.gov/products/gao-19-702), U.S. Government Accountability Office, 2019.
+
+* **“have imposed penalties, but in 2016 three lenders”** [CFPB Takes Action Against Reverse Mortgage Companies for Deceptive Advertising](https://www.consumerfinance.gov/archive/newsroom/cfpb-takes-action-against-reverse-mortgage-companies-deceptive-advertising/), Consumer Financial Protection Bureau, 2016.
+
+* **“years later the largest offender was back for”** [CFPB Takes Action Against American Advisors Group for Deceptively Marketing Reverse Mortgages to Consumers](https://www.consumerfinance.gov/archive/newsroom/cfpb-takes-action-against-american-advisors-group-for-deceptively-marketing-reverse-mortgages-to-consumers/), Consumer Financial Protection Bureau, 2021.
+
+* **“which is added to the debt and begins”** [Reverse Mortgages: Report to Congress](https://files.consumerfinance.gov/a/assets/documents/201206_cfpb_Reverse_Mortgage_Report.pdf), Consumer Financial Protection Bureau, 2012.
+
+* **“a payment plan is often not offered: by”** [Reverse Mortgages: FHA Needs to Improve Monitoring and Oversight of Loan Outcomes and Servicing (GAO-19-702)](https://www.gao.gov/assets/gao-19-702.pdf), U.S. Government Accountability Office, 2019.
+
+* **“failing to provide clear and timely communication”** [CFPB Takes Action Against Sutherland Global and NOVAD for Reverse Mortgage Servicing Failures](https://www.consumerfinance.gov/archive/newsroom/cfpb-takes-action-against-sutherland-global-and-novad-management-consulting-for-reverse-mortgage-servicing-failures/), Consumer Financial Protection Bureau, 2024.
+
+* **“In 2024 the consumer bureau took action against”** [CFPB Takes Action Against Sutherland Global and NOVAD Management Consulting for Reverse Mortgage Servicing Failures](https://www.consumerfinance.gov/archive/newsroom/cfpb-takes-action-against-sutherland-global-and-novad-management-consulting-for-reverse-mortgage-servicing-failures/), Consumer Financial Protection Bureau, 2024.
+
+* **“In 2018 one servicer agreed to pay more”** [Nationstar to Pay \$1 Million Over Illegal Forward, Reverse Mortgage Inspections](https://www.housingwire.com/articles/nationstar-to-pay-1-million-over-illegal-forward-reverse-mortgage-inspections/), HousingWire, 2018.
+
+* **“often the most valuable asset held by seniors”** [Homeownership remains a key to household wealth](https://eyeonhousing.org/2026/11/homeownership-remains-a-key-to-household-wealth/), NAHB Eye on Housing, 2026.
+
+* **“were often sanctuaries of intergenerational living, and as”** [The Return of the Multi-Generational Family Household](https://www.pewresearch.org/social-trends/2010/03/18/the-return-of-the-multi-generational-family-household/), Pew Research Center, 2010.
+
+* **“these suburban developments fostered a culture”** [A History of Racist Federal Housing Policies](https://massbudget.org/2021/08/06/a-history-of-racist-federal-housing-policies/), Massachusetts Budget and Policy Center, 2021.
+
+* **“In 2025 the national consumer center gave warning of”** [強引に勧められる住宅のリースバック契約にご注意！](https://www.kokusen.go.jp/news/data/n-20250521_1.html), National Consumer Affairs Center of Japan, 2025.
+
+* **“The highest court published the case of one such”** [人民法院重点打击六类养老诈骗犯罪 犯罪呈现出哪些特点?](https://www.rmzxw.com.cn/c/2022-09-30/3213211.shtml), People's Daily, republished by the CPPCC website, 2022.
+
+* **“supported chiefly by their families fell from nearly three”** ['Children should care for their parents' is an old saying](https://www.khan.co.kr/en/article/202610011351027), The Kyunghyang Shinmun, 2026.
+
+* **“More than a third of them are poor, by”** [More older Koreans cover own living costs as support from children declines](https://www.koreatimes.co.kr/economy/others/20261001/more-older-koreans-cover-own-living-costs-as-support-from-children-declines), The Korea Times (Ministry of Data and Statistics), 2026.
+
+## 21. The Man in the Hat
+
+* **“Our competitors are our friends. Our customers are”** [United States v. Andreas, 216 F.3d 645 (7th Cir. 2000), para. 1](https://openjurist.org/216/f3d/645), OpenJurist (Federal Reporter), 2000.
+
+* **“is now a contract grower, bound by agreements”** [Farmers’ Use of Contracts Has Declined Over Last 25 Years](https://www.ers.usda.gov/amber-waves/2022/june/farmers-use-of-contracts-has-declined-over-last-25-years), USDA Economic Research Service, 2022.
+
+* **“buyers he has little power to negotiate better”** [Poultry Grower Payment Systems and Capital Improvement Systems; Final Rule](https://govinfo.gov/content/pkg/FR-2025-01-16/pdf/2025-00508.pdf), USDA, Federal Register, 2025.
+
+* **“It has led to the decline of small farms”** [Ag and Food Statistics: Charting the Essentials – Farming and Farm Income](https://www.ers.usda.gov/data-products/ag-and-food-statistics-charting-the-essentials/farming-and-farm-income), USDA Economic Research Service.
+
+* **“have become staples of the modern diet”** [Ultra-processed Food Consumption in Youth and Adults: United States, August 2021–August 2023](https://cdc.gov/nchs/products/databriefs/db536.htm), CDC National Center for Health Statistics, 2025.
+
+* **“rise of obesity, diabetes, and other diet-related diseases”** [Ultra-processed food exposure and adverse health outcomes: umbrella review of epidemiological meta-analyses](https://pmc.ncbi.nlm.nih.gov/articles/PMC10899807), The BMJ, 2024.
+
+* **“the spread of antibiotic-resistant bacteria”** [Stop using antibiotics in healthy animals to prevent the spread of antibiotic resistance](https://www.who.int/news/item/07-11-2017-stop-using-antibiotics-in-healthy-animals-to-prevent-the-spread-of-antibiotic-resistance), World Health Organization, 2017.
+
+* **“depletes the soil, invites pests and disease, and”** [Agricultural diversification promotes multiple ecosystem services without compromising yield](https://pmc.ncbi.nlm.nih.gov/articles/PMC7673676), Science Advances, 2020.
+
+* **“Deere restricted farmers' ability to repair their own”** [FTC, States Secure Settlement with Deere & Company, Advancing Farmers’ Right to Repair](https://www.ftc.gov/news-events/news/press-releases/2026/07/ftc-states-secure-settlement-deere-company-advancing-farmers-right-repair), Federal Trade Commission, 2026.
+
+* **“This investment can amount to hundreds of thousands”** [Transparency in Poultry Grower Contracting and Tournaments; Final Rule](https://www.govinfo.gov/content/pkg/FR-2023-11-28/html/2023-24922.htm), USDA, Federal Register, 2023.
+
+* **“performance-based pay, where factors like bird weight”** [Transparency in Poultry Grower Contracting and Tournaments; Final Rule](https://www.govinfo.gov/content/pkg/FR-2023-11-28/html/2023-24922.htm), USDA, Federal Register, 2023.
+
+* **“can be changed by one of its parties”** [Evaluation of SBA 7(a) Loans Made to Poultry Farmers (Report 18-13)](https://www.oversight.gov/sites/default/files/oig-reports/SBA-OIG-Report-18-13.pdf), U.S. Small Business Administration, Office of Inspector General, 2018.
+
+* **“It may require costly upgrades to the house”** [Evaluation of SBA 7(a) Loans Made to Poultry Farmers (Report 18-13)](https://www.oversight.gov/sites/default/files/oig-reports/SBA-OIG-Report-18-13.pdf), U.S. Small Business Administration, Office of Inspector General, 2018.
+
+* **“without a contract is a very large shed”** [Evaluation of SBA 7(a) Loans Made to Poultry Farmers (Report 18-13)](https://www.oversight.gov/sites/default/files/oig-reports/SBA-OIG-Report-18-13.pdf), U.S. Small Business Administration, Office of Inspector General, 2018.
+
+* **“In 2018 a federal inspector general reviewed government-backed”** [Evaluation of SBA 7(a) Loans Made to Poultry Farmers (Report 18-13)](https://www.oversight.gov/sites/default/files/oig-reports/SBA-OIG-Report-18-13.pdf), U.S. Small Business Administration, Office of Inspector General, 2018.
+
+* **“works alone, with little access to information”** [Poultry Grower Payment Systems and Capital Improvement Systems; Final Rule](https://govinfo.gov/content/pkg/FR-2025-01-16/pdf/2025-00508.pdf), USDA, Federal Register, 2025.
+
+* **“only one buyer, or very few buyers”** [Transparency in Poultry Grower Contracting and Tournaments; Final Rule](https://www.govinfo.gov/content/pkg/FR-2023-11-28/html/2023-24922.htm), USDA, Federal Register, 2023.
+
+* **“A handful of multinational corporations now control”** [How a handful of big agriculture companies have taken over food production](https://www.swissinfo.ch/eng/agribusiness/how-a-handful-of-big-agriculture-companies-have-taken-over-food-production), Swissinfo.
+
+* **“and Syngenta dominate the seed market”** [Two companies accounted for more than half of corn, soybean, and cotton seed sales in 2018–20](https://www.ers.usda.gov/data-products/charts-of-note/107516), USDA Economic Research Service, 2023.
+
+* **“companies like Nutrien and Mosaic controlling”** [Why are dozens of farmers suing fertilizer companies?](https://www.investigatemidwest.org/why-are-dozens-of-farmers-suing-fertilizer-companies/), Investigate Midwest, 2026.
+
+* **“In 2018 and 2019 PepsiCo's company there sued at”** [SC upholds PepsiCo's potato variety registration, says sued farmers can invoke statutory protection](https://www.downtoearth.org.in/agriculture/sc-upholds-pepsicos-potato-variety-registration-says-sued-farmers-can-invoke-statutory-protection), Down To Earth, 2026.
+
+* **“More than half of the farm households in that”** [Indebted India: Over half of farm households still under debt](https://www.downtoearth.org.in/news/economy/indebted-india-over-half-of-farm-households-still-under-debt-78985), Down To Earth, 2021.
+
+* **“They reached this position by buying one another”** [Expanded Intellectual Property Protections for Crop Seeds Increase Innovation and Market Power for Companies](https://www.ers.usda.gov/amber-waves/2023/august/expanded-intellectual-property-protections-for-crop-seeds-increase-innovation-and-market-power-for-companies), USDA Economic Research Service, 2023.
+
+* **“The Bayer-Monsanto merger, for example”** [How a handful of big agriculture companies have taken over food production](https://www.swissinfo.ch/eng/agribusiness/how-a-handful-of-big-agriculture-companies-have-taken-over-food-production), Swissinfo, 2026.
+
+* **“Input costs have risen significantly”** [Expanded Intellectual Property Protections for Crop Seeds Increase Innovation and Market Power for Companies](https://www.ers.usda.gov/amber-waves/2023/august/expanded-intellectual-property-protections-for-crop-seeds-increase-innovation-and-market-power-for-companies), USDA Economic Research Service, 2023.
+
+* **“spending did rise as the industry consolidated”** [Expanded Intellectual Property Protections for Crop Seeds Increase Innovation and Market Power for Companies](https://www.ers.usda.gov/amber-waves/2023/august/expanded-intellectual-property-protections-for-crop-seeds-increase-innovation-and-market-power-for-companies), USDA Economic Research Service, 2023.
+
+* **“Between 1990 and 2020 the average price farmers”** [Expanded Intellectual Property Protections for Crop Seeds Increase Innovation and Market Power for Companies](https://www.ers.usda.gov/amber-waves/2023/august/expanded-intellectual-property-protections-for-crop-seeds-increase-innovation-and-market-power-for-companies), USDA Economic Research Service, 2023.
+
+* **“displacement of traditional seed varieties”** [‘Crop diversity underpins food security’: Scientists flag ‘enormous’ diversity loss](https://www.foodnavigator.com/Article/2021/10/26/Crop-diversity-underpins-food-security-Scientists-flag-enormous-diversity-loss), FoodNavigator, 2021.
+
+* **“dumping of cheap agricultural products from developed countries”** [Barking Up the Wrong Tree: Agricultural Subsidies, Dumping and Policy Reform](https://bu.edu/eci/files/2019/06/TWAgSubsidiesBRIDGESMay04.pdf), Bridges (Timothy A. Wise), 2004.
+
+* **“What it eats is increasingly processed, high in”** [Manufacturing Epidemics: The Role of Global Producers in Increased Consumption of Unhealthy Commodities Including Processed Foods, Alcohol, and Tobacco](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1001235), PLOS Medicine, 2012.
+
+* **“industrial practices they promote contribute to deforestation”** [COP26: Agricultural expansion drives almost 90 percent of global deforestation](https://www.fao.org/newsroom/detail/cop26-agricultural-expansion-drives-almost-90-percent-of-global-deforestation/en), Food and Agriculture Organization of the United Nations, 2021.
+
+* **“greenhouse gas emissions. The transportation of food”** [Food production is responsible for one-quarter of the world's greenhouse gas emissions](https://ourworldindata.org/food-ghg-emissions), Our World in Data.
+
+* **“leading to the loss of topsoil”** [Soils are endangered, but the degradation can be rolled back](https://www.fao.org/newsroom/detail/Soils-are-endangered-but-the-degradation-can-be-rolled-back/), Food and Agriculture Organization, 2015.
+
+* **“What the crop does not take up runs”** [Sources and Solutions: Agriculture](https://www.epa.gov/nutrientpollution/sources-and-solutions-agriculture), U.S. Environmental Protection Agency, 2026.
+
+* **“creating dead zones in rivers and oceans”** [Hypoxia](https://oceanservice.noaa.gov/hazards/hypoxia/), NOAA National Ocean Service.
+
+* **“Waste from factory farms joins them”** [Concentrated Animal Feeding Operations: EPA Needs More Information and a Clearly Defined Strategy (GAO-08-944)](https://www.gao.gov/products/gao-08-944), U.S. Government Accountability Office, 2008.
+
+* **“dramatic decline in plant and animal species”** [Summary for policymakers of the global assessment report on biodiversity and ecosystem services](https://zenodo.org/records/3553579), IPBES, 2019.
+
+* **“The loss of pollinators, such as bees”** [Pollinator species vital to our food supply are under threat, warn experts](https://www.cam.ac.uk/research/news/pollinator-species-vital-to-our-food-supply-are-under-threat-warn-experts), University of Cambridge, 2016.
+
+* **“the work that depended on them closes too”** [The community effects of industrialized farming: Social science research and challenges to corporate farming laws](https://ideas.repec.org/a/spr/agrhuv/v25y2008i2p219-240.html), Agriculture and Human Values, 2008.
+
+* **“Those who stay have fewer neighbors, and lose”** [Population & Migration](https://www.ers.usda.gov/topics/rural-economy-population/population-migration), USDA Economic Research Service, 2026.
+
+* **“essential services one at a time”** [Rural Hospital Closures: Affected Residents Had Reduced Access to Health Care Services (GAO-21-93)](https://www.gao.gov/products/gao-21-93), U.S. Government Accountability Office, 2020.
+
+* **“Farmer suicides, particularly in countries like India”** [One farmer/farm labourer dies by suicide every hour in India: NCRB data](https://www.downtoearth.org.in/agriculture/one-farmer-farm-labourer-dies-by-suicide-every-hour-in-india-ncrb-data-93184), Down To Earth, 2023.
+
+* **“Many work in hazardous conditions, with”** [Agriculture Worker Safety and Health](https://www.cdc.gov/niosh/agriculture/about/index.html), CDC, National Institute for Occupational Safety and Health, 2026.
+
+* **“limited access to healthcare or any other protection”** [Findings from the National Agricultural Workers Survey 2021-2022 (Research Report No. 17)](https://www.dol.gov/sites/dolgov/files/ETA/naws/pdfs/NAWS%20Research%20Report%2017.pdf), U.S. Department of Labor, 2023.
+
+* **“some of the people who live among the”** [122 million more people pushed into hunger since 2019 due to multiple crises, reveals UN report](https://www.who.int/news/item/12-07-2023-122-million-more-people-pushed-into-hunger-since-2019-due-to-multiple-crises--reveals-un-report), World Health Organization, 2023.
+
+* **“particularly for children and pregnant women”** [Organophosphate exposures during pregnancy and child neurodevelopment: Recommendations for essential policy reforms](https://pmc.ncbi.nlm.nih.gov/articles/PMC6200179), PLoS Medicine, via PubMed Central, 2018.
+
+* **“decline in the nutritional quality”** [An Alarming Decline in the Nutritional Quality of Foods: The Biggest Challenge for Future Generations' Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC10969708/), Foods (MDPI), 2024.
+
+## 22. It's Getting Busy Near You!
+
+* **“You eat a coffee for lunch. You follow”** [The Gig Economy Celebrates Working Yourself to Death, by Jia Tolentino](https://www.newyorker.com/culture/jia-tolentino/the-gig-economy-celebrates-working-yourself-to-death), The New Yorker, 2017.
+
+* **“Gig workers are told they can work whenever”** [Uber Agrees to Pay \$20 Million to Settle FTC Charges That It Recruited Prospective Drivers with Exaggerated Earnings Claims](https://www.ftc.gov/node/45152), Federal Trade Commission, 2017.
+
+* **“disproportionately targets and preys upon vulnerable populations”** [The State of Gig Work in 2021](https://www.pewresearch.org/social-trends/2021/12/08/the-state-of-gig-work-in-2021/), Pew Research Center, 2021.
+
+* **“Some are immigrants, undocumented or still learning the language”** ['I'm always delivering food while hungry': how undocumented migrants find work as substitute couriers in the UK](https://www.theconversation.com/im-always-delivering-food-while-hungry-how-undocumented-migrants-find-work-as-substitute-couriers-in-the-uk-201695), The Conversation, 2023.
+
+* **“What they have in common is a bill”** [The State of Gig Work in 2021](https://www.pewresearch.org/social-trends/2021/12/08/the-state-of-gig-work-in-2021/), Pew Research Center, 2021.
+
+* **“The promise of immediate income, often presented as”** [FTC Takes Action to Stop Lyft from Deceiving Drivers with Misleading Earnings Claims](https://www.ftc.gov/node/86631), Federal Trade Commission, 2024.
+
+* **“no means of finding out”** [The Gig Trap: Algorithmic, Wage and Labor Exploitation in Platform Work in the US](https://www.hrw.org/report/2025/05/12/gig-trap/algorithmic-wage-and-labor-exploitation-platform-work-us), Human Rights Watch, 2025.
+
+* **“Gig workers answer to complex algorithms that determine”** [US: Major Companies Violate Gig Workers’ Rights](https://www.hrw.org/news/2025/05/12/us-major-companies-violate-gig-workers-rights), Human Rights Watch, 2025.
+
+* **“This dynamic pricing model creates a system”** [Not Even Nice Work If You Can Get It; A Longitudinal Study of Uber's Algorithmic Pay and Pricing](https://arxiv.org/abs/2506.15278), arXiv (Binns et al.), 2025.
+
+* **“an algorithm can favor those who accept low”** [The Gig Trap: Algorithmic, Wage and Labor Exploitation in Platform Work in the US](https://www.hrw.org/report/2025/05/12/gig-trap/algorithmic-wage-and-labor-exploitation-platform-work-us), Human Rights Watch, 2025.
+
+* **“may affect how much work arrives tomorrow”** [Ratings Systems Amplify Racial Bias on Gig-Economy Platforms](https://insights.som.yale.edu/insights/ratings-systems-amplify-racial-bias-on-gig-economy-platforms), Yale School of Management, 2023.
+
+* **“One study of an online labor market found”** [Ratings Systems Amplify Racial Bias on Gig-Economy Platforms](https://insights.som.yale.edu/insights/ratings-systems-amplify-racial-bias-on-gig-economy-platforms), Yale School of Management, 2023.
+
+* **“gamification' techniques to incentivize workers”** [Uber Is Using Psychological Tricks to Influence Its Drivers](https://fortune.com/2017/04/03/uber-behavioral-psychology-kalanick-drivers/), Fortune, 2017.
+
+* **“It does not contain the fuel, the maintenance”** [The Gig Trap: Algorithmic, Wage and Labor Exploitation in Platform Work in the US](https://www.hrw.org/report/2025/05/12/gig-trap/algorithmic-wage-and-labor-exploitation-platform-work-us), Human Rights Watch, 2025.
+
+* **“paying both the employer and employee portions”** [Self-employment tax (Social Security and Medicare taxes)](https://www.irs.gov/node/1305), Internal Revenue Service.
+
+* **“It has no entry for the hours between”** [Gig Passenger and Delivery Driver Pay in Five Metro Areas](https://laborcenter.berkeley.edu/wp-content/uploads/2024/05/Gig-Passenger-and-Delivery-Driver-Pay-in-Five-Metro-Areas.pdf), UC Berkeley Labor Center, 2024.
+
+* **“A 2024 study that did enter them, across”** [Gig Passenger and Delivery Driver Pay in Five Metro Areas](https://laborcenter.berkeley.edu/wp-content/uploads/2024/05/Gig-Passenger-and-Delivery-Driver-Pay-in-Five-Metro-Areas.pdf), UC Berkeley Labor Center, 2024.
+
+* **“for most of these workers no unemployment benefit”** [Gig Passenger and Delivery Driver Pay in Five Metro Areas](https://laborcenter.berkeley.edu/wp-content/uploads/2024/05/Gig-Passenger-and-Delivery-Driver-Pay-in-Five-Metro-Areas.pdf), UC Berkeley Labor Center, 2024.
+
+* **“on classifying gig workers as independent contractors, rather”** [California Proposition 22 upheld: Independent contractors live to drive another day](https://www.dlapiper.com/en/insights/publications/2024/08/california-proposition-22-upheld-independent-contractors-live-to-drive-another-day), DLA Piper, 2024.
+
+* **“pay below minimum wage, particularly during”** [US: Major Companies Violate Gig Workers’ Rights](https://www.hrw.org/news/2025/05/12/us-major-companies-violate-gig-workers-rights), Human Rights Watch, 2025.
+
+* **“they are not entitled to overtime pay”** [Fact Sheet 13: Employment Relationship Under the Fair Labor Standards Act](https://www.dol.gov/agencies/whd/fact-sheets/13-flsa-employment-relationship), U.S. Department of Labor.
+
+* **“the right to organize and collectively bargain”** [29 U.S. Code § 152 – Definitions](https://www.law.cornell.edu/uscode/text/29/152), Legal Information Institute, Cornell Law School.
+
+* **“a crucial protection for workers injured”** [First of its kind industry report shows New York City's App-based delivery workers experience harsh working conditions](https://www.ilr.cornell.edu/worker-institute/blog/reports/first-its-kind-industry-report-shows-new-york-citys-app-based-delivery-workers-experience-harsh), Cornell ILR Worker Institute, 2021.
+
+* **“nearly half had been in a crash while”** [First of its kind industry report shows New York City's App-based delivery workers experience harsh working conditions](https://www.ilr.cornell.edu/worker-institute/blog/reports/first-its-kind-industry-report-shows-new-york-citys-app-based-delivery-workers-experience-harsh), Cornell University, ILR School, 2021.
+
+* **“In the first half of 2019 Shanghai recorded 325”** [Viral article puts the brakes on China's food delivery frenzy](https://techcrunch.com/2020/09/08/viral-article-puts-brakes-on-chinas-food-delivery-frenzy), TechCrunch, 2020.
+
+* **“The penalties for lateness were reported to have been”** [Delivery platform reforms prioritize riders' safety over speed](https://www.chinadaily.com.cn/a/202605/14/WS6a051feaa310d6866eb487d1.html), China Daily, 2026.
+
+* **“The companies pay for insurance against injury”** [Meituan expands subsidy to cover riders nationwide](https://www.chinadailyhk.com/article/623002), China Daily, 2025.
+
+* **“At one station of about 150 riders, fewer than”** [Pension Paradox: China's Delivery Riders on a Rocky Road to Retirement](https://www.sixthtone.com/news/1019030), Sixth Tone, 2026.
+
+* **“In 2021 China's highest court published the case of”** [劳动人事争议典型案例（第二批）](https://www.court.gov.cn/zixun/xiangqing/319151.html), Supreme People's Court of China, 2021.
+
+* **“the form was accepted on behalf of 145 people”** [「精神障害」の労災保険給付の請求件数が4,958件と前年度から1,100件以上増加](https://www.jil.go.jp/kokunai/blt/backnumber/2026/10/kokunai_01.html), Japan Institute for Labour Policy and Training, 2026.
+
+* **“In India the promise was groceries in ten minutes”** [India curbs 'grocery under 10 minutes'. But riders must still fatally race](https://www.aljazeera.com/features/2026/01/28/india-curbs-grocery-under-10-minutes-but-riders-must-still-fatally-race), Al Jazeera, 2026.
+
+* **“The dentist waits, and the rent sometimes does”** [The Gig Trap: Algorithmic, Wage and Labor Exploitation in Platform Work in the US](https://www.hrw.org/report/2025/05/12/gig-trap/algorithmic-wage-and-labor-exploitation-platform-work-us), Human Rights Watch, 2025.
+
+* **“forced to rely on public assistance programs”** [The Gig Trap: Algorithmic, Wage and Labor Exploitation in Platform Work in the US](https://www.hrw.org/report/2025/05/12/the-gig-trap/algorithmic-wage-and-labor-exploitation-in-platform-work-in-the-us), Human Rights Watch, 2025.
+
+* **“Workers in ordinary jobs feel it too”** [New research shows Uber has led to a 10 per cent drop in wages for traditional taxi drivers, but overall driver numbers have boomed](https://www.oxfordmartin.ox.ac.uk/news/201701-uber-drivers/), Oxford Martin School, 2017.
+
+* **“slow to trust, and slower to join anything”** [The Gig Trap: Algorithmic, Wage and Labor Exploitation in Platform Work in the US](https://www.hrw.org/report/2025/05/12/gig-trap/algorithmic-wage-and-labor-exploitation-platform-work-us), Human Rights Watch, 2025.
+
+## 23. Ask Your Doctor
+
+* **“Brilliant machines are transforming the way”** [GE takes Michael J. Fox Back to the Future](https://lbbonline.com/news/ge-takes-michael-j-fox-back-to-the-future), Little Black Book, 2013.
+
+* **“The 2013 General Electric 'Connected Hospitals'”** [Agent of Good: Connected Hospitals, GE Ad Stars Agent Smith From ‘The Matrix’](https://laughingsquid.com/agent-of-good-connected-hospitals-ge-ad-stars-agent-smith-from-the-matrix/), Laughing Squid, 2013.
+
+* **“the choice of Agent Smith introduces”** [Why would you hire the evil agent from The Matrix to promote your hospital software?](https://medcitynews.com/2013/09/why-would-you-hire-the-evil-agent-from-the-matrix-to-promote-your-hospital-software/), MedCity News, 2013.
+
+* **“increasingly automating claims review, and a 2024 Senate”** [Senate Permanent Subcommittee on Investigations Releases Majority Staff Report Exposing Medicare Advantage Insurers' Refusal of Care for Vulnerable Seniors](https://www.blumenthal.senate.gov/newsroom/press/release/senate-permanent-subcommittee-on-investigations-releases-majority-staff-report-exposing-medicare-advantage-insurers-refusal-of-care-for-vulnerable-seniors), U.S. Senate Permanent Subcommittee on Investigations, 2024.
+
+* **“meanwhile, has put dozens of AI-discovered molecules into”** [Clinical Potential of AI in Drug Discovery and Development](https://healthmanagement.org/c/it/news/clinical-potential-of-ai-in-drug-discovery-and-development), HealthManagement.org, 2024.
+
+* **“public that funded much of the underlying research”** [Contribution of NIH funding to new drug approvals 2010–2016](https://pmc.ncbi.nlm.nih.gov/articles/5878010/), PNAS, 2018.
+
+* **“Pharmaceutical companies exert a pervasive”** [Industry influence in healthcare harms patients: myth or maxim?](https://pmc.ncbi.nlm.nih.gov/articles/PMC9584590/), Breathe (European Respiratory Society), 2022.
+
+* **“a fifth of the income of accredited continuing medical education”** [ACCME Data Report 2024](https://accme.org/wp-content/uploads/2025/06/2024accmeannualdatareport1077_20250630-1.pdf), Accreditation Council for Continuing Medical Education, 2025.
+
+* **“hospital mergers have placed more of these decisions”** [What We Know About Provider Consolidation](https://www.kff.org/health-care-costs/issue-brief/what-we-know-about-provider-consolidation/), KFF, 2020.
+
+* **“Hospital leaders, some with close ties to the”** [Academic Medical Center Leadership on Pharmaceutical Company Boards of Directors](https://jamanetwork.com/journals/jama/fullarticle/1853147), JAMA, 2014.
+
+* **“companies have hosted doctors at wineries, golf clubs,”** [Special Fraud Alert: Speaker Programs](https://oig.hhs.gov/fraud/docs/alertsandbulletins/2020/SpecialFraudAlertSpeakerPrograms.pdf), HHS Office of Inspector General, 2020.
+
+* **“Doctors who accept even a single meal”** [Pharmaceutical Industry–Sponsored Meals and Physician Prescribing Patterns for Medicare Beneficiaries](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2528290), JAMA Internal Medicine, 2016.
+
+* **“being the only developed nations that allow”** [Drug ads only help Big Pharma’s bottom line, so why are they allowed?](https://theconversation.com/drug-ads-only-help-big-pharmas-bottom-line-so-why-are-they-allowed-45317), The Conversation, 2015.
+
+* **“Personal health data feeds this targeting: in 2023”** [FTC Enforcement Action to Bar GoodRx from Sharing Consumers’ Sensitive Health Info for Advertising](https://ftc.gov/node/80388), Federal Trade Commission, 2023.
+
+* **“massive sponsorships and advertising budgets”** [Did drug companies spend \$10 billion on consumer advertising in 2024, making up nearly 25% of evening ad minutes?](https://wisconsinwatch.org/2025/07/drug-companies-advertising-consumer-ads-pharmaceutical-news/), Wisconsin Watch, 2025.
+
+* **“entire South Park special, 2024's The End of”** [South Park: The End of Obesity](https://en.wikipedia.org/wiki/South_Park:_The_End_of_Obesity), Wikipedia, 2024.
+
+* **“The Ozempic surge shows what happens when advertising,”** [Declaratory Order: Resolution of Shortage of Semaglutide Injection Products](https://www.fda.gov/media/185526/download), U.S. Food and Drug Administration, 2025.
+
+* **“agencies often receive funding from the industries”** [FDA User Fees (Issue Brief)](https://aspe.hhs.gov/sites/default/files/documents/eafc804ad2c90d9b2a8dd1e04059b378/FDA-User-Fee-Issue-Brief.pdf), HHS Assistant Secretary for Planning and Evaluation.
+
+* **“may help to write the rules it will”** [PDUFA VII: Fiscal Years 2023 - 2027](https://www.fda.gov/industry/prescription-drug-user-fee-amendments/pdufa-vii-fiscal-years-2023-2027), U.S. Food and Drug Administration, 2023.
+
+* **“individuals move back and forth between positions”** [Is the FDA Too Cozy With Drug Companies?](https://time.com/4510025/fda-drug-companies-pharmaceutical-industry-medical-reviewers), Time, 2016.
+
+* **“insufficient safety data or limited evidence of efficacy”** [Strength of Validation for Surrogate End Points Used in the US Food and Drug Administration's Approval of Oncology Drugs](https://pmc.ncbi.nlm.nih.gov/articles/PMC5104665), Mayo Clinic Proceedings, 2016.
+
+* **“agencies are often underfunded, understaffed, and short of”** [Drug Safety: FDA Should Implement Strategies to Retain Its Inspection Workforce (GAO-25-106775)](https://gao.gov/assets/gao-25-106775.pdf), U.S. Government Accountability Office, 2024.
+
+* **“subject to influence from powerful nations”** [WHO too reliant on funding from donor organizations, paper argues](https://www.cidrap.umn.edu/public-health/who-too-reliant-funding-donor-organizations-paper-argues), CIDRAP, University of Minnesota.
+
+* **“often fund the trials of their own drugs”** [Industry sponsorship and research outcome](https://www.cochrane.org/MR000033/METHOD_industry-sponsorship-and-research-outcome), Cochrane, 2017.
+
+* **“selectively publishing positive results while suppressing”** [Selective reporting of antidepressant trials exaggerates drug effectiveness](https://www.eurekalert.org/news-releases/504547), Oregon Health & Science University (via EurekAlert), 2008.
+
+* **“medical articles written by individuals who are not”** [Use Of Ghostwriters, Guest Authors Appears Frequent For Studies Involving Rofecoxib](https://www.sciencedaily.com/releases/2008/04/080415164323.htm), ScienceDaily, 2008.
+
+* **“Of 36 cancer drug approvals granted on such”** [Researchers Question FDA's Use of Surrogate Endpoints for Cancer Drug Approvals](https://www.raps.org/resource/researchers-question-fda-s-use-of-surrogate-endpoi.html), Regulatory Affairs Professionals Society, 2015.
+
+* **“The FDA's accelerated approval process, while intended”** [Clinical Benefit and Regulatory Outcomes of Cancer Drugs Receiving Accelerated Approval](https://pmc.ncbi.nlm.nih.gov/articles/PMC11000139), JAMA, 2024.
+
+* **“which are slightly modified versions of existing medications”** [Pharmaceutical research and development: what do we get for all that money?](https://pnhp.org/news/pharmaceutical-rd-its-cost-and-what-it-delivers/), Physicians for a National Health Program, 2012.
+
+* **“sometimes use celebrity endorsements to promote”** [Kim Kardashian Selfie Prompts FDA Warning Letter](https://www.raps.org/resource/kim-kardashian-selfie-prompts-fda-warning-letter.html), Regulatory Affairs Professionals Society, 2015.
+
+* **“often set prices at levels that are far”** [Essential medicines for universal health coverage](https://pmc.ncbi.nlm.nih.gov/articles/PMC7159295/), The Lancet, 2017.
+
+* **“forced many diabetics to ration their medication”** [1.3 million Americans forced to ration insulin, new study estimates](https://lowninstitute.org/1-3-million-americans-forced-to-ration-insulin-new-study-estimates/), Lown Institute, 2022.
+
+* **“In India in 2023 nearly 44 percent of everything”** [Out-of-pocket expenditure (% of current health expenditure): WHO Global Health Expenditure Database, via World Development Indicators](https://api.worldbank.org/v2/country/IND;CHN;NGA;USA/indicator/SH.XPD.OOPC.CH.ZS?format=json&date=2000:2023&per_page=500), World Bank / WHO, 2026.
+
+* **“the public hospitals had to give back about 9”** [国家卫健委提醒你办理门诊预交金退费！全国公立医院已清退门诊预交金约90亿元](https://news.ifeng.com/c/8pOzX659RQG), Phoenix News (ifeng), reporting the National Health Commission of China, 2025.
+
+* **“Thailand began in 2001 to treat nearly everyone for”** [Financial risk protection of Thailand's universal health coverage: results from series of national household surveys between 1996 and 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC7507254), International Journal for Equity in Health, via PubMed Central, 2020.
+
+* **“which has been spending about one percent of its”** [Taiwan's health care system: The next 20 years](https://www.brookings.edu/articles/taiwans-health-care-system-the-next-20-years/), Brookings Institution (Tsung-Mei Cheng), 2015.
+
+* **“to raise the price of Daraprim, a treatment”** [Statement on Second Circuit Order Upholding "Pharma Bro" Martin Shkreli's Lifetime Ban](https://www.ftc.gov/node/82427), Federal Trade Commission, 2024.
+
+* **“exclusive rights to manufacture and sell their drugs”** [35 U.S. Code § 154 – Contents and term of patent; provisional rights](https://www.law.cornell.edu/uscode/text/35/154), Legal Information Institute, Cornell Law School.
+
+* **“patents are intended to incentivize innovation”** [Overview of Congress's Power Over Intellectual Property](https://www.law.cornell.edu/constitution-conan/article-1/section-8/clause-8/overview-of-congresss-power-over-intellectual-property), Constitution Annotated, via Legal Information Institute, Cornell Law School.
+
+* **“minor modifications to existing drugs to extend”** [May your drug price be evergreen](https://pmc.ncbi.nlm.nih.gov/articles/PMC6534750/), Journal of Law and the Biosciences, 2018.
+
+* **“spend vast sums of money lobbying politicians”** [Lobbying Expenditures and Campaign Contributions by the Pharmaceutical and Health Product Industry in the United States, 1999-2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC7054854/), JAMA Internal Medicine, 2020.
+
+* **“lead to the passage of laws that favor”** [42 U.S. Code § 1395w-111 (subsection (i), Noninterference)](https://www.law.cornell.edu/uscode/text/42/1395w-111), Legal Information Institute, Cornell Law School.
+
+* **“marketed as a safe sedative and anti-nausea drug”** [Thalidomide-induced teratogenesis: History and mechanisms](https://pmc.ncbi.nlm.nih.gov/articles/PMC4737249/), Birth Defects Research Part C, 2015.
+
+* **“led to stricter drug testing regulations”** [Reform, Regulation, and Pharmaceuticals – The Kefauver–Harris Amendments at 50](https://pmc.ncbi.nlm.nih.gov/articles/PMC4101807), New England Journal of Medicine, 2012.
+
+* **“significantly increase the risk of heart attacks”** [Investigation into Painkiller Vioxx](https://www.pbs.org/newshour/show/investigation-into-painkiller-vioxx), PBS NewsHour, 2004.
+
+* **“tens of thousands of heart attacks and deaths”** [Rofecoxib caused excess heart disease](https://pmc.ncbi.nlm.nih.gov/articles/PMC546095), The BMJ, 2005.
+
+* **“The New England Journal of Medicine found that”** [Dispute over Vioxx study plays out in New England journal](https://pmc.ncbi.nlm.nih.gov/articles/PMC1455426), Canadian Medical Association Journal, 2006.
+
+* **“ultimately paid billions of dollars in settlements”** [Merck to pay \$5bn in rofecoxib claims](https://pmc.ncbi.nlm.nih.gov/articles/PMC2078665), The BMJ, 2007.
+
+* **“raised questions about the FDA's approval process”** [Testimony of David J. Graham, MD, MPH](https://www.finance.senate.gov/imo/media/doc/111804dgtest.pdf), U.S. Senate Committee on Finance, 2004.
+
+* **“transparency of clinical trial data”** [Merck Manipulated the Science about the Drug Vioxx](https://www.ucs.org/resources/merck-manipulated-science-about-drug-vioxx), Union of Concerned Scientists, 2017.
+
+* **“Purdue Pharma aggressively marketed OxyContin, contributing to the”** [Harrington v. Purdue Pharma L. P., 603 U.S. ___ (2024)](https://www.supremecourt.gov/opinions/23pdf/23-124_8nk0.pdf), Supreme Court of the United States, 2024.
+
+* **“ultimately filed for bankruptcy”** [Harrington v. Purdue Pharma L. P., 603 U.S. ___ (2024)](https://www.supremecourt.gov/opinions/23pdf/23-124_8nk0.pdf), Supreme Court of the United States, 2024.
+
+* **“about 1,800 people with hemophilia were given HIV in”** [Japan: Convictions In Blood Scandal](https://www.cbsnews.com/news/japan-convictions-in-blood-scandal), CBS News / Associated Press, 2000.
+
+* **“In China in 2014 GlaxoSmithKline was fined three billion”** [GSK hit with €380m corruption fine in China](https://www.irishtimes.com/business/health-pharma/gsk-hit-with-380m-corruption-fine-in-china-1.1935191), The Irish Times, 2014.
+
+* **“in 2018 a Chinese maker of rabies vaccine was”** [Vaccine maker Changsheng fined 9.1 billion yuan in safety scandal](https://en.nhc.gov.cn/2018-10/17/c_73838.htm), National Health Commission of China, 2018.
+
+* **“the same firm had been fined 3.4 million”** [Outrage in China Over Latest Vaccine Safety Scandal](https://time.com/5345677/china-rabies-vaccine-changsheng-outcry/), TIME, 2018.
+
+## 24. What the Label Said
+
+* **“what has become of that conscience which heaven has”** [Commissioner Lin: Letter to Queen Victoria, 1839 (contemporary English version; The Chinese Repository printed one in 1840)](https://sourcebooks.fordham.edu/mod/1839lin2.asp), Internet Modern History Sourcebook, Fordham University, 1840.
+
+* **“begin aggressively marketing opioids for chronic pain”** [Prescription Drugs: OxyContin Abuse and Diversion and Efforts to Address the Problem (GAO-04-110)](https://www.gao.gov/assets/gao-04-110.pdf), U.S. Government Accountability Office, 2003.
+
+* **“introduces OxyContin, which becomes a blockbuster drug”** [Prescription Drugs: OxyContin Abuse and Diversion and Efforts to Address the Problem (GAO-04-110)](https://www.gao.gov/assets/gao-04-110.pdf), U.S. Government Accountability Office, 2003.
+
+* **“Overdose deaths from prescription opioids, rising since 1999”** [Understanding the Opioid Overdose Epidemic](https://cdc.gov/overdose-prevention/about/understanding-the-opioid-overdose-epidemic.html), Centers for Disease Control and Prevention.
+
+* **“The Purdue Frederick Company, an affiliate of Purdue”** [Testimony of U.S. Attorney John L. Brownlee before the Senate Judiciary Committee](https://www.judiciary.senate.gov/imo/media/doc/Brownlee%20Testimony%20073107.pdf), U.S. Senate Committee on the Judiciary, 2007.
+
+* **“Heroin and fentanyl overdoses surge, as some people”** [Understanding the Opioid Overdose Epidemic](https://cdc.gov/overdose-prevention/about/understanding-the-opioid-overdose-epidemic.html), Centers for Disease Control and Prevention, 2026.
+
+* **“turn to cheaper and more potent street drugs”** [Prescription opioid use is a risk factor for heroin use](https://nida.nih.gov/publications/research-reports/relationship-between-prescription-drug-heroin-abuse/prescription-opioid-use-risk-factor-heroin-use), National Institute on Drug Abuse.
+
+* **“declares the opioid crisis a public health”** [Opioid Crisis: Status of Public Health Emergency Authorities (GAO-18-685R)](https://www.gao.gov/products/gao-18-685r), U.S. Government Accountability Office, 2018.
+
+* **“Purdue Pharma files for bankruptcy”** [Harrington v. Purdue Pharma L. P., 603 U.S. ___ (2024)](https://www.supremecourt.gov/opinions/23pdf/23-124_8nk0.pdf), Supreme Court of the United States, 2024.
+
+* **“Purdue Pharma itself pleads guilty to federal conspiracies”** [Opioid Manufacturer Purdue Pharma Pleads Guilty to Fraud and Kickback Conspiracies](https://oig.hhs.gov/fraud/enforcement/opioid-manufacturer-purdue-pharma-pleads-guilty-to-fraud-and-kickback-conspiracies/), U.S. Department of Health and Human Services, Office of Inspector General, 2020.
+
+* **“Lawsuits and settlements continue, with efforts”** [Attorney General Bonta Announces \$7.4 Billion Purdue Pharma and Sackler Family Opioid Settlement Now in Effect](https://oag.ca.gov/news/press-releases/attorney-general-bonta-announces-74-billion-purdue-pharma-and-sackler-family), California Attorney General, 2026.
+
+* **“funded studies and educational materials that minimized”** [The Promotion and Marketing of OxyContin: Commercial Triumph, Public Health Tragedy](https://pmc.ncbi.nlm.nih.gov/articles/PMC2622774/), American Journal of Public Health, 2009.
+
+* **“trained to tell doctors that OxyContin was less addictive”** [Testimony of U.S. Attorney John L. Brownlee before the Senate Judiciary Committee](https://www.judiciary.senate.gov/imo/media/doc/Brownlee%20Testimony%20073107.pdf), U.S. Senate Committee on the Judiciary, 2007.
+
+* **“targeted those known to be high prescribers”** [The Promotion and Marketing of OxyContin: Commercial Triumph, Public Health Tragedy](https://pmc.ncbi.nlm.nih.gov/articles/PMC2622774/), American Journal of Public Health, 2009.
+
+* **“with the Sackler family profiting immensely”** [Harrington v. Purdue Pharma L. P., 603 U.S. ___ (2024)](https://www.supremecourt.gov/opinions/23pdf/23-124_8nk0.pdf), Supreme Court of the United States, 2024.
+
+* **“After the guilty plea of 2007 the family”** [Harrington v. Purdue Pharma L. P., 603 U.S. ___ (2024)](https://www.supremecourt.gov/opinions/23pdf/23-124_8nk0.pdf), Supreme Court of the United States, 2024.
+
+* **“label saying its delayed absorption was 'believed to”** [How one sentence helped set off the opioid crisis](https://www.marketplace.org/story/2017/12/13/opioid), Marketplace, 2017.
+
+* **“contributing to the widespread overprescription”** [The Promotion and Marketing of OxyContin: Commercial Triumph, Public Health Tragedy](https://pmc.ncbi.nlm.nih.gov/articles/PMC2622774/), American Journal of Public Health, 2009.
+
+* **“Insys Therapeutics”** [Founder and Former Chairman of the Board of Insys Therapeutics Sentenced to 66 Months in Prison](https://www.justice.gov/usao-ma/pr/founder-and-former-chairman-board-insys-therapeutics-sentenced-66-months-prison), U.S. Attorney's Office, District of Massachusetts, 2020.
+
+* **“and Mallinckrodt also manufactured and distributed opioids”** [Fueling an Epidemic: A Flood of 1.6 Billion Doses of Opioids into Missouri and the Need for Stronger DEA Enforcement](https://www.hsgac.senate.gov/imo/media/doc/REPORT-Fueling%20an%20Epidemic-A%20Flood%20of%201.6%20Billion%20Doses%20of%20Opioids%20into%20Missouri%20and%20the%20Need%20for%20Stronger%20DEA%20Enforcement.pdf), U.S. Senate Homeland Security and Governmental Affairs Committee, Minority Staff, 2018.
+
+* **“failed to adequately monitor and control the distribution”** [Fueling an Epidemic: A Flood of 1.6 Billion Doses of Opioids into Missouri and the Need for Stronger DEA Enforcement](https://www.hsgac.senate.gov/imo/media/doc/REPORT-Fueling%20an%20Epidemic-A%20Flood%20of%201.6%20Billion%20Doses%20of%20Opioids%20into%20Missouri%20and%20the%20Need%20for%20Stronger%20DEA%20Enforcement.pdf), U.S. Senate Homeland Security and Governmental Affairs Committee, Minority Staff, 2018.
+
+* **“consolidated thousands of lawsuits against opioid manufacturers”** [MDL 2804: National Prescription Opiate Litigation](https://www.ohnd.uscourts.gov/mdl-2804), U.S. District Court, Northern District of Ohio.
+
+* **“convicted of racketeering and other charges”** [Founder and Former Chairman of the Board of Insys Therapeutics Sentenced to 66 Months in Prison](https://www.justice.gov/usao-ma/pr/founder-and-former-chairman-board-insys-therapeutics-sentenced-66-months-prison), U.S. Attorney's Office, District of Massachusetts, 2020.
+
+* **“agreeing to pay billions of dollars to fund”** [Attorney General Bonta Announces \$7.4 Billion Purdue Pharma and Sackler Family Opioid Settlement Now in Effect](https://oag.ca.gov/news/press-releases/attorney-general-bonta-announces-74-billion-purdue-pharma-and-sackler-family), California Attorney General, 2026.
+
+* **“with some companies admitting to wrongdoing”** [Testimony of U.S. Attorney John L. Brownlee before the Senate Judiciary Committee](https://www.judiciary.senate.gov/imo/media/doc/Brownlee%20Testimony%20073107.pdf), U.S. Senate Committee on the Judiciary, 2007.
+
+* **“critics consider the settlements insufficient”** [Deal with OxyContin maker leaves families angry, conflicted](https://www.pbs.org/newshour/nation/deal-with-oxycontin-maker-leaves-families-angry-conflicted), PBS News / Associated Press, 2021.
+
+* **“also been linked to a steep rise in”** [Increase in hepatitis C infections linked to worsening opioid crisis](https://hiv.gov/blog/increase-hepatitis-c-infections-linked-worsening-opioid-crisis), HIV.gov / CDC, 2017; [JEC Analysis Finds Opioid Epidemic Cost U.S. Nearly \$1.5 Trillion in 2020](https://www.jec.senate.gov/public/index.cfm/democrats/2022/9/jec-analysis-finds-opioid-epidemic-cost-u-s-nearly-1-5-trillion-in-2020), Joint Economic Committee, U.S. Congress, 2022.
+
+* **“Overdose deaths reached unprecedented levels before falling.”** [U.S. Overdose Deaths Decrease for Third Consecutive Year in 2025](https://cdc.gov/nchs/pressroom/releases/20260513.html), CDC National Center for Health Statistics, 2026.
+
+* **“have had fields of rice plowed up to make”** [The Wealth of Nations, book IV, chapter VII](https://en.wikisource.org/wiki/The_Wealth_of_Nations/Book_IV/Chapter_7), Wikisource, 1776.
+
+* **“The Company has come to depend on the revenue”** [The First Opium War, part 1 (Peter C. Perdue)](https://visualizingcultures.mit.edu/opium_wars_01/ow1_essay01.html), MIT Visualizing Cultures, null.
+
+* **“he does not know of a war more unjust”** [War with China, adjourned debate, House of Commons, 8 April 1840, col. 818](https://api.parliament.uk/historic-hansard/commons/1840/apr/08/war-with-china-adjourned-debate), Hansard, UK Parliament, 1840.
+
+* **“Six million of it is for the opium”** [Treaty of Nanking, articles 2 to 7](https://en.wikisource.org/wiki/Treaty_of_Nanking), Wikisource, from the 1842 text, 1842.
+
+* **“by the agreements of 1858, which in effect made”** [Treaty of Tientsin](https://en.wikipedia.org/wiki/Treaty_of_Tientsin), Wikipedia, 2026.
+
+* **“By the official count 294,000 children are made ill”** [The Melamine Incident: Implications for International Food and Feed Safety](https://pmc.ncbi.nlm.nih.gov/articles/PMC2799451), Environmental Health Perspectives, via PubMed Central, 2009.
+
+* **“more than 50,000 are taken to hospital, and six die”** [Melamine-contaminated milk products and renal outcomes in screened children](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2842835), Canadian Medical Association Journal, via PubMed Central, 2010.
+
+* **“He is sentenced to two and a half years”** [Authorities Release Prominent Tainted Milk Activist, Zhao Lianhai, on Medical Parole](https://www.cecc.gov/publications/commission-analysis/authorities-release-prominent-tainted-milk-activist-zhao-lianhai-on), Congressional-Executive Commission on China (a US government body), 2011.
+
+* **“In The Gambia 78 children, most of them under”** [Acute Kidney Injury Among Children Likely Associated with Diethylene Glycol–Contaminated Medications — The Gambia, June–September 2022](https://www.cdc.gov/mmwr/volumes/72/wr/mm7209a1.htm), US Centers for Disease Control and Prevention (MMWR), 2023.
+
+* **“more than 300 deaths, in three countries, linked to”** [WHO urges action to protect children from contaminated medicines](https://www.who.int/news/item/23-01-2023-who-urges-action-to-protect-children-from-contaminated-medicines), World Health Organization, 2023.
+
+## 25. Where a Record Should Have Been
+
+* **“so friggin’ likely to have happened”** [Proximal Origin author messages (Slack release, OCR)](https://usrtk.org/wp-content/uploads/2023/10/Proximal_Origin_Slack_OCRd.pdf), U.S. Right to Know, 2023.
+
+* **“Discovery of mRNA's role in protein synthesis”** [1961: mRNA Ferries Information](https://www.genome.gov/25520298/online-education-kit-1961-a-mrna-ferries-information), National Human Genome Research Institute.
+
+* **“G. J. Dimitriadis uses liposomes to deliver mRNA”** [The Nobel Prize in Physiology or Medicine 2023: Advanced information](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/), Nobel Prize Outreach, 2023.
+
+* **“Malone, Philip Felgner, and Inder Verma publish an”** [Cationic liposome-mediated RNA transfection](https://pmc.ncbi.nlm.nih.gov/articles/PMC297778), PNAS, 1989.
+
+* **“Karikó, at work on mRNA since about 1990,”** [Katalin Karikó](https://www.nobelprize.org/stories/women-who-changed-science/katalin-kariko/), Nobel Prize Outreach, 2023.
+
+* **“the culmination of decades of painstaking research”** [The Nobel Prize in Physiology or Medicine 2023: Advanced information](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/), Nobel Prize Outreach, 2023.
+
+* **“replacing uridine with pseudouridine, a naturally occurring”** [The Nobel Prize in Physiology or Medicine 2023: Advanced information](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/), Nobel Prize Outreach, 2023.
+
+* **“From 2005 to 2012, Pieter Cullis and his”** [From lipids to lipid nanoparticles to mRNA vaccines](https://pmc.ncbi.nlm.nih.gov/articles/PMC8454296), Interview with Pieter Cullis (PubMed Central), 2021.
+
+* **“developing mRNA vaccines for influenza, rabies”** [The Nobel Prize in Physiology or Medicine 2023: Advanced information](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/), Nobel Prize Outreach, 2023.
+
+* **“Moderna, a leading biotechnology company focused on mRNA therapeutics”** [Preclinical and Clinical Demonstration of Immunogenicity by mRNA Vaccines against H10N8 and H7N9 Influenza Viruses](https://pmc.ncbi.nlm.nih.gov/articles/PMC5475249), Molecular Therapy, 2017.
+
+* **“a small first-phase trial of an mRNA influenza vaccine”** [Safety, Tolerability, and Immunogenicity of H10N8 Antigen mRNA in Healthy Adult Subjects (NCT03076385)](https://clinicaltrials.gov/study/NCT03076385), ClinicalTrials.gov.
+
+* **“milestone for the company, though not the first”** [Synthetic Messenger RNA-Based Vaccines: From Scorn to Hype](https://pmc.ncbi.nlm.nih.gov/articles/PMC7916233), PubMed Central, 2021.
+
+* **“reaped substantial financial rewards from the rapid”** [U.S. Government Invested \$31.9 Billion in mRNA Vaccine Research and Procurement](https://healthpolicy-watch.news/u-s-government-invested-31-9-billion-in-mrna-vaccine-research-and-procurement/), Health Policy Watch, 2023.
+
+* **“Public funds and academic research played”** [U.S. Government Invested \$31.9 Billion in mRNA Vaccine Research and Procurement](https://healthpolicy-watch.news/u-s-government-invested-31-9-billion-in-mrna-vaccine-research-and-procurement/), Health Policy Watch, 2023.
+
+* **“high costs of vaccines in certain regions”** [Vaccinate the World before Starting COVID Booster Shots](https://www.scientificamerican.com/article/vaccinate-the-world-before-starting-covid-booster-shots/), Scientific American, 2021.
+
+* **“supports the general efficacy of mRNA vaccines”** [Global impact of the first year of COVID-19 vaccination: a mathematical modelling study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9225255), The Lancet Infectious Diseases, 2022.
+
+* **“Concerns about rare side effects, the duration”** [FDA Approves Required Updated Warning in Labeling of mRNA COVID-19 Vaccines Regarding Myocarditis and Pericarditis Following Vaccination](https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-approves-required-updated-warning-labeling-mrna-covid-19-vaccines-regarding-myocarditis-and), U.S. Food and Drug Administration, 2025.
+
+* **“also created fertile ground for politicization”** [Politicization and COVID-19 vaccine resistance in the U.S](https://pmc.ncbi.nlm.nih.gov/articles/PMC8577882/), Progress in Molecular Biology and Translational Science, 2021.
+
+* **“Federal officials pressed social media platforms to act”** [Murthy v. Missouri, 603 U.S. 43 (2024), slip opinion](https://www.supremecourt.gov/opinions/23pdf/23-411_3dq3.pdf), Supreme Court of the United States, 2024.
+
+* **“to mandate vaccine uptake further alienated segments”** [Psychological reactance, misinformation, and distrust: A mixed methods analysis of COVID-19 vaccine uptake](https://pmc.ncbi.nlm.nih.gov/articles/PMC10951926/), Journal of Clinical and Translational Science.
+
+* **“conspiracy theories, which spread rapidly on social”** [New COVID-19 conspiracy theories gain traction as old ones re-emerge](https://dfrlab.org/2021/08/11/new-covid-19-conspiracy-theories-gain-traction-as-old-ones-re-emerge/), Digital Forensic Research Lab, 2021.
+
+* **“Fauci's institute funded bat coronavirus research at the”** [OVERSEEING THE OVERSEERS: A HEARING WITH NIH DEPUTY DIRECTOR LAWRENCE TABAK](https://congress.gov/118/chrg/CHRG-118hhrg55710/generated/CHRG-118hhrg55710.htm), U.S. House of Representatives, 2024.
+
+* **“has become a central point of contention”** [Hearing with Dr. Anthony Fauci, June 3, 2024 (transcript)](https://www.congress.gov/118/chrg/CHRG-118hhrg55830/CHRG-118hhrg55830.pdf), U.S. House of Representatives, 2024.
+
+* **“the organization was debarred from federal funding for five”** [BREAKING: HHS Formally Debars EcoHealth Alliance, Dr. Peter Daszak After COVID Select Reveals Pandemic-Era Wrongdoing](https://oversight.house.gov/release/breaking-hhs-formally-debars-ecohealth-alliance-dr-peter-daszak-after-covid-select-reveals-pandemic-era-wrongdoing), U.S. House Oversight Committee (majority), 2025.
+
+* **“filed a required report two years late and failed”** [Action Referral Memorandum: Debarment of EcoHealth Alliance, Inc.](https://oversight.house.gov/wp-content/uploads/2025/01/ARM_EHA_1.17.2025_Redacted.pdf), U.S. Department of Health and Human Services, 2025.
+
+* **“Critics point to DEFUSE, a 2018 proposal by”** [A Hearing with the President of EcoHealth Alliance, Dr. Peter Daszak (May 1, 2024)](https://www.congress.gov/118/chrg/CHRG-118hhrg55548/generated/CHRG-118hhrg55548.htm), U.S. House of Representatives, 2024.
+
+* **“the Department of Bioethics at the National Institutes”** [Christine Grady Returns to Her Roots at Georgetown](https://medicine.georgetown.edu/news-stories/christine-grady-returns-to-her-roots-at-georgetown/), Georgetown University School of Medicine.
+
+* **“the institute he led funded research at the Wuhan”** [The National Institutes of Health and EcoHealth Alliance Did Not Effectively Monitor Awards and Subawards, Resulting in Missed Opportunities to Oversee Research and Other Deficiencies](https://oig.hhs.gov/reports/all/2023/the-national-institutes-of-health-and-ecohealth-alliance-did-not-effectively-monitor-awards-and-subawards-resulting-in-missed-opportunities-to-oversee-research-and-other-deficiencies/), HHS Office of Inspector General, 2023.
+
+* **“jumped from animals to humans at the Huanan”** [Studies link COVID-19 to wildlife sales at Chinese market, find other scenarios extremely unlikely](https://news.arizona.edu/news/studies-link-covid-19-wildlife-sales-chinese-market-find-other-scenarios-extremely-unlikely), University of Arizona, 2022.
+
+* **“The origin is still unproven, but this theory”** [WHO Scientific advisory group issues report on origins of COVID-19](https://www.who.int/news/item/27-06-2025-who-scientific-advisory-group-issues-report-on-origins-of-covid-19), World Health Organization, 2025; [Genetic tracing of market wildlife and viruses at the epicenter of the COVID-19 pandemic](https://pmc.ncbi.nlm.nih.gov/articles/11427129/), Cell, 2024.
+
+* **“wrote privately on February 2, 2020, that accidental escape”** [Investigating the Proximal Origin of a Cover-Up (hearing transcript, July 11, 2023)](https://www.congress.gov/118/chrg/CHRG-118hhrg53002/CHRG-118hhrg53002.pdf), U.S. House of Representatives, 2023.
+
+* **“The paper has been at the center of much”** [Investigating the Proximal Origin of a Cover-Up (hearing transcript, July 11, 2023)](https://www.congress.gov/118/chrg/CHRG-118hhrg53002/CHRG-118hhrg53002.pdf), U.S. House of Representatives, 2023.
+
+* **“Its Republican majority concluded in December 2024 that”** [After Action Review of the COVID-19 Pandemic: The Lessons Learned and a Path Forward](https://oversight.house.gov/wp-content/uploads/2024/12/2024.12.04-SSCP-FINAL-REPORT-ANS.pdf), House Select Subcommittee on the Coronavirus Pandemic (majority), 2024.
+
+* **“examining the same record, found no suppression”** ["They Played No Role": Democratic Staff Report](https://oversightdemocrats.house.gov/sites/evo-subsites/democrats-oversight.house.gov/files/For%20Distribution-2023.07.11%20Proximal%20Origin%20Democratic%20Staff%20Report.pdf), House Select Subcommittee on the Coronavirus Pandemic (minority), 2023.
+
+* **“often labeled these inquiries as 'conspiracy theories'”** [Statement in support of the scientists, public health professionals, and medical professionals of China combatting COVID-19](https://pmc.ncbi.nlm.nih.gov/articles/PMC7159294/), The Lancet, 2020.
+
+* **“strategies for concealing their communications”** [Former Fauci adviser Dr. David Morens pleads guilty to concealing COVID-related records](https://www.opb.org/article/2026/08/19/former-fauci-adviser-dr-david-morens-pleads-guilty-to-concealing-covid-related-records/), Oregon Public Broadcasting / NPR, 2026.
+
+* **“private email accounts, and even deleting potentially”** [After Action Review of the COVID-19 Pandemic: The Lessons Learned and a Path Forward](https://oversight.house.gov/wp-content/uploads/2024/12/2024.12.04-SSCP-FINAL-REPORT-ANS.pdf), House Select Subcommittee on the Coronavirus Pandemic (majority), 2024.
+
+* **“enough to know to never have smoking guns”** [A Hearing with the National Institute of Allergy and Infectious Diseases Senior Scientific Advisor Dr. David Morens](https://congress.gov/118/chrg/CHRG-118hhrg55828/generated/CHRG-118hhrg55828.htm), U.S. House of Representatives, 2024.
+
+* **“Farrar, then director of the Wellcome Trust, disclosed”** [How scientists stifled the lab leak theory](https://unherd.com/2021/07/how-scientists-stifled-the-lab-leak-theory/), UnHerd, 2021.
+
+* **“had him sign a letter of reprimand”** [Update: China releases investigation report on issues concerning Dr. Li Wenliang](https://www.xinhuanet.com/english/2020-03/19/c_138896212.htm), Xinhua, 2020.
+
+* **“read the genome of the virus, all 29,903 letters”** [A new coronavirus associated with human respiratory disease in China](https://pmc.ncbi.nlm.nih.gov/articles/PMC7094943), Nature, via PubMed Central, 2020.
+
+* **“went over its count of the dead and raised”** [Wuhan amends data on confirmed COVID-19 deaths, cases](https://en.nhc.gov.cn/2020-04/17/c_79296.htm), National Health Commission of China, 2020.
+
+* **“all of Shanghai was shut indoors, some 25 million”** [2022 Shanghai COVID-19 outbreak](https://en.wikipedia.org/wiki/2022_Shanghai_COVID-19_outbreak), Wikipedia, 2026.
+
+* **“held up a sheet of paper with nothing written”** [2022 COVID-19 protests in China](https://en.wikipedia.org/wiki/2022_COVID-19_protests_in_China), Wikipedia, 2026.
+
+* **“vaccines, compressing the typically lengthy development process by”** [Operation Warp Speed: Accelerated COVID-19 Vaccine Development Status (GAO-21-319)](https://www.gao.gov/products/GAO-21-319), U.S. Government Accountability Office, 2021.
+
+* **“Governments enforced lockdowns and then vaccine mandates, the”** [National Federation of Independent Business v. OSHA, 595 U.S. ___ (2022)](https://www.supremecourt.gov/opinions/21pdf/21a244_hgci.pdf), Supreme Court of the United States, 2022.
+
+* **“also promised a long-term revenue stream from booster”** [Moderna (MRNA) Q4 2025 Earnings Call Transcript](https://www.fool.com/earnings/call-transcripts/2026/02/13/moderna-mrna-q4-2025-earnings-call-transcript/), The Motley Fool, 2026.
+
+* **“SARS emerged in 2002”** [Coronavirus vaccine development: from SARS and MERS to COVID-19](https://doi.org/10.1186/s12929-020-00695-2), Journal of Biomedical Science, 2020.
+
+* **“a pandemic influenza in 2009”** [2009 H1N1 Pandemic](https://archive.cdc.gov/www_cdc_gov/flu/pandemic-resources/2009-h1n1-pandemic.html), U.S. Centers for Disease Control and Prevention.
+
+* **“added a still unknown 'Disease X' to its list”** [2018 Annual review of diseases prioritized under the Research and Development Blueprint](https://www.who.int/news-room/events/detail/2018/02/06/default-calendar/2018-annual-review-of-diseases-prioritized-under-the-research-anddevelopment-blueprint), World Health Organization, 2018.
+
+* **“Almost all U.S. intelligence agencies that studied the”** [Report on Potential Links Between the Wuhan Institute of Virology and the Origin of COVID-19](https://www.dni.gov/files/ODNI/documents/assessments/Report-on-Potential-Links-Between-the-Wuhan-Institute-of-Virology-and-the-Origins-of-COVID-19-20230623.pdf), Office of the Director of National Intelligence, 2023.
+
+* **“has assessed with 'moderate confidence' that”** [Report on Potential Links Between the Wuhan Institute of Virology and the Origin of COVID-19](https://www.dni.gov/files/ODNI/documents/assessments/Report-on-Potential-Links-Between-the-Wuhan-Institute-of-Virology-and-the-Origins-of-COVID-19-20230623.pdf), Office of the Director of National Intelligence, 2023.
+
+* **“is the most likely origin of the pandemic”** [COVID's origins 'most likely' lab leak, agency reportedly says](https://abc7news.com/post/us-energy-department-covid-19-likely-lab-leak-intel-divide/12884747/), ABC7 News, 2023.
+
+* **“The CIA joined them in January 2025, also with”** [CIA now says COVID most likely originated from a lab leak but has "low confidence" in its assessment](https://www.cbsnews.com/news/cia-covid-likely-originated-lab-low-confidence-assessment), CBS News, 2025.
+
+* **“The National Intelligence Council and four other agencies leaned”** [Report on Potential Links Between the Wuhan Institute of Virology and the Origin of COVID-19](https://www.dni.gov/files/ODNI/documents/assessments/Report-on-Potential-Links-Between-the-Wuhan-Institute-of-Virology-and-the-Origins-of-COVID-19-20230623.pdf), Office of the Director of National Intelligence, 2023.
+
+* **“House chairmen reported in 2023 a whistleblower's allegation”** [Testimony From CIA Whistleblower Alleges New Information on COVID-19 Origins](https://oversight.house.gov/release/testimony-from-cia-whistleblower-alleges-new-information-on-covid-19-origins), U.S. House Oversight Committee (majority), 2023.
+
+* **“some officials sought to influence the intelligence assessments”** [Tulsi Gabbard’s Fauci Files Don’t Prove What She Says They Prove](https://www.lawfaremedia.org/article/tulsi-gabbard-s-fauci-files-don-t-prove-what-she-says-they-prove), Lawfare, 2026.
+
+* **“Among his final acts in office, President Biden”** [Executive Grant of Clemency – Dr. Anthony S. Fauci](https://www.presidency.ucsb.edu/documents/executive-grant-clemency-dr-anthony-s-fauci), The American Presidency Project, 2025.
+
+## 26. Please Hold
+
+* **“to pacify the originator of the call if”** [US3246082A, Telephone hold program system, granted April 12, 1966](https://patents.google.com/patent/US3246082A/en), U.S. Patent Office, via Google Patents, 1966.
+
+* **“devices, some of them siblings of pharmaceutical businesses,”** [2025 Ranking: Top 40 Medical Device Companies by Revenue](https://mckelveyconnect.washu.edu/blog/2026/06/17/top-40-medical-device-companies/), Washington University McKelvey School of Engineering, 2026.
+
+* **“available to technicians certified by the manufacturer”** [Manufacturers hinder repairs of crucial COVID hospital equipment, critics warn](https://cbsnews.com/news/medical-equipment-makers-hinder-repairs-of-ventilators-says-consumer-group), CBS News, 2020.
+
+* **“effectively eliminate the possibility of independent repair”** [FDA letter on renewal of the Section 1201 exemption for repair of medical devices](https://copyright.gov/1201/2024/USCO-letters/2024-DMCA-Copyright-Engagement-Cover-Note-6-21-2024-Final.pdf), U.S. Food and Drug Administration / U.S. Copyright Office, 2024.
+
+* **“A federal copyright exemption permits hospitals to bypass”** [Exemption to Prohibition on Circumvention of Copyright Protection Systems for Access Control Technologies (89 FR, October 28, 2024)](https://govinfo.gov/content/pkg/FR-2024-10-28/pdf/2024-24563.pdf), U.S. Copyright Office, Federal Register, 2024.
+
+* **“forcing reliance on their authorized services”** [Surgical Instrument Service Co. v. Intuitive Surgical, Inc., No. 25-1372](https://cdn.ca9.uscourts.gov/datastore/opinions/2026/08/13/25-1372.pdf), U.S. Court of Appeals for the Ninth Circuit, 2026.
+
+* **“which are often expensive and slow”** [Nixing the Fix: An FTC Report to Congress on Repair Restrictions](https://www.ftc.gov/system/files/documents/reports/nixing-fix-ftc-report-congress-repair-restrictions/nixing_the_fix_report_final_5521_630pm-508_002.pdf), U.S. Federal Trade Commission, 2021.
+
+* **“raising concerns about patient privacy and data”** [Cybersecurity Vulnerabilities with Certain Patient Monitors from Contec and Epsimed: FDA Safety Communication](https://www.fda.gov/medical-devices/safety-communications/cybersecurity-vulnerabilities-certain-patient-monitors-contec-and-epsimed-fda-safety-communication), U.S. Food and Drug Administration, 2025.
+
+* **“increased downtime for critical medical equipment”** [Report: Medical Equipment Repair Restrictions Are Increasing Equipment Downtime and Delaying Patient Care](https://24x7mag.com/standards/servicing-legislation/right-to-repair/report-medical-equipment-repair-restrictions-increasing-equipment-downtime-delaying-patient-care/), 24x7 Magazine, 2026.
+
+* **“make its parts difficult or impossible to obtain”** [Manufacturers hinder repairs of crucial COVID hospital equipment, critics warn](https://cbsnews.com/news/medical-equipment-makers-hinder-repairs-of-ventilators-says-consumer-group), CBS News, 2020.
+
+* **“nearly four machines in ten were out of service”** [Effectiveness of medical equipment donations to improve health systems: how much medical equipment is broken in the developing world?](https://scholars.duke.edu/publication/786092), Medical & Biological Engineering & Computing (abstract at Duke University), 2011.
+
+* **“it was the parts that they named first”** [Problems with systems of medical equipment provision: an evaluation in Honduras, Rwanda and Cambodia](https://dhtlab.pratt.duke.edu/publications/problems-systems-medical-equipment-provision-evaluation-honduras-rwanda-and-cambodia), Health and Technology (abstract at Duke University), 2018.
+
+* **“a website based in Tanzania, called Frank's Hospital Workshop”** [Introducing the World's Largest Medical Repair Database, Free for Everyone](https://www.ifixit.com/News/41440/introducing-the-worlds-largest-medical-repair-database-free-for-everyone), iFixit, 2020.
+
+* **“often provide affordable and accessible repair services”** [Report on the Quality, Safety, and Effectiveness of Servicing of Medical Devices](https://www.fda.gov/files/about%20fda/published/FDARA-Section-710-Report-on-the-Quality--Safety--and-Effectiveness-of-Servicing-of-Medical-Devices.pdf), U.S. Food and Drug Administration, 2018.
+
+* **“effectively shut out of the market”** [Surgical Instrument Service Co. v. Intuitive Surgical, Inc., No. 25-1372](https://cdn.ca9.uscourts.gov/datastore/opinions/2026/08/13/25-1372.pdf), U.S. Court of Appeals for the Ninth Circuit, 2026.
+
+* **“Their trade association told federal regulators that some”** [Nixing the Fix: An FTC Report to Congress on Repair Restrictions](https://www.ftc.gov/system/files/documents/reports/nixing-fix-ftc-report-congress-repair-restrictions/nixing_the_fix_report_final_5521_630pm-508_002.pdf), U.S. Federal Trade Commission, 2021.
+
+* **“When outsiders do get to check, the results”** [External Validation of a Widely Implemented Proprietary Sepsis Prediction Model in Hospitalized Patients](https://pmc.ncbi.nlm.nih.gov/articles/PMC8218233), JAMA Internal Medicine, 2021.
+
+* **“even introduce biases into the algorithms”** [Racial Bias in Pulse Oximetry Measurement](https://pmc.ncbi.nlm.nih.gov/articles/PMC7808260/), New England Journal of Medicine (PubMed Central), 2020.
+
+* **“steer treatment decisions toward their preferred options”** [Electronic Health Records Vendor to Pay \$145 Million (Practice Fusion)](https://oig.hhs.gov/fraud/enforcement/electronic-health-records-vendor-to-pay-145-million-to-resolve-criminal-and-civil-investigations-practice-fusion-inc-admits-to-kickback-scheme-aimed-at-increasing-opioid-prescriptions), HHS Office of Inspector General / Justice Department, 2020.
+
+* **“The lack of price transparency and the absence”** [Survey Finds Few Orthopedic Surgeons Know the Costs of the Devices They Implant](https://pmc.ncbi.nlm.nih.gov/articles/PMC4389213/), Health Affairs, 2014.
+
+* **“allow manufacturers to dictate prices, and restricted”** [Report to the Congress, June 2017, Chapter 7: An overview of the medical device industry](https://www.medpac.gov/wp-content/uploads/import_data/scrape_files/docs/default-source/reports/jun17_ch7.pdf), Medicare Payment Advisory Commission, 2017.
+
+* **“The inflated costs associated with these devices”** [Estimates of Medical Device Spending in the United States](https://www.advamed.org/wp-content/uploads/2021/12/Estimates-Medical-Device-Spending-United-States-Report-2021.pdf), AdvaMed, 2021.
+
+* **“such as dialysis machines or insulin pumps”** [Letter to the FTC on dialysis market concentration](https://www.blumenthal.senate.gov/download/2025-12-8_letter_from_sen_blumenthal_to_chairman_ferguson), Office of Sen. Richard Blumenthal, 2025.
+
+* **“the newest technology goes to the wealthy”** [Factors contributing to the utilization of robotic colorectal surgery: a systematic review and meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC10947550), Surgical Endoscopy, 2022.
+
+* **“The largest device makers typically keep 20 to”** [Report to the Congress, June 2017, Chapter 7: An overview of the medical device industry](https://www.medpac.gov/wp-content/uploads/import_data/scrape_files/docs/default-source/reports/jun17_ch7.pdf), Medicare Payment Advisory Commission, 2017.
+
+## 27. Best Before
+
+* **“appliances hummed for decades, a car could be”** [Are home appliances really not built to last nowadays?](https://studyfinds.com/appliances-made-to-last/), StudyFinds, 2025.
+
+* **“Not everything was designed for fleeting trends, though”** [Automobile History](https://www.history.com/articles/automobiles), HISTORY.com, 2010.
+
+* **“Local repair shops thrived, staffed by skilled technicians”** [Electronics Repairmen Disappearing](https://www.tvtechnology.com/news/electronics-repairmen-disappearing), TV Tech, 2004.
+
+* **“Durability always had a competitor, in business since”** [Planned obsolescence](https://www.ebsco.com/research-starters/science/planned-obsolescence/), EBSCO Research Starters, 2013.
+
+* **“by shortening the life of a product, as”** [The Great Lightbulb Conspiracy](https://spectrum.ieee.org/the-great-lightbulb-conspiracy), IEEE Spectrum, 2014.
+
+* **“It was no accident of wear and tear”** [Ending the Depression Through Planned Obsolescence](http://www.panarchy.org/london/obsolescence.html), Panarchy (text of the 1932 pamphlet), 1932.
+
+* **“In Germany the share of large household appliances”** [Lifetime of electrical appliances becoming shorter and shorter](https://www.umweltbundesamt.de/en/press/pressinformation/lifetime-of-electrical-appliances-becoming-shorter), German Environment Agency (Umweltbundesamt), 2016.
+
+* **“When the product stopped, it was not always”** [Lifetime of electrical appliances becoming shorter and shorter](https://www.umweltbundesamt.de/en/press/pressinformation/lifetime-of-electrical-appliances-becoming-shorter), German Environment Agency (Umweltbundesamt), 2016.
+
+* **“Companies used patents and trade secrets”** [Nixing the Fix: An FTC Report to Congress on Repair Restrictions](https://www.ftc.gov/system/files/documents/reports/nixing-fix-ftc-report-congress-repair-restrictions/nixing_the_fix_report_final_5521_630pm-508_002.pdf), U.S. Federal Trade Commission, 2021.
+
+* **“and independent repair shops found less and less”** [Nixing the Fix: An FTC Report to Congress on Repair Restrictions](https://www.ftc.gov/system/files/documents/reports/nixing-fix-ftc-report-congress-repair-restrictions/nixing_the_fix_report_final_5521_630pm-508_002.pdf), U.S. Federal Trade Commission, 2021.
+
+* **“Glued components became a hallmark”** [FTC Report to Congress Examines Anti-Competitive Repair Restrictions](https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-report-congress-examines-anti-competitive-repair-restrictions-recommends-ways-expand-consumers), U.S. Federal Trade Commission, 2021.
+
+* **“could subtly degrade performance or introduce bugs”** [Apple and Samsung fined for software updates that have caused serious troubles and/or have reduced functionality of some mobile phones](https://en.agcm.it/en/media/press-releases/2018/10/PS11009-PS11039), Italian Competition Authority (AGCM), 2018.
+
+* **“mountains of electronic waste piling up”** [Global e-Waste Monitor 2024: Electronic Waste Rising Five Times Faster than Documented E-waste Recycling](https://unitar.org/about/news-stories/press/global-e-waste-monitor-2024-electronic-waste-rising-five-times-faster-documented-e-waste-recycling), UNITAR and ITU, 2024.
+
+* **“leaching toxic chemicals into the soil and water”** [Electronic waste (e-waste)](https://www.who.int/news-room/fact-sheets/detail/electronic-waste-%28e-waste%29), World Health Organization, 2024.
+
+* **“tested 165 children there who were under six”** [Elevated Blood Lead Levels of Children in Guiyu, an Electronic Waste Recycling Town in China](https://pmc.ncbi.nlm.nih.gov/articles/PMC1913570/), Environmental Health Perspectives, 2007.
+
+* **“The workshops have since been moved into a park”** [Electronic waste in Guiyu](https://en.wikipedia.org/wiki/Electronic_waste_in_Guiyu), Wikipedia, 2026.
+
+* **“pay for the authorized service or buy again”** [Nixing the Fix: An FTC Report to Congress on Repair Restrictions](https://www.ftc.gov/system/files/documents/reports/nixing-fix-ftc-report-congress-repair-restrictions/nixing_the_fix_report_final_5521_630pm-508_002.pdf), U.S. Federal Trade Commission, 2021.
+
+* **“garment destined to be discarded after seven to”** [A New Textiles Economy: Redesigning fashion's future](https://content.ellenmacarthurfoundation.org/m/6d5071bb8a5f05a2/original/A-New-Textiles-Economy-Redesigning-fashions-future.pdf), Ellen MacArthur Foundation, 2017.
+
+* **“told investigators of weeks that were still 75 hours”** [Interviews with factory employees refute Shein's promises to make improvements](https://www.publiceye.ch/en/topics/fashion/interviews-with-factory-employees-refute-sheins-promises-to-make-improvements), Public Eye, 2024.
+
+* **“they were told that whoever did not come in”** [Workers forced to join work](https://www.thedailystar.net/news/workers-forced-to-join-work), The Daily Star (Dhaka), 2013.
+
+* **“Thousands of factories were inspected, and 39 were found”** [The Rana Plaza disaster ten years on: What has changed?](https://webapps.ilo.org/infostories/en-GB/Stories/Country-Focus/rana-plaza), International Labour Organization, 2023.
+
+* **“a powerful counter-movement has emerged”** [HB24-1121 Consumer Right to Repair Digital Electronic Equipment](https://leg.colorado.gov/bills/hb24-1121), Colorado General Assembly, 2024.
+
+* **“smaller carbon footprint from manufacturing, a step”** [Using household appliances for longer pays off](https://www.umweltbundesamt.de/en/press/pressinformation/using-household-appliances-for-longer-pays-off), German Environment Agency (Umweltbundesamt), 2025.
+
+* **“more than thirty thousand people lived by mending what”** [Where are WEee in Africa? Findings from the Basel Convention E-waste Africa Programme (executive summary)](https://www.basel.int/Portals/4/Basel%20Convention/docs/pub/WhereAreWeeInAfrica_ExecSummary_en.pdf), Secretariat of the Basel Convention, 2011.
+
+* **“in which a technician sits behind a counter one”** [The Unauthorized Repair of the World](https://www.e-flux.com/journal/146/613173/the-unauthorized-repair-of-the-world/), e-flux Journal, 2024.
+
+## 28. The Owner's Manual
+
+* **“the vehicle owner receives an implied license for”** [Long Comment Regarding a Proposed Exemption Under 17 U.S.C. 1201, Proposed Class 21, Deere & Company](https://www.copyright.gov/1201/2015/comments-032715/class%2021/John_Deere_Class21_1201_2014.pdf), U.S. Copyright Office, 2015.
+
+* **“ordered John Deere to share its repair tools”** [FTC, States Secure Settlement with Deere & Company, Advancing Farmers’ Right to Repair](https://www.ftc.gov/news-events/news/press-releases/2026/07/ftc-states-secure-settlement-deere-company-advancing-farmers-right-repair), Federal Trade Commission, 2026.
+
+* **“Deere used this software to restrict farmers' ability”** [FTC, States Secure Settlement with Deere & Company, Advancing Farmers’ Right to Repair](https://www.ftc.gov/news-events/news/press-releases/2026/07/ftc-states-secure-settlement-deere-company-advancing-farmers-right-repair), Federal Trade Commission, 2026.
+
+* **“The full diagnostic tool, Service ADVISOR, was available”** [Letter to John Deere re. Right to Repair](https://www.warren.senate.gov/imo/media/doc/final_-_warren_letter_to_john_deere_rerighttorepair.pdf), Office of Sen. Elizabeth Warren, 2024.
+
+* **“Software updates, often necessary for equipment functionality”** [Enhanced digital self-repair tool (Operations Center PRO Service)](https://www.deere.com/en/news/all-news/enhanced-digital-self-repair-tool), Deere & Company, 2025.
+
+* **“The company uses digital rights management”** [Long Comment of Deere & Company on Proposed Class 21, Section 1201 rulemaking](https://copyright.gov/1201/2015/comments-032715/class%2021/John_Deere_Class21_1201_2014.pdf), U.S. Copyright Office, 2015.
+
+* **“Pairing a replacement electronic part, or restarting a”** [EPA Affirms Farmers' Right to Repair Equipment](https://farmpolicynews.illinois.edu/2026/02/epa-affirms-farmers-right-to-repair-equipment/), Farm Policy News, University of Illinois, 2026.
+
+* **“especially during planting and harvest, and farmers in”** [FTC, States Sue Deere & Company to Protect Farmers from Unfair Corporate Tactics, High Repair Costs](https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-states-sue-deere-company-protect-farmers-unfair-corporate-tactics-high-repair-costs), Federal Trade Commission, 2025.
+
+* **“can lead to lost productivity and financial losses”** [Letter to John Deere re. Right to Repair](https://www.warren.senate.gov/imo/media/doc/final_-_warren_letter_to_john_deere_rerighttorepair.pdf), Office of Sen. Elizabeth Warren, 2024.
+
+* **“Independent mechanics had traditionally provided affordable and accessible”** [FTC, States Sue Deere & Company to Protect Farmers from Unfair Corporate Tactics, High Repair Costs](https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-states-sue-deere-company-protect-farmers-unfair-corporate-tactics-high-repair-costs), Federal Trade Commission, 2025.
+
+* **“effectively excluding independent mechanics from the repair”** [Letter to John Deere re. Right to Repair](https://www.warren.senate.gov/imo/media/doc/final_-_warren_letter_to_john_deere_rerighttorepair.pdf), Office of Sen. Elizabeth Warren, 2024.
+
+* **“They reject the notion that they are licensees”** [Long Comment of Deere & Company on Proposed Class 21, Section 1201 rulemaking](https://copyright.gov/1201/2015/comments-032715/class%2021/John_Deere_Class21_1201_2014.pdf), U.S. Copyright Office, 2015.
+
+* **“a farmer-led movement demanding the right”** [HB23-1011 Consumer Right To Repair Ag Equipment](https://leg.colorado.gov/bills/hb23-1011), Colorado General Assembly, 2023.
+
+* **“challenges the corporate control over agricultural technology”** [Deere Settles Class Action Right-to-Repair Lawsuit](https://farmpolicynews.illinois.edu/2026/04/deere-settles-class-action-right-to-repair-lawsuit/), Farm Policy News, University of Illinois, 2026.
+
+* **“Qualified technicians were already scarce”** [Lack of workers to fix complex farm machines causes shortage, backlog](https://www.mprnews.org/story/2026/12/02/lack-of-workers-to-fix-complex-farm-machines-causes-shortage-backlog), MPR News / Harvest Public Media, 2026.
+
+## 29. Ample Parking
+
+* **“It lasted for twelve days”** [China National Highway 110 traffic jam](https://en.wikipedia.org/wiki/China_National_Highway_110_traffic_jam), Wikipedia, 2026.
+
+* **“The rise of the 'big box' store”** [Walmart History](https://corporate.walmart.com/about/history).
+
+* **“can negotiate lower prices from suppliers than an”** [Statement of Commissioner Bedoya, joined by Chair Khan and Commissioner Slaughter, In the Matter of Southern Glazer's](https://www.ftc.gov/system/files/ftc_gov/pdf/statement-bedoya-joined-by-khan-slaughter-southern-glazers.pdf), Federal Trade Commission, 2024.
+
+* **“Legislation like the Robinson-Patman Act, for example”** [15 U.S.C. § 13: Discrimination in price, services, or facilities](https://www.law.cornell.edu/uscode/text/15/13), Legal Information Institute, Cornell Law School.
+
+* **“such rules were weakened or went unenforced”** [FTC Sues Southern Glazer's for Illegal Price Discrimination](https://www.ftc.gov/node/86956), Federal Trade Commission, 2024.
+
+* **“the use of 'loss leaders.'”** [Wisconsin Statutes § 100.30, Unfair Sales Act](https://docs.legis.wisconsin.gov/statutes/statutes/100/30), Wisconsin State Legislature.
+
+* **“This practice creates an artificial market distortion, and”** [The Evolving Food Chain: Competitive Effects of Wal‐Mart's Entry into the Supermarket Industry](https://econpapers.repec.org/RePEc:bla:jemstr:v:18:y:2009:i:4:p:977-1009), Journal of Economics & Management Strategy, 2009.
+
+* **“shortly be in a landfill or an incinerator”** [Durable Goods: Product-Specific Data](https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/durable-goods-product-specific-data), U.S. Environmental Protection Agency, 2026.
+
+* **“offshore tax havens, and aggressive lobbying”** [Report: Walmart has \$76 billion in offshore tax havens](https://www.cbsnews.com/news/report-walmart-has-76-billion-in-offshore-tax-havens), CBS News, 2015.
+
+* **“actually exceed the financial benefits”** [Big box fiscal impact studies (summary, including Barnstable, Massachusetts)](https://web.mit.edu/course/4/4.293/!Phoenix/Research/Tenant%20Research/bigboxstudies.pdf), Compiled summary hosted by MIT.
+
+* **“flattering: one study found that each Walmart job”** [The effects of Wal-Mart on local labor markets](https://sites.socsci.uci.edu/~dneumark/walmart.pdf), Journal of Urban Economics, 2008.
+
+* **“megastore's prices, can result in a net loss”** [Job Creation or Destruction? Labor Market Effects of Wal-Mart Expansion](https://ideas.repec.org/a/tpr/restat/v87y2005i1p174-183.html), Review of Economics and Statistics, 2005.
+
+* **“programs, such as food stamps and Medicaid”** [Federal Social Safety Net Programs: Millions of Full-Time Workers Rely on Federal Health Care and Food Assistance Programs](https://www.gao.gov/products/gao-21-45), U.S. Government Accountability Office, 2020.
+
+* **“One study followed American households for decades and”** [Monopsony Power and Poverty: The Consequences of Walmart Supercenter Openings (IZA DP No. 17323)](https://docs.iza.org/dp17323.pdf), IZA Institute of Labor Economics, 2024.
+
+* **“When a large retailer persuades the assessor that”** [Tax Breaks for Big-Box Stores Can Drain Money From Schools](https://www.edweek.org/leadership/tax-breaks-for-big-box-stores-can-drain-money-from-schools/2017/08), Education Week, 2017.
+
+* **“Studies find that a new Walmart raises nearby”** [When Walmart comes to town: Always low housing prices? Always?](https://econpapers.repec.org/RePEc:eee:juecon:v:87:y:2015:i:c:p:1-13), Journal of Urban Economics, 2015.
+
+* **“generating a multiplier effect that benefits everyone”** [The Local Multiplier Effect: How Independent Locally Owned Businesses Help Your Community Thrive](https://amiba.net/local-multiplier/), American Independent Business Alliance.
+
+* **“undermines domestic industries and contributes to job losses”** [On the persistence of the China Shock](https://www.brookings.edu/articles/on-the-persistence-of-the-china-shock/), Brookings Institution, 2021.
+
+* **“beside them is unpleasant and often unsafe”** [Drivers Hit and Killed More Than 7,500 Pedestrians Last Year, Most Since 1981](https://ghsa.org/news/drivers-hit-and-killed-more-7500-pedestrians-last-year-most-1981-new-projection-shows), Governors Highway Safety Association, 2023.
+
+* **“often occupying vast swathes of land in city”** [Maps: How Much of Your City Is Parking?](https://www.planetizen.com/news/2023/03/122397-maps-how-much-your-city-parking), Planetizen, 2023.
+
+* **“leading to a decline in physical activity”** [Measuring the Health Effects of Sprawl: A National Analysis of Physical Activity, Obesity and Chronic Disease](https://planning.ri.gov:443/documents/comp/SmrtGrwthAm_EffectsofSprawl.pdf), Smart Growth America, 2003.
+
+* **“drew families away from the crowded city centers”** [The Effects of Changes in the Transportation Infrastructure on Suburbanization: Evidence from the Construction of the Interstate Highway System](https://conference.nber.org/confer/2005/UEs05/baumsnow.pdf), NBER conference paper, 2005.
+
+* **“designed to separate residential, commercial, and industrial areas”** [Village of Euclid v. Ambler Realty Co.](https://case.edu/ech/articles/v/village-euclid-v-ambler-realty-co), Encyclopedia of Cleveland History, Case Western Reserve University.
+
+* **“Highway construction, funded by taxpayer dollars”** [Congress Approves the Federal-Aid Highway Act](https://www.senate.gov/artandhistory/history/minute/Federal_Highway_Act.htm), U.S. Senate Historical Office.
+
+* **“leads to higher greenhouse gas emissions, contributing”** [Transportation Sector Emissions](https://19january2025snapshot.epa.gov/ghgemissions/transportation-sector-emissions), U.S. Environmental Protection Agency.
+
+* **“rain that once soaked into the ground runs”** [Impervious Surfaces and Flooding](https://www.usgs.gov/special-topics/water-science-school/science/impervious-surfaces-and-flooding), U.S. Geological Survey, 2018.
+
+* **“discourages spontaneous encounters and weakens social bonds”** [Social Capital and the Built Environment: The Importance of Walkable Neighborhoods](https://pmc.ncbi.nlm.nih.gov/articles/PMC1448008/), American Journal of Public Health, 2003.
+
+* **“Taxpayers build and maintain the roads, highways,”** [The Highway Trust Fund's Highway Account (R48472)](https://www.congress.gov/crs_external_products/R/PDF/R48472/R48472.8.pdf), Congressional Research Service, 2025.
+
+* **“segregation of residential areas based on income”** [Redlining](https://www.federalreservehistory.org/essays/redlining), Federal Reserve History.
+
+* **“Where a district permits no affordable housing, low-income”** [The changing geography of US poverty](https://www.brookings.edu/testimonies/the-changing-geography-of-us-poverty/), Brookings Institution, 2017.
+
+* **“Streetcar lines, once prevalent in many cities”** [The Streetcar Dilemma: Preventing Incurable Harm Through Timely Enforcement of the Antitrust Laws](https://rutgerslawreview.com/wp-content/uploads/archive/commentaries/2013/Biglin_StreetcarDilemma.pdf), Rutgers Law Review Commentaries, 2013.
+
+* **“GM was convicted in 1949 of conspiring”** [The Streetcar Dilemma: Preventing Incurable Harm Through Timely Enforcement of the Antitrust Laws](https://rutgerslawreview.com/wp-content/uploads/archive/commentaries/2013/Biglin_StreetcarDilemma.pdf), Rutgers Law Review Commentaries, 2013.
+
+* **“scholars blame the streetcar's decline mainly on other”** [The GM Trolley Conspiracy: What Really Happened](https://www.cbsnews.com/news/the-gm-trolley-conspiracy-what-really-happened), CBS News, 2010.
+
+* **“Federal highway money, federal mortgage policy, zoning,”** [Redlining](https://www.federalreservehistory.org/essays/redlining), Federal Reserve History, 2023.
+
+* **“nearly 187 million of them in private hands”** [Statistical Communique of the People's Republic of China on the 2025 National Economic and Social Development](https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html), National Bureau of Statistics of China, 2026.
+
+* **“There are some 380 million electric scooters and bicycles”** [China's bicycle ownership on the rise as low-carbon travel takes off](https://www.chinadaily.com.cn/a/202509/17/WS68ca5817a3108622abca147c.html), Xinhua, in China Daily, 2025.
+
+* **“In 2003 they took it down”** [Revitalizing a City by Reviving a Stream](https://www.development.asia/case-study/revitalizing-city-reviving-stream), Development Asia, Asian Development Bank, 2016.
+
+## 30. Watch Your Step
+
+* **“have used their power over hiring to suppress”** [The State of Labor Market Competition](https://home.treasury.gov/system/files/136/State-of-Labor-Market-Competition-2022-Initial-Copy.pdf), U.S. Department of the Treasury, 2022.
+
+* **“generation, follows some of them past the age”** ['Praying that my health holds out': Many senior citizens expect to die with college loan debts](https://hechingerreport.org/as-student-loan-repayments-resume-older-borrowers-who-still-have-debt-keep-working/), The Hechinger Report, 2023.
+
+* **“is a carefully engineered system of exploitation”** [US: Major Companies Violate Gig Workers' Rights](https://www.hrw.org/news/2025/05/12/us-major-companies-violate-gig-workers-rights), Human Rights Watch, 2025.
+
+* **“The pharmaceutical industry has helped create a healthcare system”** [Comparing Prescription Drugs in the U.S. and Other Countries: Prices and Availability](https://aspe.hhs.gov/reports/comparing-prescription-drugs), HHS Assistant Secretary for Planning and Evaluation, 2024.
+
+* **“both unaffordable and inaccessible for many”** [Americans' Challenges with Health Care Costs](https://www.kff.org/health-costs/americans-challenges-with-health-care-costs/), KFF, 2026.
+
+* **“Reverse mortgages, and products like them, can strip”** [What is a reverse mortgage?](https://www.consumerfinance.gov/ask-cfpb/what-is-a-reverse-mortgage-en-224/), Consumer Financial Protection Bureau, 2026.
+
+* **“predatory practices, compounded by an aging population, is”** [The Great Transfer-mation](https://eig.org/great-transfermation/), Economic Innovation Group, 2024.
+
+* **“a safety net can become a trap”** [Marginal tax rates brief for low-income households (Brief 2)](https://aspe.hhs.gov/sites/default/files/private/aspe-files/260661/brief2-overviewmtranalyses.pdf), U.S. Department of Health and Human Services, ASPE, 2019.
+
+## 31. Press Firmly
+
+* **“his situation on the whole shall not be”** [Poor Law Commissioners' Report of 1834](https://www.econlib.org/library/YPDBooks/Reports/rptPLC.html?chapter_num=12), Library of Economics and Liberty, 1834.
+
+* **“late 19th and early 20th centuries, a period”** [Collecting Benefits from Old Age and Disability Insurance (c. 1890)](https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/collecting-benefits-from-old-age-and-accident-insurance-c-1890), German History in Documents and Images, German Historical Institute.
+
+* **“a period of widespread economic collapse”** [The Great Depression](https://hoover.archives.gov/exhibits/great-depression), Herbert Hoover Presidential Library, National Archives.
+
+* **“to Dependent Children (later renamed Aid to Families”** [A Brief History of the AFDC Program](https://aspe.hhs.gov/sites/default/files/private/pdf/167036/1history.pdf), HHS Assistant Secretary for Planning and Evaluation.
+
+* **“Relief was meant to be temporary, a bridge”** [Statement on Signing the Social Security Act](https://www.presidency.ucsb.edu/documents/statement-signing-the-social-security-act-0), The American Presidency Project, 1935.
+
+* **“as modest measures grew into large, permanent systems”** [Personal Responsibility and Work Opportunity Reconciliation Act of 1996, Public Law 104-193](https://www.congress.gov/104/plaws/publ193/PLAW-104publ193.htm), U.S. Congress, 1996.
+
+* **“after which costs often rose and quality”** [MedPAC releases March 2026 report to the Congress (press release)](https://www.medpac.gov/wp-content/uploads/2026/03/March_2026_MedPAC_Report_Press_Release_SEC.pdf), Medicare Payment Advisory Commission, 2026.
+
+* **“after which costs often rose and quality became”** [MedPAC releases March 2026 report to the Congress (press release)](https://www.medpac.gov/wp-content/uploads/2026/03/March_2026_MedPAC_Report_Press_Release_SEC.pdf), Medicare Payment Advisory Commission, 2026.
+
+* **“opportunities for fraud, waste, and abuse”** [GAO Reports Improper Payments Rose to an Estimated \$186 billion Across the Federal Government in Fiscal Year 2025](https://www.gao.gov/press-release/gao-reports-improper-payments-rose-estimated-186-billion-across-federal-government-fiscal-year-2025), U.S. Government Accountability Office, 2026.
+
+* **“This creates a 'cliff effect,' where even”** [Effective Marginal Tax Rates/Benefit Cliffs](https://www.aspe.hhs.gov/topics/poverty-economic-mobility/marginal-tax-rate-series), HHS Assistant Secretary for Planning and Evaluation.
+
+* **“policies can trap individuals in a cycle of”** [Dynamics of Economic Well-Being: Program Participation, 1991 to 1993](https://www.census.gov/library/publications/1995/demo/p70-46.html), U.S. Census Bureau, 1995.
+
+* **“Between a million and a half and two million”** [Identity verification standards in welfare programs: experimental evidence from India](https://econweb.ucsd.edu/~kamurali/papers/Working%20Papers/ABBA%20%28Current%20WP%29.pdf), K. Muralidharan, P. Niehaus and S. Sukhtankar, University of California San Diego, 2022.
+
+* **“It had been worn smooth, which is what happens”** [India: Identification Project Threatens Rights](https://www.hrw.org/news/2018/01/13/india-identification-project-threatens-rights), Human Rights Watch, 2018.
+
+* **“More than 357 million people there are now living”** [Hukou reform: a historic shift for China creates a huge challenge for its cities](https://merics.org/en/comment/hukou-reform-historic-shift-china-creates-huge-challenge-its-cities), Mercator Institute for China Studies, 2026.
+
+* **“In Beijing most of the children who arrived without”** [Beijing's Hukou Reform Is Not Welfare-Oriented](https://jamestown.org/beijings-hukou-reform-is-not-welfare-oriented/), The Jamestown Foundation, China Brief, 2026.
+
+* **“the office may write to the relatives, and inquire”** [生活保護制度](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatuhogo/index.html), Ministry of Health, Labour and Welfare, Japan, 2026.
+
+* **“a man of 52 whose assistance had been stopped”** [Starving man's diary shocks Japan](https://www.deseret.com/2007/10/12/20046650/starving-man-s-diary-shocks-japan/), Deseret News / New York Times News Service, 2007.
+
+* **“Some benefits shrink gradually and others end abruptly,”** [What Happens When People Increase Their Earnings? Effective Marginal Tax Rates for Low-Income Households](https://aspe.hhs.gov/sites/default/files/private/aspe-files/260661/brief2-overviewmtranalyses.pdf), HHS Assistant Secretary for Planning and Evaluation, 2019.
+
+* **“regaining access to programs like housing assistance”** [Understanding Medicaid Procedural Disenrollment Rates](https://www.kff.org/medicaid/understanding-medicaid-procedural-disenrollment-rates/), KFF, 2023.
+
+* **“is rarely simple or immediate”** [Stopping the churn](https://www.aeaweb.org/research/program-recertification-costs-snap), American Economic Association, 2021.
+
+* **“The wait can last for months, or even”** [How long do people wait for subsidized housing in Washington, DC?](https://usafacts.org/answers/how-long-do-people-wait-for-subsidized-housing/state/washington-dc/), USAFacts (HUD data), 2026.
+
+* **“social stigma associated with receiving benefits like”** [Stigma and the Social Safety Net](https://dash.harvard.edu/server/api/core/bitstreams/24b744e4-0b70-433f-868a-13530c70a4c4/content), Harvard Kennedy School working paper, 2026.
+
+* **“and the result can be fewer offers”** [Are Targeted Wage Subsidies Harmful? Evidence from a Wage Voucher Experiment](https://econpapers.repec.org/RePEc:sae:ilrrev:v:39:y:1985:i:1:p:105-114), ILR Review, 1985.
+
+* **“In an experiment in Dayton, Ohio, some job”** [Are Targeted Wage Subsidies Harmful? Evidence from a Wage Voucher Experiment](https://econpapers.repec.org/RePEc:sae:ilrrev:v:39:y:1985:i:1:p:105-114), ILR Review, 1985.
+
+* **“sheer volume of paperwork required to apply”** [Understanding Medicaid Procedural Disenrollment Rates](https://www.kff.org/medicaid/understanding-medicaid-procedural-disenrollment-rates/), KFF, 2023.
+
+* **“required to produce a birth certificate, a marriage”** [Medicaid: States Reported That Citizenship Documentation Requirement Resulted in Enrollment Declines for Eligible Citizens (GAO-07-889)](https://gao.gov/assets/gao-07-889.pdf), U.S. Government Accountability Office, 2007.
+
+* **“When Medicaid began demanding proof of citizenship, half”** [Medicaid: States Reported That Citizenship Documentation Requirement Resulted in Enrollment Declines for Eligible Citizens (GAO-07-889)](https://gao.gov/assets/gao-07-889.pdf), U.S. Government Accountability Office, 2007.
+
+* **“The requirements vary by program and jurisdiction”** [Federal Low-Income Programs: Eligibility and Benefits Differ for Selected Programs Due to Complex and Varied Rules (GAO-17-558)](https://www.gao.gov/products/gao-17-558), U.S. Government Accountability Office, 2017.
+
+* **“Many lack the resources to help in languages”** [USDA Supplemental Nutrition Assistance Program (SNAP) Language Access Study (Summary)](https://fns-prod.azureedge.us/sites/default/files/resource-files/ops-snap-langAccess-summary-103124.pdf), U.S. Department of Agriculture, Food and Nutrition Service, 2024.
+
+* **“for-profit companies manage subsidized housing units”** [Private Property Managers, Unchecked: The Failures of Federal Compliance Oversight in Project-Based Section 8 Housing](https://harvardlawreview.org/2021/03/private-property-managers-unchecked-the-failures-of-federal-compliance-oversight-in-project-based-section-8-housing/), Harvard Law Review, 2021.
+
+* **“managed care organizations administer Medicaid and other”** [10 Things to Know About Medicaid Managed Care](https://www.kff.org/medicaid/10-things-to-know-about-medicaid-managed-care/), KFF, 2026.
+
+* **“limiting access to essential services and denying”** [High Rates of Prior Authorization Denials by Some Plans and Limited State Oversight Raise Concerns About Access to Care in Medicaid Managed Care](https://oig.hhs.gov/reports/all/2023/high-rates-of-prior-authorization-denials-by-some-plans-and-limited-state-oversight-raise-concerns-about-access-to-care-in-medicaid-managed-care), HHS Office of Inspector General, 2023.
+
+* **“reap significant gains from SNAP, often in place”** [New Super Stores Slightly Expanded Purchasing Power for Participants in SNAP](https://www.ers.usda.gov/amber-waves/2021/june/new-super-stores-slightly-expanded-purchasing-power-for-participants-in-usda-s-supplemental-nutrition-assistance-program-snap), USDA Economic Research Service, 2021.
+
+* **“Job placement contractors, the nonprofit ones included, may”** [Do Temporary-Help Jobs Improve Labor Market Outcomes for Low-Skilled Workers?](https://shapingwork.mit.edu/research/do-temporary-help-jobs-improve-labor-market-outcomes-for-low-skilled-workers), MIT Stone Center on Inequality and Shaping the Future of Work, 2010.
+
+* **“can see where their predecessors went”** [Study of 'revolving door' in Washington shows one-third of HHS appointees leave for industry jobs](https://www.eurekalert.org/news-releases/1000285), University of Southern California (via EurekAlert), 2023.
+
+* **“healthcare industry lobbies to expand Medicaid eligibility”** [Hospitals Press States To Expand Medicaid](https://kffhealthnews.org/news/hospitals-lobby-for-medicaid-expansion-states), KFF Health News / Stateline, 2013.
+
+* **“aggressive lobbying to secure favorable drug pricing policies”** [Lobbying Expenditures and Campaign Contributions by the Pharmaceutical and Health Product Industry in the United States, 1999-2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC7054854/), JAMA Internal Medicine, 2020.
+
+* **“influence the formulary process, which decides the drugs”** [Investigation: Patients' Drug Options Under Medicaid Heavily Influenced By Drugmakers](https://www.kpbs.org/news/national/2018/07/18/investigation-patients-drug-options-under-medicaid-heavily-influenced-by-drugmakers), Center for Public Integrity and NPR, via KPBS, 2018.
+
+* **“to protect their reimbursement, although Medicare itself pays”** [March 2026 Report to the Congress, Chapter 3: Hospital inpatient and outpatient services](https://www.medpac.gov/wp-content/uploads/2026/03/Mar26_Ch3_MedPAC_Report_To_Congress_SEC.pdf), Medicare Payment Advisory Commission, 2026.
+
+* **“incentivizes providers to perform unnecessary procedures”** [Measuring Low-Value Care in Medicare](https://pmc.ncbi.nlm.nih.gov/articles/PMC4241845/), JAMA Internal Medicine, 2014.
+
+* **“The lack of transparency in healthcare pricing”** [Not All Selected Hospitals Complied With the Hospital Price Transparency Rule](https://oig.hhs.gov/reports/all/2024/not-all-selected-hospitals-complied-with-the-hospital-price-transparency-rule), HHS Office of Inspector General, 2024.
+
+## 32. Which Side the Handle Is On
+
+* **“In 1999 the United States Supreme Court found”** [Olmstead v. L. C., No. 98-536 (syllabus)](https://www.law.cornell.edu/supct/html/98-536.ZS.html), Legal Information Institute, Cornell Law School, 1999.
+
+* **“often privately owned and operating with a clear”** [Association of Private Equity Investment in US Nursing Homes With the Quality and Cost of Care for Long-Stay Residents](https://pmc.ncbi.nlm.nih.gov/articles/PMC8796926), JAMA Health Forum (via PubMed Central), 2021.
+
+* **“maximize revenue while minimizing operational costs”** [Nursing Home Industry Profits Obscured by Related-Party Transactions](https://anderson-review.ucla.edu/nursing-home-industry-profits-obscured-by-related-party-transactions), UCLA Anderson Review, 2024.
+
+* **“working under a single Registered Nurse”** [42 CFR 483.35, Nursing services](https://www.govregs.com/regulations/42/483.35), GovRegs (Code of Federal Regulations), 2025.
+
+* **“it tends to be handled internally”** [Incidents of Potential Abuse and Neglect at Skilled Nursing Facilities Were Not Always Reported and Investigated](https://oig.hhs.gov/reports/all/2019/incidents-of-potential-abuse-and-neglect-at-skilled-nursing-facilities-were-not-always-reported-and-investigated/), HHS Office of Inspector General, 2019.
+
+* **“operating with a significantly lean workforce”** [Nursing Home Response to COVID-19 Pandemic](https://ag.ny.gov/sites/default/files/2021-nursinghomesreport.pdf), New York State Office of the Attorney General, 2021.
+
+* **“This minimal staffing model inherently limits the ability”** [The Impact of Nursing Staffs' Working Conditions on the Quality of Care Received by Older Adults in Long-Term Residential Care Facilities: A Systematic Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8788263), Geriatrics (via PubMed Central), 2021.
+
+* **“When bills go unpaid, some of these facilities”** [How nursing homes collect debts: Seizing guardianship](https://www.cbsnews.com/news/how-nursing-homes-collect-debts-seizing-guardianship), CBS News, 2015.
+
+* **“gain control over the residents' vital financial resources”** [Informal Opinion No. 97-17](https://ag.ny.gov/sites/default/files/opinions/I_97-17_pw.pdf), New York State Attorney General, 1997.
+
+* **“requiring a doctor's note for any external movement”** [42 CFR 483.10, Resident rights](https://www.govregs.com/regulations/42/483.10), GovRegs (Code of Federal Regulations), 2024.
+
+* **“housed in cramped rooms with multiple occupants”** [42 CFR 483.90, Physical environment](https://www.govregs.com/regulations/42/483.90), GovRegs (Code of Federal Regulations), 2022.
+
+* **“alongside individuals with histories of criminal behavior”** [Long-Term Care Facilities: Information on Residents Who Are Registered Sex Offenders or Are Paroled for Other Crimes (full report, GAO-06-326)](https://www.gao.gov/assets/gao-06-326.pdf), U.S. Government Accountability Office, 2006.
+
+* **“Neglect and abuse are a serious concern”** [Nursing Homes: Improved Oversight Needed to Better Protect Residents from Abuse](https://www.gao.gov/products/gao-19-433), U.S. Government Accountability Office, 2019.
+
+* **“failure to provide adequate medical care”** [Adverse Events in Skilled Nursing Facilities: National Incidence Among Medicare Beneficiaries](https://oig.hhs.gov/reports/all/2014/adverse-events-in-skilled-nursing-facilities-national-incidence-among-medicare-beneficiaries/), HHS Office of Inspector General, 2014.
+
+* **“residents may face retaliation”** [New Study Investigates Fear of Retaliation in America's Nursing Homes](https://today.uconn.edu/2023/12/new-study-investigates-fear-of-retaliation-in-americas-nursing-homes/), University of Connecticut, 2023.
+
+* **“Residents may experience depression, anxiety, social withdrawal”** [QuickStats: Users of Long-Term Care Services with a Diagnosis of Depression, 2011-2012](https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6304a7.htm), CDC, Morbidity and Mortality Weekly Report, 2014.
+
+* **“whose ownership the public cannot easily trace”** [Nursing Homes: CMS Should Make Ownership Information More Transparent for Consumers](https://www.gao.gov/products/gao-23-104813), U.S. Government Accountability Office, 2023.
+
+* **“move much of their profit through companies”** [Nursing Home Industry Profits Obscured by Related-Party Transactions](https://anderson-review.ucla.edu/nursing-home-industry-profits-obscured-by-related-party-transactions), UCLA Anderson Review, 2024.
+
+* **“leading to understaffing, neglect, and abuse”** [Nursing Home Response to COVID-19 Pandemic](https://ag.ny.gov/sites/default/files/2021-nursinghomesreport.pdf), New York State Office of the Attorney General, 2021.
+
+* **“lobbying efforts and campaign contributions”** [Letter to AHCA and LeadingAge on opposition to the CMS minimum staffing rule](https://www.warren.senate.gov/imo/media/doc/final_-_warren_schakowsky_letter_to_ahca__leadingage_reoppositiontocmsminimumstaffingrule.pdf), Office of Senator Elizabeth Warren, 2024.
+
+* **“The rules are long, the inspections are late”** [Casey Unveils New Report Detailing Nursing Home Oversight Crisis](https://www.aging.senate.gov/press-releases/casey-unveils-new-report-detailing-nursing-home-oversight-crisis), U.S. Senate Special Committee on Aging, 2023.
+
+* **“often more cost-effective in the long run”** [HCBS Improve Outcomes and Reduce Costs](https://heller.brandeis.edu/community-living-policy/research-policy/publications/pdfs/briefs/hcbs-improve-outcomes-and-reduce-costs.pdf), Brandeis University, Heller School, 2026.
+
+* **“may be underfunded or less readily available”** [A Look at Waiting Lists for Medicaid Home- and Community-Based Services from 2016 to 2026](https://www.kff.org/medicaid/issue-brief/a-look-at-waiting-lists-for-medicaid-home-and-community-based-services-from-2016-to-2026/), KFF, 2026.
+
+* **“prioritize or more readily cover institutional care”** [Mandatory & Optional Medicaid Benefits](https://www.medicaid.gov/medicaid/benefits/mandatory-optional-medicaid-benefits), Centers for Medicare & Medicaid Services, Medicaid.gov.
+
+* **“often against their will or preference”** [Investigation of Missouri's Use of Nursing Facilities and Guardianship for Adults with Mental Health Disabilities](https://www.justice.gov/d9/2024-06/2024_missouri_ada_findings_report.pdf), U.S. Department of Justice, Civil Rights Division, 2024.
+
+* **“there were 167,579 people who had been in a”** [Number of long-term inpatients in Japanese psychiatric care beds: trend analysis from the patient survey and the 630 survey](https://pmc.ncbi.nlm.nih.gov/articles/PMC7607734), BMC Psychiatry, via PubMed Central, 2020.
+
+* **“The prosecutors found that one in ten had in”** [Surviving South Korea's house of horrors](https://www.aljazeera.com/features/longform/2021/12/22/surviving-south-koreas-house-of-horrors), Al Jazeera, 2021.
+
+* **“In about sixty countries there are people with troubled”** [Living in Chains: Shackling of People with Psychosocial Disabilities Worldwide](https://www.hrw.org/report/2020/10/06/living-chains/shackling-people-psychosocial-disabilities-worldwide), Human Rights Watch, 2020.
+
+* **“and pervasive stigma can close whatever ways out remain”** [42 U.S.C. 1382, Eligibility for benefits (SSI resource limit)](https://www.law.cornell.edu/uscode/text/42/1382), United States Code, via Cornell Legal Information Institute.
+
+* **“and whom employers may avoid”** [Rutgers Study: Employers Discriminate Against Qualified Workers with Disabilities](https://www.rutgers.edu/news/rutgers-study-employers-discriminate-against-qualified-workers-disabilities), Rutgers University, 2015.
+
+## 33. No Vacancy
+
+* **“Morals reformed – health preserved – industry invigorated”** [Panopticon, or the Inspection-House, Preface](https://en.wikisource.org/wiki/Panopticon), Wikisource, 1791.
+
+* **“what is now known as the Prison Industrial Complex”** [Prison-industrial complex](https://www.ebsco.com/research-starters/social-sciences-and-humanities/prison-industrial-complex), EBSCO Research Starters, 2016.
+
+* **“less because of changes in the crime rate”** [Growth in Mass Incarceration](https://www.sentencingproject.org/research/), The Sentencing Project, 2026.
+
+* **“the latter half of the 20th century witnessed”** [The History of Mass Incarceration](https://www.brennancenter.org/our-work/analysis-opinion/history-mass-incarceration), Brennan Center for Justice, 2018.
+
+* **“the rise of private prison corporations”** [Emerging Issues on Privatized Prisons (NCJ 181249)](https://www.ojp.gov/pdffiles1/bja/181249.pdf), Bureau of Justice Assistance, U.S. Department of Justice, 2001.
+
+* **“have space for 81,204 people, and at the end”** [Criminal Justice System in Japan 2026, Chapter 5: Correctional Services](https://unafei.or.jp/publications/pdf/CJSJ_2026/CJSJ2026_Chapter5.pdf), UNAFEI (UN Asia and Far East Institute, Tokyo), 2026.
+
+* **“may be questioned for as long as 23 days”** [Japan's 'Hostage Justice' System: Denial of Bail, Coerced Confessions, and Lack of Access to Lawyers](https://www.hrw.org/report/2023/05/25/japans-hostage-justice-system/denial-bail-coerced-confessions-and-lack-access), Human Rights Watch, 2023.
+
+* **“a court found that the evidence had been fabricated”** [Japan court acquits former boxer of murder after decades on death row](https://www.aljazeera.com/news/2024/9/26/japan-court-acquits-former-boxer-of-murder-after-decades-on-death-row), Al Jazeera, 2024.
+
+* **“inside there are three meals a day and somewhere”** [Prison as a Safety Net for the Elderly in Japan](https://www.nippon.com/en/features/h00195/), Nippon.com, 2018.
+
+* **“82 of every hundred prisoners had not been convicted”** [Haiti (with the Paraguay, Bolivia and United States pages of the same database)](https://www.prisonstudies.org/country/haiti), World Prison Brief, 2025.
+
+* **“to hand a company that power over a person”** [Academic Center of Law and Business v. Minister of Finance, HCJ 2605/05](https://versa.cardozo.yu.edu/opinions/academic-center-law-and-business-v-minister-finance), Supreme Court of Israel (Cardozo translation), 2009.
+
+* **“they are paid per prisoner housed”** [The economics of private prisons](https://www.hamiltonproject.org/publication/post/the-economics-of-private-prisons/), The Hamilton Project, 2016.
+
+* **“clauses that guarantee a certain occupancy rate”** [Criminal: How Lockup Quotas and "Low-Crime Taxes" Guarantee Profits for Private Prison Corporations](https://static.prisonpolicy.org/scans/in_the_public_interest/Criminal-Lockup-Quota-Report-1.pdf), In the Public Interest, 2013.
+
+* **“They also contribute to political campaigns”** [Private Prison Contractors Spend Millions on Lobbying, Get Billions in Immigration Detention Contracts](https://washingtonsun.com/money/private-prisons-lobbying-corecivic-geo-group-immigration-detention?redirected=notus_org), The Washington Sun, 2026.
+
+* **“despite holding only about 8 percent of the people”** [Private Prisons in the United States](https://www.sentencingproject.org/reports/private-prisons-in-the-united-states/), The Sentencing Project, 2024.
+
+* **“Former government officials and policymakers often move”** [Federal Official Boosted Use of Private Prisons; Now He Has a Top Job at One](https://www.govexec.com/management/2018/08/federal-official-boosted-use-private-prisons-now-he-has-top-job-one/150911/), Government Executive, 2018.
+
+* **“Companies that provide goods and services to prisons”** [The Prison Industrial Complex as a Commercial Determinant of Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC8561192/), American Journal of Public Health, 2021.
+
+* **“other organizations representing correctional officers”** [CCPOA's clout high, but profile low](https://capitolweekly.net/?p=7701), Capitol Weekly, 2014.
+
+* **“make facilities more volatile and dangerous”** [DOJ OIG Releases Report on the Federal Bureau of Prisons' Monitoring of Contract Prisons](https://oig.justice.gov/news/doj-oig-releases-report-federal-bureau-prisons-monitoring-contract-prisons), U.S. Department of Justice, Office of the Inspector General, 2016.
+
+* **“longer sentences for a wider range of offenses”** [Long-Term Sentences: Time to Reconsider the Scale of Punishment](https://www.sentencingproject.org/reports/long-term-sentences-time-to-reconsider-the-scale-of-punishment/), The Sentencing Project, 2018.
+
+* **“places a substantial financial burden on taxpayers”** [Following the Money of Mass Incarceration 2026](https://www.prisonpolicy.org/reports/money2026.html), Prison Policy Initiative, 2026.
+
+* **“may be presented as a cost-saving measure”** [Emerging Issues on Privatized Prisons (NCJ 181249)](https://www.ojp.gov/pdffiles1/bja/181249.pdf), Bureau of Justice Assistance, U.S. Department of Justice, 2001.
+
+* **“Racial and ethnic minorities, particularly Black and Hispanic”** [Prisoners in 2023: Statistical Tables](https://bjs.ojp.gov/document/p23st.pdf), Bureau of Justice Statistics, 2025.
+
+* **“incarcerated at rates far exceeding their representation”** [Mass Incarceration: The Whole Pie 2026](https://www.prisonpolicy.org/reports/pie2026.html), Prison Policy Initiative, 2026.
+
+* **“such as racial profiling, biased policing practices”** [Findings](https://openpolicing.stanford.edu/findings/), Stanford Open Policing Project.
+
+* **“harsher sentencing guidelines, and socioeconomic disadvantage”** [2023 Demographic Differences in Federal Sentencing](https://www.ussc.gov/research/research-reports/2023-demographic-differences-federal-sentencing), U.S. Sentencing Commission, 2023.
+
+* **“difficulties in meeting bail requirements”** [Detaining the Poor: How money bail perpetuates an endless cycle of poverty and jail time](https://www.prisonpolicy.org/reports/incomejails.html), Prison Policy Initiative, 2016.
+
+* **“individuals with mental health issues or substance abuse”** [Mental Health Problems of Prison and Jail Inmates (NCJ 213600)](https://bjs.ojp.gov/content/pub/pdf/mhppji.pdf), Bureau of Justice Statistics, 2006.
+
+* **“Children of incarcerated parents are at a higher”** [Hidden Consequences: The Impact of Incarceration on Dependent Children](https://nij.ojp.gov/topics/articles/hidden-consequences-impact-incarceration-dependent-children), National Institute of Justice, 2017.
+
+* **“mass incarceration has a limited impact on crime”** [The Growth of Incarceration in the United States: Exploring Causes and Consequences](https://nij.ojp.gov/library/publications/growth-incarceration-united-states-exploring-causes-and-consequences), National Research Council, via National Institute of Justice, 2014.
+
+* **“it can even contribute to increased recidivism”** [Five Things About Deterrence](https://nij.ojp.gov/topics/articles/five-things-about-deterrence), National Institute of Justice, 2016.
+
+* **“the stigma of a criminal record can stand”** [Nonviolent Drug Convictions: Stakeholders' Views on Potential Actions to Address Collateral Consequences](https://www.gao.gov/products/gao-17-691), U.S. Government Accountability Office, 2017.
+
+* **“in the morning with nowhere to be by”** [Nowhere to Go: Homelessness among formerly incarcerated people](https://www.prisonpolicy.org/reports/housing.html), Prison Policy Initiative, 2018.
+
+* **“initiated in the 1970s and escalated”** [America's War on Drugs: 50 Years Later](https://civilrights.org/blog/americas-war-on-drugs-50-years-later/), The Leadership Conference on Civil and Human Rights, 2021.
+
+* **“curtailed judicial discretion and resulted in lengthy prison”** [How Mandatory Minimums Perpetuate Mass Incarceration and What to Do About It](https://www.sentencingproject.org/fact-sheet/how-mandatory-minimums-perpetuate-mass-incarceration-and-what-to-do-about-it/), The Sentencing Project, 2026.
+
+* **“laws, adopted by many states”** ["Three Strikes and You're Out": A Review of State Legislation](https://www.ojp.gov/pdffiles/165369.pdf), National Institute of Justice, 1997.
+
+* **“invest heavily in lobbying to advocate for policies”** [CoreCivic Form 10-K for fiscal year 2021 (statement of lobbying policy)](https://www.sec.gov/Archives/edgar/data/1070985/000156459022005663/cxw-10k_20211231.htm), U.S. Securities and Exchange Commission, 2022.
+
+* **“shaping the legal landscape to favor the expansion”** [Prison Economics Help Drive Ariz. Immigration Law](https://www.npr.org/2010/10/28/130833741/prison-economics-help-drive-ariz-immigration-law), NPR, 2010.
+
+* **“Education, job training, and re-entry programs”** [Evaluating the Effectiveness of Correctional Education: A Meta-Analysis](https://www.rand.org/pubs/research_reports/RR266.html), RAND Corporation, 2013.
+
+## 34. It Was in the Minutes
+
+* **“contributes significantly to greenhouse gas emissions”** [Sector by sector: where do global greenhouse gas emissions come from?](https://ourworldindata.org/ghg-emissions-by-sector), Our World in Data, 2020.
+
+* **“the energy consumed in manufacturing pharmaceuticals”** [Big Pharma emits more greenhouse gases than the automotive industry](https://news.mcmaster.ca/big-pharma-emits-more-greenhouse-gases-than-the-automotive-industry/), McMaster University, 2019.
+
+* **“the mountains of electronic waste generated”** [Global e-Waste Monitor 2024](https://unitar.org/about/news-stories/press/global-e-waste-monitor-2024-electronic-waste-rising-five-times-faster-documented-e-waste-recycling), UNITAR and ITU, 2024.
+
+* **“Today a larger share of the world's fuel is”** [Carbon Majors: 2023 Data Update](https://carbonmajors.org/briefing/The-Carbon-Majors-Database-2023-Update-31397), InfluenceMap, 2025.
+
+* **“global warming as early as the mid-20th century”** [How the Most Important Fact of Global Warming Has Been Obscured (Benjamin Franta)](https://ora.ox.ac.uk/objects/uuid:95291170-9984-4c6c-91f0-e91925f31f93/files/rsq87bw57q), University of Oxford research archive.
+
+* **“embarked on a campaign of deliberate disinformation”** [Denial, Disinformation, and Doublespeak: Big Oil's Evolving Efforts to Avoid Accountability for Climate Change](https://www.budget.senate.gov/imo/media/doc/fossil_fuel_report1.pdf), U.S. Senate Committee on the Budget and House Oversight Democrats, 2024.
+
+* **“Some of the dependence was arranged”** [United States v. National City Lines, 334 U.S. 573](https://www.law.cornell.edu/supremecourt/text/334/573), Legal Information Institute, Cornell Law School, 1948.
+
+* **“Biomass followed the subsidies”** [The government's support for biomass](https://www.nao.org.uk/reports/the-governments-support-for-biomass/), UK National Audit Office, 2024.
+
+* **“wood chip burning can have a significant carbon footprint”** [Does replacing coal with wood lower CO2 emissions? Dynamic lifecycle analysis of wood bioenergy](https://iopscience.iop.org/article/10.1088/1748-9326/aaa512), Environmental Research Letters, 2018.
+
+* **“industry's promotion of natural gas as”** [Denial, Disinformation, and Doublespeak: Big Oil's Evolving Efforts to Avoid Accountability for Climate Change](https://www.budget.senate.gov/imo/media/doc/fossil_fuel_report1.pdf), U.S. Senate Committee on the Budget and House Oversight Democrats, 2024.
+
+* **“it still releases significant amounts of methane”** [Assessment of Methane Emissions from the U.S. Oil and Gas Supply Chain](https://pmc.ncbi.nlm.nih.gov/articles/PMC6223263), Science (via PubMed Central), 2018.
+
+* **“conducted their own research on the potential impacts”** [Exxon disputed climate findings for years. Its scientists knew better.](https://news.harvard.edu/gazette/story/2023/01/harvard-led-analysis-finds-exxonmobil-internal-research-accurately-predicted-climate-change), Harvard Gazette, 2023.
+
+* **“they were presented to top executives”** [James Black Talk (1977)](https://insideclimatenews.org/documents/james-black-1977-presentation/), Inside Climate News, 2015.
+
+* **“It had not been designed to take out mercury”** [Lessons from Minamata Disease and Mercury Management in Japan](https://www.env.go.jp/chemi/tmms/pr-m/mat01/en_full.pdf), Ministry of the Environment, Japan, 2013.
+
+* **“manufacturing uncertainty where its own scientists had found”** [1998 American Petroleum Institute Global Climate Science Communications Team Action Plan](https://www.climatefiles.com/trade-group/american-petroleum-institute/1998-global-climate-science-communications-team-action-plan/), Climate Files (archive of the leaked plan), 1998.
+
+* **“reposition global warming as theory rather than fact”** [Information Council on the Environment (ICE)](https://www.ebsco.com/research-starters/science/information-council-environment-ice), EBSCO Research Starters, 2013.
+
+* **“working to block international agreements and influence national policies”** [Industry Lobby Ignored Its Own Scientists on Global Warming, Report Says](https://e360.yale.edu/digest/industry-lobby-ignored-its-own-scientists-on-global-warming-report-says), Yale Environment 360, 2009.
+
+* **“Vast sums of money are spent annually”** [Energy Sector Has Spent Hundreds of Millions of Dollars on Lobbying This Year](https://insideclimatenews.org/news/08092025/energy-sector-lobbying-spending/), Inside Climate News, 2025.
+
+* **“often former government officials themselves”** [75 Per Cent of Oil Lobbyists Worked for Government](https://oilchange.org/75-per-cent-of-oil-lobbyists-worked-for-government/), Oil Change International, citing The Washington Post, 2010.
+
+* **“often less likely to support climate action”** [Campaign contributions by oil and gas companies](https://www.eurekalert.org/news-releases/714518), EurekAlert, on a study in Proceedings of the National Academy of Sciences, 2020.
+
+* **“Public relations firms are hired to”** [The role of public relations firms in climate change politics](https://cssn.org/wp-content/uploads/2021/11/10584_2021_3244_OnlinePDF.pdf), Climatic Change (Brulle and Werthman), 2021.
+
+* **“produce reports and host conferences that promote”** [Corporate funding and ideological polarization about climate change](https://pmc.ncbi.nlm.nih.gov/articles/PMC4711825), Proceedings of the National Academy of Sciences (via PubMed Central), 2015.
+
+* **“Bots, trolls, and coordinated campaigns are used”** [Twitter Bots Are a Major Source of Climate Disinformation](https://www.scientificamerican.com/article/twitter-bots-are-a-major-source-of-climate-disinformation/), Scientific American, 2021.
+
+* **“The method has since been tested”** [Neutralizing misinformation through inoculation: Exposing misleading argumentation techniques reduces their influence](https://pmc.ncbi.nlm.nih.gov/articles/PMC5419564), PLoS One, via PubMed Central, 2017.
+
+* **“a term frequently used by the industry”** [The Myth of Clean Coal](https://e360.yale.edu/features/the_myth_of_clean_coal), Yale Environment 360, 2008.
+
+* **“the technology has seldom proved economically viable”** [Carbon Capture and Storage: Actions Needed to Improve DOE Management of Demonstration Projects](https://www.gao.gov/products/gao-22-105111), U.S. Government Accountability Office, 2021.
+
+* **“which involves injecting aerosols into the stratosphere”** [Would Solar Geoengineering Help Slow Global Warming?](https://nationalacademies.org/based-on-science/would-solar-geoengineering-help-slow-global-warming), National Academies.
+
+* **“and oil companies have lobbied Congress to end”** [A look into Big Oil's fight against electric cars](https://www.eenews.net/articles/a-look-into-big-oils-fight-against-electric-cars/), E&E News by POLITICO, 2019.
+
+* **“including lithium, cobalt, and nickel”** [The Role of Critical Minerals in Clean Energy Transitions](https://www.iea.org/reports/the-role-of-critical-minerals-in-clean-energy-transitions/mineral-requirements-for-clean-energy-transitions), International Energy Agency, 2021.
+
+* **“more than half of the capacity installed in 2025”** [Global EV Outlook 2026: Electric vehicle batteries](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries), International Energy Agency, 2026.
+
+* **“may still contribute to overall greenhouse gas emissions”** [Electric cars getting cleaner faster than expected in Europe](https://theicct.org/pr-electric-cars-getting-cleaner-faster/), International Council on Clean Transportation, 2025.
+
+* **“championed hydrogen as a”** [Burgeoning hydrogen industry draws \$41 million in federal lobbying from fossil fuel companies](https://www.canarymedia.com/articles/enn/burgeoning-hydrogen-industry-draws-41-million-in-federal-lobbying-from-fossil-fuel-companies), Canary Media, 2023.
+
+* **“The vast majority of hydrogen produced today”** [Global Hydrogen Review 2025: Executive Summary](https://www.iea.org/reports/global-hydrogen-review-2025/executive-summary), International Energy Agency, 2025.
+
+* **“inherits every weakness of carbon capture”** [Touted as clean, 'blue' hydrogen may be worse than gas or coal](https://news.cornell.edu/stories/2021/08/touted-clean-blue-hydrogen-may-be-worse-gas-or-coal), Cornell Chronicle, 2021.
+
+* **“taxpayer dollars were allocated to these projects”** [Carbon Capture and Storage: Actions Needed to Improve DOE Management of Demonstration Projects](https://www.gao.gov/products/gao-22-105111), U.S. Government Accountability Office, 2021.
+
+* **“it halted operations in 2020 and did not resume”** [JX Nippon restarts Petra Nova carbon capture plant in Texas](https://ogj.com/energy-transition/article/14300566/jx-nippon-restarts-petra-nova-carbon-capture-plant-in-texas), Oil & Gas Journal, 2023.
+
+* **“increased fertilizer use, and higher food prices”** [Environmental outcomes of the US Renewable Fuel Standard](https://pmc.ncbi.nlm.nih.gov/articles/PMC8892349), Proceedings of the National Academy of Sciences (via PubMed Central), 2022.
+
+* **“the net carbon emissions from ethanol production remaining”** [The sobering truth about corn ethanol](https://pmc.ncbi.nlm.nih.gov/articles/PMC8931354), Proceedings of the National Academy of Sciences, 2022.
+
+* **“while now deployed at large scale, does not”** [Battery storage capacity averaged 70% growth over the last three years](https://www.eia.gov/todayinenergy/detail.php?id=67925), U.S. Energy Information Administration, 2026.
+
+* **“an upgraded grid and new transmission lines”** [National Transmission Needs Study](https://www.energy.gov/gdo/national-transmission-needs-study), U.S. Department of Energy, 2026.
+
+* **“Solar panels require silver, silicon, and copper”** [Solar PV Global Supply Chains: Executive summary](https://www.iea.org/reports/solar-pv-global-supply-chains/executive-summary), International Energy Agency, 2022.
+
+* **“fragile ecosystems and questionable labor practices”** [Lithium-ion batteries supply chain (cobalt and child labor)](https://www.dol.gov/agencies/ilab/reports/child-labor/list-of-goods/supply-chains/lithium-ion-batteries), U.S. Department of Labor.
+
+* **“contain hazardous materials that can contaminate soil”** [End-of-Life Solar Panels: Regulations and Management](https://www.epa.gov/hw/end-life-solar-panels-regulations-and-management), U.S. Environmental Protection Agency, 2026.
+
+* **“are difficult to recycle, and their disposal”** [America Can Recycle 90% of Wind Turbine Mass, According to New DOE Report](https://www.energy.gov/cmei/wind/articles/america-can-recycle-90-wind-turbine-mass-according-new-doe-report), U.S. Department of Energy.
+
+* **“wind farms can disrupt bird and bat migration”** [USGS study outlines scope and severity of bat fatalities at US wind energy facilities](https://www.usgs.gov/news/featured-story/usgs-study-outlines-scope-and-severity-bat-fatalities-us-wind-energy-facilities), U.S. Geological Survey, 2026.
+
+* **“then the United States is answerable for 23 percent”** [Share of global cumulative CO2 emissions](https://ourworldindata.org/grapher/share-of-cumulative-co2?tab=table), Our World in Data, from the Global Carbon Budget, 2026.
+
+* **“If only 2025 is counted, China comes first”** [CO2 emissions (figures from the page's data charts, 2025)](https://ourworldindata.org/co2-emissions), Our World in Data, from the Global Carbon Budget, 2026.
+
+* **“It burns more coal than all the rest of”** [Coal 2025: Executive summary](https://www.iea.org/reports/coal-2025/executive-summary), International Energy Agency, 2025.
+
+* **“it makes more than four-fifths of the world's solar”** [Solar PV Global Supply Chains: Executive summary](https://www.iea.org/reports/solar-pv-global-supply-chains/executive-summary), International Energy Agency, 2022.
+
+* **“In 2020 Apple agreed to pay \$113 million”** [Attorney General Becerra Announces \$113 Million Multistate Settlement Against Apple for Misrepresenting iPhone Batteries and Performance Throttling](https://oag.ca.gov/news/press-releases/attorney-general-becerra-announces-113-million-multistate-settlement-against), California Department of Justice, 2020.
+
+* **“release methane, a potent greenhouse gas”** [Basic Information about Landfill Gas](https://www.epa.gov/lmop/basic-information-about-landfill-gas), U.S. Environmental Protection Agency, 2026.
+
+* **“conceal a vast array of environmental costs”** [Corporates' supply chain Scope 3 emissions are 26 times higher than their operational emissions](https://www.cdp.net/press-releases/corporates-supply-chain-scope-3-emissions-are-26-times-higher-than-their-operational-emissions), CDP, 2024.
+
+* **“demand for raw materials like timber, palm oil”** [Drivers of Deforestation](https://ourworldindata.org/drivers-of-deforestation), Our World in Data, 2021.
+
+* **“necessitates extensive shipping and air freight”** [Fourth Greenhouse Gas Study 2020](https://www.imo.org/en/ourwork/environment/pages/fourth-imo-greenhouse-gas-study-2020.aspx), International Maritime Organization, 2020.
+
+* **“often involving heavy traffic congestion”** [Suburban sprawl cancels carbon-footprint savings of dense urban cores](https://news.berkeley.edu/?p=38393), University of California, Berkeley, 2014.
+
+* **“which brings extreme weather and displaces populations”** [2026 Global Report on Internal Displacement](https://www.internal-displacement.org/global-report/grid2026/), Internal Displacement Monitoring Centre, 2026.
+
+## 35. The Floor, and What Is Under It
+
+* **“often amplify the most inflammatory and divisive content”** [Engagement, user satisfaction, and the amplification of divisive content on social media](https://pmc.ncbi.nlm.nih.gov/articles/PMC11894805/), PNAS Nexus, 2025.
+
+* **“have trapped millions of young adults in a”** [Federal Student Aid Posts Updated Reports to FSA Data Center](https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-09-22/federal-student-aid-posts-updated-reports-fsa-data-center), U.S. Department of Education, Federal Student Aid, 2026.
+
+* **“predatory practices of the reverse mortgage industry”** [CFPB Takes Action Against American Advisors Group for Deceptively Marketing Reverse Mortgages to Consumers](https://www.consumerfinance.gov/archive/newsroom/cfpb-takes-action-against-american-advisors-group-for-deceptively-marketing-reverse-mortgages-to-consumers/), Consumer Financial Protection Bureau, 2021.
+
+* **“by a handful of agribusiness giants”** [Two companies accounted for more than half of corn, soybean, and cotton seed sales in 2018-20](https://ers.usda.gov/data-products/charts-of-note/107516), USDA Economic Research Service, 2023.
+
+* **“the reality of algorithmic control and wage suppression”** [US: Major Companies Violate Gig Workers' Rights](https://www.hrw.org/news/2025/05/12/us-major-companies-violate-gig-workers-rights), Human Rights Watch, 2025.
+
+* **“while a tiny elite accumulates unimaginable wealth”** [Share of Net Worth Held by the Top 1%](https://fred.stlouisfed.org/data/WFRBST01134), Federal Reserve Bank of St. Louis, 2026.
+
+* **“Consider the bread lines of Cuba”** [World Report 2026: Cuba](https://www.hrw.org/world-report/2026/country-chapters/cuba), Human Rights Watch, 2026.
+
+* **“decades of external and internal pressures”** [World Report 2026: Cuba](https://www.hrw.org/world-report/2026/country-chapters/cuba), Human Rights Watch, 2026.
+
+* **“In 2015 the same country was certified as the”** [WHO validates elimination of mother-to-child transmission of HIV and syphilis in Cuba](https://www.who.int/news/item/30-06-2015-who-validates-elimination-of-mother-to-child-transmission-of-hiv-and-syphilis-in-cuba), World Health Organization, 2015.
+
+* **“the gang wars of Haiti”** [More than 5,600 killed in Haiti gang violence in 2024](https://news.un.org/en/story/2025/01/1158781), UN News, 2025.
+
+* **“the struggle for survival becomes a daily battle”** ["A war of atrocities": UN human rights investigators warn Sudanese civilians are paying the highest price](https://news.un.org/en/story/2025/09/1165784), UN News, 2025.
+
+* **“About eight and a half million people have”** [Sudan: Displacement Tracking Matrix](https://dtm.iom.int/sudan), International Organization for Migration, 2026.
+
+* **“In Haiti about a million and a half”** [Haiti (topic page)](https://news.un.org/en/focus-topic/haiti), UN News, 2026.
+
+* **“The gold mine cities of Peru”** [Gold is a toxic lure in the world's highest settlement](https://www.nationalgeographic.com/magazine/article/gold-is-a-toxic-lure-in-the-worlds-highest-settlement), National Geographic, 2021.
+
+* **“risking their lives for meager wages”** ["Cachorreo", the system used to exploit miners in La Rinconada](https://www.ilo.org/resource/news/cachorreo-system-used-exploit-miners-la-rinconada), International Labour Organization, 2024.
+
+* **“The ground is ruined along with the people”** [Amazon forests capture high levels of atmospheric mercury pollution from artisanal gold mining](https://pmc.ncbi.nlm.nih.gov/articles/PMC8799693), Nature Communications (via PubMed Central), 2022.
+
+* **“the sprawling landfill in Indonesia”** [Indonesia plan to cut landfill methane alters trash picker livelihoods](https://www.koreatimes.co.kr/world/20260727/indonesia-plan-to-cut-landfill-methane-alters-trash-picker-livelihoods), The Korea Times and Associated Press, 2026.
+
+* **“Human beings sift through mountains of garbage”** [Indonesia plan to cut landfill methane alters trash picker livelihoods](https://www.koreatimes.co.kr/world/20260727/indonesia-plan-to-cut-landfill-methane-alters-trash-picker-livelihoods), The Korea Times and Associated Press, 2026.
+
+## 36. Repeat Customers
+
+* **“To give arms to all men who offer”** [Major Barbara, Act III](https://www.gutenberg.org/ebooks/3790), Project Gutenberg, 1907.
+
+* **“In 2025 the hundred largest arms companies in the”** [Global arms industry revenues reach record high, as 85 of the Top 100 arms companies report growth](https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth), SIPRI, 2026.
+
+* **“Pakistan has four-fifths of its imports from China”** [Trends in International Arms Transfers, 2025](https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-international-arms-transfers-2025), SIPRI, 2026.
+
+* **“Eisenhower in his farewell address”** [President Dwight D. Eisenhower's Farewell Address (1961)](https://www.archives.gov/milestone-documents/president-dwight-d-eisenhowers-farewell-address), U.S. National Archives, 1961.
+
+* **“profit immensely from the production and sale”** [The U.S. Defense Industrial Base: Background and Issues for Congress](https://www.everycrsreport.com/files/2024-09-23_R47751_826d35e320f01c4d24b850028127ec6636f0b88d.html), Congressional Research Service, 2024.
+
+* **“exert significant influence on legislative processes”** [This is not your grandparents' military industrial complex](https://responsiblestatecraft.org/2023/05/06/this-is-not-your-grandfathers-military-industrial-complex/), Responsible Statecraft, 2023.
+
+* **“justified by inflated threats”** [Senate Intelligence Committee Unveils Final Phase II Reports on Prewar Iraq Intelligence](https://www.intelligence.senate.gov/press/senate-intelligence-committee-unveils-final-phase-ii-reports-prewar-iraq-intelligence), U.S. Senate Select Committee on Intelligence, 2008.
+
+* **“no-bid contracts, and outright waste are rampant”** [Report: More Than \$30 Billion Wasted in Iraq, Afghanistan Wars](https://www.pbs.org/newshour/politics/report-more-than-30-billion-wasted-in-iraq-afganistan-wars), PBS News, 2011.
+
+* **“billions of taxpayer dollars squandered on projects”** [Weapon Systems Annual Assessment: DOD Leaders Should Ensure That Newer Programs Are Structured for Speed and Innovation](https://www.gao.gov/products/gao-25-107569), U.S. Government Accountability Office, 2025.
+
+* **“including PTSD, traumatic brain injuries”** [VA Research Currents, Spring 2015 (PTSD prevalence meta-analysis)](https://www.research.va.gov/currents/spring2015/spring2015-11.cfm), U.S. Department of Veterans Affairs, 2015.
+
+* **“with widespread displacement, destruction of infrastructure”** [Human costs](https://costsofwar.watson.brown.edu/costs/human), Costs of War, Brown University.
+
+* **“have resulted in trillions of dollars in expenditures”** [Findings](https://costsofwar.watson.brown.edu/findings), Costs of War, Brown University.
+
+* **“among them the erosion of civil liberties”** [Report on the Telephone Records Program Conducted under Section 215](https://documents.pclob.gov/prod/Documents/OversightReport/ec542143-1079-424a-84b3-acc354698560/215-Report_on_the_Telephone_Records_Program.pdf), Privacy and Civil Liberties Oversight Board, 2014.
+
+* **“the militarization of domestic law enforcement”** [DOD Excess Property: Enhanced Controls Needed for Access to Excess Controlled Property](https://www.gao.gov/products/gao-17-532), U.S. Government Accountability Office, 2017.
+
+* **“Private contractors have carried a large share of”** [Department of Defense Contractor and Troop Levels in Afghanistan and Iraq: 2007-2020](https://www.everycrsreport.com/reports/R44116.html), Congressional Research Service, 2021.
+
+* **“command, have been implicated in torture, abuse, and”** [Abu Ghraib detainees awarded \$42 million, jury holds military contractor responsible for contributing to torture](https://www.pbs.org/newshour/nation/abu-ghraib-detainees-awarded-42-million-jury-holds-military-contractor-responsible-for-torture), PBS News, 2024.
+
+* **“lack of transparency and accountability surrounding PMCs”** [Al Shimari v. CACI Premier Technology, No. 25-1043 (on rehearing)](https://www.ca4.uscourts.gov/opinions/251043A.U.pdf), U.S. Court of Appeals for the Fourth Circuit, 2026.
+
+* **“often transition to lucrative positions in the private”** [Post-Government Employment Restrictions: DOD Could Further Enhance Its Compliance Efforts](https://www.gao.gov/products/gao-21-104311), U.S. Government Accountability Office, 2021.
+
+* **“shielded from competitive bidding are free to”** [Defense Contracting: Early Attention in the Acquisition Process Needed to Enhance Competition](https://www.gao.gov/products/gao-14-395), U.S. Government Accountability Office, 2014.
+
+* **“The contractors have little to fear from the”** [Defense Acquisitions: DOD Has Paid Billions in Award and Incentive Fees Regardless of Acquisition Outcomes (GAO-06-66)](https://www.gao.gov/products/gao-06-66), U.S. Government Accountability Office, 2005.
+
+* **“lobbying groups contribute heavily to political campaigns”** [Political Footprint of the Military Industry](https://taxpayer.net/wp-content/uploads/2024/10/Oct-2024-Political-Footprint-of-the-Military-Industry.pdf), Taxpayers for Common Sense, 2024.
+
+* **“Think tanks, often funded by defense contractors”** [Defense Contractor Funded Think Tanks Dominate Ukraine Debate](https://quincyinst.org/research/defense-contractor-funded-think-tanks-dominate-ukraine-debate/), Quincy Institute for Responsible Statecraft, 2023.
+
+* **“Oversight mechanisms are weak”** [Pentagon fails financial audit for 8th year in a row](https://www.defensenews.com/pentagon/2025/12/19/pentagon-fails-financial-audit-for-8th-year-in-a-row), Defense News, 2025.
+
+* **“super-heavy tank of World War II”** [The super heavy Panzer VIII Maus, Hitler's secret monster tank that never saw combat](https://www.forcesnews.com/heritage/wwii/adolf-hitlers-secret-monster-tank-super-heavy-panzer-viii-maus), Forces News, 2023.
+
+* **“More modern programs have suffered huge cost overruns”** [F-35 Sustainment: Actions Needed to Ensure Updated Strategy Improves Persistent Readiness Challenges](https://www.gao.gov/products/gao-26-108113), U.S. Government Accountability Office, 2026.
+
+* **“whose cost overruns and maintenance difficulties”** [The F-35 Will Now Exceed \$2 Trillion As the Military Plans to Fly It Less](https://www.gao.gov/blog/f-35-will-now-exceed-2-trillion-military-plans-fly-it-less), U.S. Government Accountability Office, 2024.
+
+* **“Systems built on directed energy”** [Directed Energy Weapons: DOD Should Focus on Transition Planning](https://www.gao.gov/products/GAO-23-105868), U.S. Government Accountability Office, 2023.
+
+* **“under idealized conditions and tested unrealistically”** [Missile Defense: Actions Being Taken to Address Testing Recommendations, but Updated Assessment Needed (GAO-04-254)](https://www.gao.gov/assets/a241488.html), U.S. Government Accountability Office, 2004.
+
+* **“the utilization of dubious sources are common”** [The New York Times WMD Coverage](https://www.pbs.org/newshour/show/the-new-york-times-wmd-coverage), PBS NewsHour, 2004.
+
+* **“frequently portrays the military in a heroic light”** [Washington DC's role behind the scenes in Hollywood goes deeper than you think](https://theconversation.com/washington-dcs-role-behind-the-scenes-in-hollywood-goes-deeper-than-you-think-80587), The Conversation.
+
+* **“Fear is a potent instrument used to justify”** [A Look Back at How Fear and False Beliefs Bolstered U.S. Public Support for War in Iraq](https://www.pewresearch.org/politics/2023/03/14/a-look-back-at-how-fear-and-false-beliefs-bolstered-u-s-public-support-for-war-in-iraq/), Pew Research Center, 2023.
+
+* **“In 2026 a military court in China gave two”** [Two former Chinese defense ministers handed death sentence with reprieve for graft](https://english.news.cn/20260507/05a42bc6d8d9480e9e64a2b6e1f31d71/c.html), Xinhua, 2026.
+
+* **“plays a significant role in the international arms trade”** [Ukraine the world's biggest arms importer; United States' dominance of global arms exports grows](https://www.sipri.org/media/press-release/2025/ukraine-worlds-biggest-arms-importer-united-states-dominance-global-arms-exports-grows-russian), Stockholm International Peace Research Institute, 2025.
+
+* **“arms are sold to authoritarian regimes”** [United States foreign weapons sales](https://theintercept.com/2023/05/11/united-states-foreign-weapons-sales/), The Intercept, 2023.
+
+* **“divert scarce resources from essential services”** [Military Spending and Crowding-Out Effects: Evidence from Sub-Saharan Africa (WP/2026/069)](https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026069-source-pdf.pdf.md), International Monetary Fund, 2026.
+
+* **“advanced weaponry can reach non-state actors”** [ISIS weapons arsenal included some purchased by U.S. government](https://www.nbcnews.com/news/world/isis-weapons-arsenal-included-some-purchased-u-s-government-n829201), NBC News, 2017.
+
+* **“responsible and transparent approach to arms sales”** [The Arms Trade Treaty](https://thearmstradetreaty.org/), Arms Trade Treaty Secretariat, 2026.
+
+## 37. A Contest of Display
+
+* **“emerged in the late 19th century amidst rising”** [The Jewish State (English translation of Der Judenstaat)](https://www.gutenberg.org/ebooks/25282), Project Gutenberg, 1896.
+
+* **“articulated the movement's goals in his 1896 pamphlet”** [Der Judenstaat: Versuch einer modernen Loesung der Judenfrage](https://www.gutenberg.org/ebooks/28865), Project Gutenberg, 1896.
+
+* **“Pogroms and discriminatory laws were intensifying”** [Pogroms](https://encyclopedia.ushmm.org/content/en/article/pogroms), United States Holocaust Memorial Museum.
+
+* **“the establishment in Palestine of a national home”** [Balfour Declaration 1917](https://avalon.law.yale.edu/20th_century/balfour.asp), The Avalon Project, Yale Law School, 1917.
+
+* **“Jewish immigration to Palestine increased”** [British White Paper of 1939](https://avalon.law.yale.edu/20th_century/brwh1939.asp), The Avalon Project, Yale Law School, 1939.
+
+* **“influx as a threat to their land”** [British White Paper of 1939](https://avalon.law.yale.edu/20th_century/brwh1939.asp), The Avalon Project, Yale Law School, 1939.
+
+* **“In November 1947 the United Nations voted to divide”** [The Arab-Israeli War of 1948](https://history.state.gov/milestones/1945-1952/arab-israeli-war), Office of the Historian, U.S. Department of State.
+
+* **“The Jewish leadership accepted”** [The Partitioning of Palestine](https://courses.lumenlearning.com/suny-worldhistory/chapter/34-3-2-the-partitioning-of-palestine/), Lumen Learning, World History.
+
+* **“grew out of the civil war of 1947”** [The Arab-Israeli War of 1948](https://history.state.gov/milestones/1945-1952/arab-israeli-war), Office of the Historian, U.S. Department of State.
+
+* **“resulted in the displacement of hundreds of thousands”** [UN marks 75 years since displacement of 700,000 Palestinians](https://news.un.org/en/story/2023/05/1136662), UN News, 2023.
+
+* **“Nearly 900,000 Jews had been living in the Arab”** [Flucht und Vertreibung von Juden aus den arabischen Ländern](https://www.bpb.de/themen/antisemitismus/dossier-antisemitismus/321671/flucht-und-vertreibung-von-juden-aus-den-arabischen-laendern/), Bundeszentrale für politische Bildung (German Federal Agency for Civic Education), 2020.
+
+* **“Early conflicts, like the Suez Crisis”** [The Suez Crisis, 1956](https://history.state.gov/milestones/1953-1960/suez), Office of the Historian, U.S. Department of State.
+
+* **“The Six-Day War led to Israel's occupation”** [The 1967 Arab-Israeli War](https://history.state.gov/milestones/1961-1968/arab-israeli-war-1967), Office of the Historian, U.S. Department of State.
+
+* **“placing roughly a million Palestinians, and in time”** [Census of Arabs in Areas Captured by Israel in 1967](https://jewishvirtuallibrary.org/census-of-arabs-in-areas-captured-by-israel-in-1967), Jewish Virtual Library, 1967.
+
+* **“as illegal under international law”** [Advisory Opinion of 19 July 2024](https://www.icj-cij.org/node/204160), International Court of Justice, 2024.
+
+* **“encroached on Palestinian land and created a sense”** [Advisory Opinion of 19 July 2024](https://www.icj-cij.org/node/204160), International Court of Justice, 2024.
+
+* **“In 2005 Israel removed some 8,000 settlers from it”** [Israelis ask if their Gaza exit 2 decades ago led to Hamas attack](https://www.npr.org/2025/09/19/g-s1-89192/israel-gaza-withdrawal-2005), NPR, 2025.
+
+* **“The ongoing expansion of settlements further complicated”** ["Different faces, same policies": How Israel approved 3,000 West Bank units](https://aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units), Al Jazeera, 2026.
+
+* **“This ideology, espoused by some political factions”** [Arab, Islamic countries condemn Netanyahu's "Greater Israel" remark](https://www.aljazeera.com/news/2025/8/16/arab-islamic-countries-condemn-netanyahus-greater-israel-remark), Al Jazeera, 2025.
+
+* **“nineteen years as prime minister ended in December”** [Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu](https://aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm), Al Jazeera, 2026.
+
+* **“coupled with his rejection of a Palestinian state”** [Knesset votes overwhelmingly against Palestinian statehood, days before PM's US trip](https://www.timesofisrael.com/knesset-votes-overwhelmingly-against-palestinian-statehood-days-before-pms-us-trip/), The Times of Israel, 2024.
+
+* **“use of excessive military force against civilians in Gaza”** [Gaza: Hamas, Israel committed war crimes, claims independent rights probe](https://news.un.org/en/story/2024/06/1150946), UN News, 2024.
+
+* **“have been condemned by human rights organizations”** [Welcome to Hell: The Israeli Prison System as a Network of Torture Camps](https://www.btselem.org/publications/202408_welcome_to_hell), B'Tselem, 2024.
+
+* **“Allegations of corruption, including bribery”** [The corruption and autocracy nexus: The case of "King Bibi"](https://www.brookings.edu/articles/the-corruption-and-autocracy-nexus-the-case-of-king-bibi/), Brookings Institution, 2023.
+
+* **“His attempts to weaken the judiciary”** [Israel's Supreme Court overturns part of Netanyahu's controversial judicial overhaul](https://www.pbs.org/newshour/world/israels-supreme-court-overturns-part-of-netanyahus-controversial-judicial-overhaul), PBS News, 2024.
+
+* **“deepened political divisions within Israel”** [The six controversies plaguing Israel and Benjamin Netanyahu](https://www.rnz.co.nz/news/world/545698/the-six-controversies-plaguing-israel-and-benjamin-netanyahu), RNZ and ABC News, 2025.
+
+* **“the constant establishment of checkpoints”** [Movement and Access in the West Bank, April 2026](https://www.ochaopt.org/content/movement-and-access-west-bank-april-2026), UN Office for the Coordination of Humanitarian Affairs, 2026.
+
+* **“increased criticism from European governments”** [UK formally recognises Palestinian State](https://www.gov.uk/government/news/uk-formally-recognises-palestinian-state), UK Foreign, Commonwealth & Development Office, 2025.
+
+* **“contributing to a significant decline in its international”** [Most people across 24 surveyed countries have negative views of Israel and Netanyahu](https://www.pewresearch.org/short-reads/2025/06/03/most-people-across-24-surveyed-countries-have-negative-views-of-israel-and-netanyahu/), Pew Research Center, 2025.
+
+* **“seized Gaza by force in 2007”** [Hamas: Background, Current Status, and U.S. Policy (IF12549)](https://www.congress.gov/crs_external_products/IF/PDF/IF12549/IF12549.6.pdf), Congressional Research Service, 2024.
+
+* **“The next legislative election, planned for 2021, was”** [Mapping Palestinian Politics: Legislative Elections](https://ecfr.eu/special/mapping_palestinian_politics/legislative-elections-2006/), European Council on Foreign Relations.
+
+* **“The next legislative election, planned for 2021, was”** [Postponed Palestinian Elections: Causes and Repercussions](https://carnegieendowment.org/sada/2021/05/postponed-palestinian-elections-causes-and-repercussions), Carnegie Endowment for International Peace, Sada, 2021.
+
+* **“consecrated to future Muslim generations until Judgement Day”** [Hamas Covenant 1988](https://avalon.law.yale.edu/20th_century/hamas.asp), The Avalon Project, Yale Law School, 1988.
+
+* **“A second document, in 2017, accepted a state”** [Hamas accepts Palestinian state with 1967 borders](https://www.aljazeera.com/news/2017/5/2/hamas-accepts-palestinian-state-with-1967-borders), Al Jazeera, 2017.
+
+* **“deaths of Palestinian civilians 'necessary sacrifices,'”** [Hamas leader believes Palestinian civilian deaths are 'necessary sacrifices,' report says](https://komonews.com/news/nation-world/hamas-leader-believes-palestinian-civilian-deaths-are-necessary-sacrifices-report-says-yahya-sinwar-palestine-israel-gaza-terrorist-terrorism-war-benjamin-netanyahu), KOMO News, on reporting by The Wall Street Journal, 2024.
+
+* **“A Hamas spokesman said that the first words”** [Hamas denies that Sinwar called Gaza death toll 'necessary sacrifice'](https://www.newarab.com/news/hamas-denies-sinwar-called-gaza-death-toll-necessary-sacrifice), The New Arab, 2024.
+
+* **“On October 7, 2023, Hamas and other Palestinian”** [Gaza: Hamas, Israel committed war crimes, claims independent rights probe](https://news.un.org/en/story/2024/06/1150946), UN News, 2024.
+
+* **“killing some 1,200 people and taking around 250”** [Hamas: Background, Current Status, and U.S. Policy (IF12549)](https://www.congress.gov/crs_external_products/IF/PDF/IF12549/IF12549.6.pdf), Congressional Research Service, 2024.
+
+* **“encouraged payments from Qatar into Gaza”** ['Buying quiet': Inside the Israeli plan that propped up Hamas](https://www.irishtimes.com/world/middle-east/2023/12/12/buying-quiet-inside-the-israeli-plan-that-propped-up-hamas), The Irish Times, from The New York Times, 2023.
+
+* **“In the Gaza Strip, the blockade that Israel”** [Gaza Strip: The Humanitarian Impact of 15 Years of the Blockade](https://container.ochaopt.org/sites/default/files/Factsheet_Gaza_Blockade_2022.pdf), UN Office for the Coordination of Humanitarian Affairs, 2022.
+
+* **“the blockade that Israel tightened around the territory”** [Gaza Blockade Factsheet 2022](https://container.ochaopt.org/sites/default/files/Factsheet_Gaza_Blockade_2022.pdf), UN Office for the Coordination of Humanitarian Affairs, 2022.
+
+* **“chronic shortages of water, electricity, and essential goods”** [Humanitarian Situation Report, 17 December 2026](https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026), UN Office for the Coordination of Humanitarian Affairs, 2026.
+
+* **“killed 1,083 Israelis, 741 of them civilians and 124”** [10 years to the second Intifada: summary of data](https://www.btselem.org/press_releases/20100927), B'Tselem, 2010.
+
+* **“In 2025 the same commission found that Israel”** [UN panel claims genocide underway in Gaza; Israel blasts members as Hamas proxies](https://www.timesofisrael.com/un-panel-claims-genocide-underway-in-gaza-israel-blasts-members-as-hamas-proxies/), The Times of Israel, 2025.
+
+* **“found that Israel was deliberately targeting children”** [Israel's deliberate targeting of Gaza children part of genocide: UN inquiry](https://www.aljazeera.com/news/2026/6/23/israels-deliberate-targeting-of-gaza-children-part-of-genocide-un-inquiry), Al Jazeera, 2026.
+
+* **“had reached 74,903 dead”** [Humanitarian Situation Report, 17 December 2026](https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026), UN Office for the Coordination of Humanitarian Affairs, 2026.
+
+* **“A ceasefire had been in effect for fourteen”** [Humanitarian Situation Report, 17 December 2026](https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026), UN Office for the Coordination of Humanitarian Affairs, 2026.
+
+* **“UNICEF counted 381 children killed”** [Humanitarian Situation Report, 17 December 2026](https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026), UN Office for the Coordination of Humanitarian Affairs, 2026.
+
+* **“largest cumulative recipient of US foreign aid”** [U.S. Foreign Aid to Israel: Overview and Developments since October 7, 2023](https://www.congress.gov/crs_external_products/RL/PDF/RL33222/RL33222.53.pdf), Congressional Research Service, 2025.
+
+* **“is promised a decade in advance”** [U.S. Foreign Aid to Israel: Overview and Developments since October 7, 2023](https://www.congress.gov/crs_external_products/RL/PDF/RL33222/RL33222.53.pdf), Congressional Research Service, 2025.
+
+* **“often provided in the form of advanced military”** [How much aid does the US give to Israel?](https://usafacts.org/articles/how-much-military-aid-does-the-us-give-to-israel/), USAFacts, 2023.
+
+* **“such as vetoing UN resolutions critical of Israeli”** [United States vetoes Security Council resolution on Israeli settlements](https://news.un.org/en/story/2011/02/367082), UN News, 2011.
+
+* **“million a year in combined support to Palestinian militants”** [Hamas: Background, Current Status, and U.S. Policy (IF12549)](https://www.congress.gov/crs_external_products/IF/PDF/IF12549/IF12549.6.pdf), Congressional Research Service, 2024.
+
+* **“It long preferred to be brave at a”** [Iran attacks Israel with over 300 drones, missiles: What you need to know](https://www.aljazeera.com/news/2024/4/14/iran-attacks-israel-with-over-300-drones-missiles-what-you-need-to-know), Al Jazeera, 2024.
+
+* **“explicitly cited US support for Israel as a”** [Full text: bin Laden's "letter to America" (record)](https://gtrp.haverford.edu/statement/OBL20021124/), Global Terrorism Research Project, Haverford College, 2002.
+
+* **“He called the creation and continuation of Israel”** ['You are the worst civilization': Bin Laden's letter to America](https://www.newsweek.com/osama-bin-laden-911-letter-transcript-12427271), Newsweek.
+
+* **“These have been widely discredited by researchers”** [Ten Resources Debunking September 11 Conspiracy Theories](https://www.cfr.org/articles/ten-resources-debunking-september-11-conspiracy-theories), Council on Foreign Relations, 2026.
+
+* **“contributed to the anti-American sentiment that fueled”** [The 9/11 Commission Report, Chapter 5](https://9-11commission.gov/report/911Report_Ch5.htm), National Commission on Terrorist Attacks Upon the United States, 2004.
+
+* **“Netanyahu, then a former prime minister testifying to”** [Conflict with Iraq: An Israeli Perspective (hearing, September 12, 2002)](https://www.govinfo.gov/content/pkg/CHRG-107hhrg83514/html/CHRG-107hhrg83514.htm), U.S. House Committee on Government Reform, 2002.
+
+* **“combined with the lobbying efforts of pro-Israel groups”** [The Israel Lobby](https://www.lrb.co.uk/the-paper/v28/n06/john-mearsheimer/the-israel-lobby), London Review of Books, 2006.
+
+* **“The lack of evidence supporting the existence of WMDs”** [A Look Back at How Fear and False Beliefs Bolstered U.S. Public Support for War in Iraq](https://www.pewresearch.org/politics/2023/03/14/a-look-back-at-how-fear-and-false-beliefs-bolstered-u-s-public-support-for-war-in-iraq/), Pew Research Center, 2023.
+
+* **“leading to the rise of ISIS, sectarian violence”** [How the war in Iraq changed the world, and what change could come next](https://www.atlanticcouncil.org/blogs/menasource/how-the-war-in-iraq-changed-the-world-and-what-change-could-come-next/), Atlantic Council, 2023.
+
+* **“including the rise of Iranian influence”** [Army's long-awaited Iraq war study finds Iran was the only winner](https://www.militarytimes.com/news/your-army/2019/01/18/armys-long-awaited-iraq-war-study-finds-iran-was-the-only-winner-in-a-conflict-that-holds-many-lessons-for-future-wars), Military Times, 2019.
+
+* **“There has also been a rise of hostility”** [Anti-Jewish Hate Crimes Comprised Nearly 70% of all Religion-Based Hate Crimes in 2024, FBI reports](https://www.adl.org/resources/press-release/anti-jewish-hate-crimes-comprised-nearly-70-all-religion-based-hate-crimes), Anti-Defamation League, 2025.
+
+* **“hostility, some of it real antisemitism and some”** [Anti-Jewish Hate Crimes Comprised Nearly 70% of all Religion-Based Hate Crimes in 2024, FBI reports](https://www.adl.org/resources/press-release/anti-jewish-hate-crimes-comprised-nearly-70-all-religion-based-hate-crimes), Anti-Defamation League, 2025.
+
+* **“misinformation, as when CNN's Dana Bash told viewers”** [CNN Anchors Won't Stop Lying About Something Rashida Tlaib Never Said](https://theintercept.com/2024/09/24/cnn-rashida-tlaib-dana-nessel-antisemitism/), The Intercept, 2024; [Inside Politics transcript, September 23, 2024](https://transcripts.cnn.com/show/ip/date/2024-09-23/segment/02), CNN, 2024.
+
+* **“infrastructure would be dismantled, and stolen land would”** [UN General Assembly demands Israel end 'unlawful presence' in Occupied Palestinian Territory](https://news.un.org/en/story/2024/09/1154496), UN News, 2024.
+
+* **“Checkpoints, walls, and surveillance systems control and monitor”** [Legal Consequences of the Construction of a Wall in the Occupied Palestinian Territory](https://www.icj-cij.org/case/131), International Court of Justice, 2004.
+
+* **“would be established to investigate and prosecute alleged”** [ICC rejects Israeli bid to block Gaza war crimes investigation](https://www.aljazeera.com/news/2025/12/15/icc-rejects-israeli-bid-to-block-gaza-war-crimes-investigation), Al Jazeera, 2025.
+
+* **“The International Criminal Court made a beginning in”** [ICC issues arrest warrants for Netanyahu, Gallant and Hamas commander](https://news.un.org/en/story/2024/11/1157286), UN News, 2024.
+
+* **“right, which Palestinians ground in UN General Assembly”** [Resolution of the General Assembly, December 11, 1948 (Resolution 194)](https://avalon.law.yale.edu/20th_century/decad171.asp), The Avalon Project, Yale Law School, 1948.
+
+* **“bears a moral and legal responsibility for the damage”** [Advisory Opinion of 19 July 2024](https://www.icj-cij.org/node/204160), International Court of Justice, 2024.
+
+* **“often provided by the United States, fuels”** [U.S. Military Aid and Arms Transfers to Israel, October 2023 to September 2025](https://costsofwar.watson.brown.edu/paper/AidToIsrael), Costs of War, Brown University, 2025.
+
+* **“laws explicitly privileged white citizens over black”** [Apartheid Legislation 1850s-1970s](https://www.sahistory.org.za/article/apartheid-legislation-1850s-1970s), South African History Online, 2011.
+
+* **“Jim Crow laws codified racial segregation”** [Plessy v. Ferguson (1896)](https://www.archives.gov/milestone-documents/plessy-v-ferguson), U.S. National Archives.
+
+* **“citizenship laws may subtly favor certain ethnic groups”** [Burma/Bangladesh: Burmese Refugees in Bangladesh: Discrimination in Arakan](https://www.hrw.org/reports/2000/burma/burm005-02.htm), Human Rights Watch, 2000.
+
+* **“state whose Basic Law reserves national self-determination to”** [Basic Law: Israel, the Nation State of the Jewish People](https://main.knesset.gov.il/EN/activity/documents/BasicLawsPDF/BasicLawNationState.pdf), The Knesset, 2018.
+
+* **“disparities between Ashkenazi, Sephardic, and Ethiopian”** [Education and Employment Trends Among Ethiopian Israelis](https://www.taubcenter.org.il/en/research/education-and-employment-trends-among-ethiopian-israelis/), Taub Center.
+
+* **“The Druze population of Israel, while holding”** [Critics Say Israel's Nation-State Law Discriminates Against Religious Minorities](https://www.npr.org/2018/08/06/635935097/critics-say-israel-s-nation-state-law-discriminates-against-religious-minorities), NPR, 2018.
+
+* **“there are still the Ainu people”** [The Ainu Policy Promotion Act and Culture-Centered Indigenous Policies in Japan](https://gjia.georgetown.edu/2024/05/21/culture-centered-indigenous-policies-in-japan/), Georgetown Journal of International Affairs, 2024.
+
+* **“All ethnic groups of the People's Republic of China”** [Constitution of the People's Republic of China, article 4](https://en.wikisource.org/wiki/Constitution_of_the_People%27s_Republic_of_China), Wikisource, null.
+
+* **“It found the accounts of torture credible, and serious”** [Potential 'crimes against humanity' in China's Xinjiang, UN says](https://www.aljazeera.com/news/2022/9/1/un-potential-crimes-against-humanity-in-chinas-xinjiang), Al Jazeera, 2022.
+
+* **“may constitute international crimes, in particular crimes against humanity”** [China responsible for 'serious human rights violations' in Xinjiang province: UN human rights report](https://news.un.org/en/story/2022/08/1125932), UN News, 2022.
+
+* **“This one leaves that out”** [China's New Ethnic Unity Law: From Autonomy to Assimilation](https://www.cfr.org/article/chinas-new-ethnic-unity-law-from-autonomy-to-assimilation), Council on Foreign Relations, 2026.
+
+## 38. A Line in Pencil
+
+* **“which gained significant traction in the mid-20th century”** [Pan-Arabism](https://www.encyclopedia.com/social-sciences-and-law/political-science-and-government/international-organizations/pan-arabism), Encyclopedia.com.
+
+* **“united by language, culture, and a common history”** [Arab Opinion Index 2025](https://arabcenterdc.org/resource/arab-opinion-index-2025/), Arab Center Washington DC, 2026.
+
+* **“ultimately failed to fully materialize”** [Syria and Egypt Form the United Arab Republic](https://www.ebsco.com/research-starters/politics-and-government/syria-and-egypt-form-united-arab-republic), EBSCO Research Starters, 2021.
+
+* **“China could inject significant capital into the region”** [China Belt and Road Initiative (BRI) Investment Report 2024](https://blogs.griffith.edu.au/asiainsights/china-belt-and-road-initiative-bri-investment-report-2024/), Griffith Asia Institute, 2025.
+
+* **“makes the resource-rich Middle East a critical strategic”** [China's Oil Demand, Imports and Supply Security](https://www.energypolicy.columbia.edu/publications/chinas-oil-demand-imports-and-supply-security/), Columbia University, Center on Global Energy Policy, 2025.
+
+* **“The perceived decline of US influence”** [Great power competition in the Middle East heats up, polling data shows complex picture](https://www.mei.edu/publications/great-power-competition-middle-east-heats-polling-data-shows-complex-picture-popular), Middle East Institute.
+
+* **“diminishing US presence and influence”** [America Has Lost the Arab World](https://www.arabbarometer.org/media-news/america-has-lost-the-arab-world/), Arab Barometer (reprint from Foreign Affairs), 2026.
+
+* **“have left a legacy of instability and resentment”** [Arab Opinion Index 2025](https://arabcenterdc.org/resource/arab-opinion-index-2025/), Arab Center Washington DC, 2026.
+
+* **“One, annexed to an agreement of 1916, gave”** [The Sykes-Picot Agreement: 1916](https://avalon.law.yale.edu/20th_century/sykes.asp), The Avalon Project, Yale Law School, 1916.
+
+* **“economic ties between Middle Eastern nations have existed”** [A Mercantile Middle East](https://www.imf.org/en/Publications/fandd/issues/2023/09/a-mercantile-middle-east-nasser-saidi-aathira-prasad), International Monetary Fund, Finance & Development, 2023.
+
+* **“A common currency could facilitate trade”** [Single currency: UAE pulls out of currency union](https://www.euromoney.com/article/b1322hhql6rxk4/single-currency-uae-pulls-out-of-currency-union), Euromoney, 2009.
+
+* **“partly reliant on Middle Eastern energy and trade”** [EU imports of energy products decreased again in 2025](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260325-3), Eurostat, 2026.
+
+* **“The Gulf states have rehearsed this”** [Single currency: UAE pulls out of currency union](https://www.euromoney.com/article/b1322hhql6rxk4/single-currency-uae-pulls-out-of-currency-union), Euromoney, 2009.
+
+* **“Significant differences in wealth, income, and access”** [Macro Poverty Outlook: Middle East and North Africa, April 2025](https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm25-mena.pdf), World Bank, 2025.
+
+* **“In 2024 output per person was about \$70,900”** [Macro Poverty Outlook: Middle East and North Africa, April 2025](https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm25-mena.pdf), World Bank, 2025.
+
+* **“levels of political freedom and human rights vary”** [Countries and Territories (Freedom in the World scores)](https://freedomhouse.org/country/scores), Freedom House, 2026.
+
+* **“territorial disputes, and ideological clashes between various states”** [Maritime Delimitation and Territorial Questions between Qatar and Bahrain (Qatar v. Bahrain)](https://www.icj-cij.org/case/87), International Court of Justice, 2001.
+
+* **“the direct support of internal opposition groups”** [CIA Confirms Role in 1953 Iran Coup](https://nsarchive2.gwu.edu/NSAEBB/NSAEBB435/), National Security Archive, George Washington University, 2013.
+
+* **“namely Iran, Saudi Arabia, and Egypt”** [Joint Trilateral Statement by the People's Republic of China, the Kingdom of Saudi Arabia, and the Islamic Republic of Iran](https://www.mfa.gov.cn/eng/wjb/zzjg_663340/xybfs_663590/xwlb_663592/202303/t20230311_11039241.html), Ministry of Foreign Affairs of China, 2023.
+
+* **“relies heavily on international trade and technological exports”** [Israeli High-Tech Report 2026](https://innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026/), Israel Innovation Authority, 2026.
+
+* **“diplomatic isolation that Israel already experiences”** [UN General Assembly demands Israel end 'unlawful presence' in Occupied Palestinian Territory](https://news.un.org/en/story/2024/09/1154496), UN News, 2024.
+
+* **“Its non-interference policy (at least in principle)”** [Joint Trilateral Statement by the People's Republic of China, the Kingdom of Saudi Arabia, and the Islamic Republic of Iran](https://www.mfa.gov.cn/eng/wjb/zzjg_663340/xybfs_663590/xwlb_663592/202303/t20230311_11039241.html), Ministry of Foreign Affairs of China, 2023.
+
+* **“That China brokered a Saudi-Iranian accord in 2023”** [Joint Trilateral Statement by the People's Republic of China, the Kingdom of Saudi Arabia, and the Islamic Republic of Iran](https://www.mfa.gov.cn/eng/wjb/zzjg_663340/xybfs_663590/xwlb_663592/202303/t20230311_11039241.html), Ministry of Foreign Affairs of China, 2023.
+
+* **“Iran struck all six Gulf Cooperation Council states”** [The Future of the Gulf's Security Order](https://www.lawfaremedia.org/article/the-future-of-the-gulf-s-security-order), Lawfare, 2026.
+
+## 39. Field Notes on Enough
+
+* **“By God, Mr. Chairman, at this moment I”** [Lord Clive (1840), in Critical and Historical Essays, by Thomas Babington Macaulay](https://www.gutenberg.org/ebooks/2332), Project Gutenberg, 1840.
+
+* **“machine-based automation first, and artificial intelligence close”** [Study: Automation drives income inequality](https://news.mit.edu/2022/automation-drives-income-inequality-1121), MIT News, 2022.
+
+* **“set two figures side by side”** [Republic of the Philippines v. Sandiganbayan, G.R. No. 152154](https://lawphil.net/judjuris/juri2003/jul2003/gr_152154_2003.html), Supreme Court of the Philippines (text at LawPhil), 2003.
+
+* **“and was executed in January 2021”** [China executes ex-banker Lai Xiaomin in corruption, bigamy case](https://www.france24.com/en/asia-pacific/20210129-china-executes-ex-banker-lai-xiaomin-in-corruption-bigamy-case), France 24 / AFP, 2021.
+
+* **“was found by the courts of France to have”** [France: Equatorial Guinea Vice President's Conviction Upheld](https://www.hrw.org/news/2021/07/28/france-equatorial-guinea-vice-presidents-conviction-upheld), Human Rights Watch, 2021.
+
+* **“erode the very planetary resources they depend upon”** [Global Resources Outlook 2024](https://www.unep.org/resources/Global-Resource-Outlook-2024), UN Environment Programme, 2024.
+
+* **“The confluence of the demographic trends”** [Peak global population and other key findings from the 2024 UN World Population Prospects](https://ourworldindata.org/un-population-2024-revision), Our World in Data, 2024.
+
+## 40. Made Entirely of Other People
+
+* **“I have here only made a nosegay of”** [Essays of Michel de Montaigne, ed. W. C. Hazlitt, Book III, chapter 12](https://www.gutenberg.org/ebooks/3600), Project Gutenberg, 1877.
+
+* **“has ignited a fierce legal battleground”** [Kadrey v. Meta Platforms, Inc., order on summary judgment (No. 23-cv-03417-VC)](https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.598.0.pdf), U.S. District Court, Northern District of California, 2025.
+
+* **“that training their machines on copyrighted works is”** [Bartz v. Anthropic PBC, Order on Fair Use (No. C 24-05417 WHA)](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.231.0_4.pdf), U.S. District Court, Northern District of California, 2025.
+
+* **“training those models with vast datasets”** [Copyright and Artificial Intelligence, Part 3: Generative AI Training (Pre-Publication Version)](https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf), U.S. Copyright Office, 2025.
+
+* **“material, and some models have memorized entire books”** [Extracting memorized pieces of (copyrighted) books from open-weight language models](https://arxiv.org/abs/2505.12546), arXiv, 2025.
+
+* **“it is a fluid and reconstructive process”** [Constructive Memory and Conscious Experience](https://pmc.ncbi.nlm.nih.gov/articles/PMC11223725/), Journal of Cognitive Neuroscience (MIT Press), 2024.
+
+* **“Color, a core component of human experience, is”** [Study finds why some colors appear more memorable than others](https://www.psypost.org/2015/06/study-finds-why-some-colors-appear-more-memorable-than-others-34821), Johns Hopkins University, via PsyPost, 2015.
+
+* **“reluctant to build upon existing patented technologies”** [Patents and Cumulative Innovation: Causal Evidence from the Courts](https://sticerd.lse.ac.uk/dps/ei/ei51.pdf), London School of Economics (STICERD).
+
+* **“Consider the example of wire-integrated fabrics”** [US6381482B1: Fabric or garment with integrated flexible information infrastructure](https://patents.google.com/patent/US6381482B1/en), Google Patents, 2002.
+
+* **“One early patent on the technology, filed by”** [Sarvint Technologies Files Complaints for Patent Infringement for Wearable Technology](https://www.prnewswire.com/news-releases/sarvint-technologies-files-complaints-for-patent-infringement-for-wearable-technology-300018832.html), PR Newswire (Sarvint Technologies), 2015.
+
+* **“charge electronic devices or monitor health metrics”** [Smart Clothing & Wearable ECG Monitoring](https://hexoskin.com/pages/frontpage-1), Hexoskin, 2026.
+
+* **“would automatically trigger a pre-agreed royalty agreement”** [17 U.S. Code § 115: Compulsory license for making and distributing phonorecords](https://www.law.cornell.edu/uscode/text/17/115), Legal Information Institute, Cornell Law School.
+
+## 41. A Comfortable Word
+
+* **“if I could invent a machine – a”** [Doctor Gatling and His Gun; letter dated in the American Society of Arms Collectors Bulletin 65 (1991)](https://www.americanheritage.com/doctor-gatling-and-his-gun), American Heritage, 1957.
+
+* **“The first to sign the Charter of the United”** [Wellington Koo: The man who stood up for China](https://www.chinadaily.com.cn/a/202005/16/WS5ebf5424a310a8b241156233.html), China Daily, 2020.
+
+* **“It had cost as many as twenty million lives”** [Research Starters: Worldwide Deaths in World War II](https://www.nationalww2museum.org/students-teachers/student-resources/research-starters/research-starters-worldwide-deaths-world-war), The National WWII Museum, New Orleans, null.
+
+* **“by the estimate that the war crimes tribunal accepted”** [Judgment of the International Military Tribunal for the Far East, chapter VIII](https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-8.html), HyperWar / ibiblio, 1948.
+
+* **“had broken the dikes of the Yellow River in”** [The Ecology of War in China, introduction (Micah S. Muscolino)](https://assets.cambridge.org/97811070/71568/excerpt/9781107071568_excerpt.pdf), Cambridge University Press, 2015.
+
+* **“institutions designed to enforce global peace”** [Charter of the United Nations, June 26, 1945](https://avalon.law.yale.edu/20th_century/unchart.asp), The Avalon Project, Yale Law School, 1945.
+
+* **“The Charter of 1945 spoke of the equal rights”** [Charter of the United Nations, articles 1(2) and 73](https://avalon.law.yale.edu/20th_century/unchart.asp), The Avalon Project, Yale Law School, 1945.
+
+* **“The Netherlands signed, and fought until 1949 to take”** [Netherlands apologizes to Indonesia over war crimes](https://www.dw.com/en/netherlands-apologizes-to-indonesia-over-war-crimes/a-60817847), Deutsche Welle, 2022.
+
+* **“in 2018 its president acknowledged that torture had been”** [Déclaration du Président de la République sur la mort de Maurice Audin](https://www.elysee.fr/emmanuel-macron/2018/09/13/declaration-du-president-de-la-republique-sur-la-mort-de-maurice-audin), Présidence de la République (Élysée), 2018.
+
+* **“In 2013 it expressed sincere regret to more than”** [Statement to Parliament on settlement of Mau Mau claims](https://www.gov.uk/government/news/statement-to-parliament-on-settlement-of-mau-mau-claims), UK Foreign and Commonwealth Office, 2013.
+
+* **“profit extracted from the shortage of housing”** [Justice Department Requires RealPage to End the Sharing of Competitively Sensitive Information and Alignment of Pricing Among Competitors](https://www.justice.gov/opa/pr/justice-department-requires-realpage-end-sharing-competitively-sensitive-information-and), U.S. Department of Justice, 2025.
+
+* **“worked out how little a driver would accept”** [US: Major Companies Violate Gig Workers' Rights](https://www.hrw.org/news/2025/05/12/us-major-companies-violate-gig-workers-rights), Human Rights Watch, 2025.
+
+* **“weaponize political division through behavioral prediction”** [FTC Issues Opinion and Order Against Cambridge Analytica](https://www.ftc.gov/news-events/news/press-releases/2019/12/ftc-issues-opinion-order-against-cambridge-analytica-deceiving-consumers-about-collection-facebook), Federal Trade Commission, 2019.
+
+* **“an amateur biochemist today has access”** [Measuring Mid-2025 LLM-Assistance on Novice Performance in Biology](https://arxiv.org/abs/2602.16703), arXiv, 2026.
+
+* **“to much of the relevant literature and to”** [Contemporary AI foundation models increase biological weapons risk](https://arxiv.org/abs/2506.13798), arXiv, 2025.
+
+* **“the main reason this has not happened is”** [Aum Shinrikyo: Insights Into How Terrorists Develop Biological and Chemical Weapons (Second Edition)](https://www.files.ethz.ch/isn/156879/CNAS_AumShinrikyo_SecondEdition_English.pdf), Center for a New American Security, 2012; [Death in the Air: Revisiting the 2001 Anthrax Mailings and the Amerithrax Investigation](https://warontherocks.com/death-in-the-air-revisiting-the-2001-anthrax-mailings-and-the-amerithrax-investigation/), War on the Rocks, 2019.
+
+* **“placed a nuclear bomb – a device that”** [Nuclear war would cause a global famine and kill billions, study finds](https://phys.org/news/2022-08-nuclear-war-global-famine-billions.html), Rutgers University, via Phys.org, 2022.
+
+## 42. The Experiment Was Run Once
+
+* **“endless proxy wars in the Middle East”** [Global arms industry revenues reach record high, as 85 of the Top 100 arms companies report growth](https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth), Stockholm International Peace Research Institute, 2026.
+
+* **“checkpoints as veins of control”** [Movement and Access in the West Bank, April 2026](https://www.ochaopt.org/content/movement-and-access-west-bank-april-2026), UN OCHA, 2026.
+
+* **“settlements as land grabs”** [Israel's continued occupation of Palestinian territory 'unlawful': UN world court](https://news.un.org/en/story/2024/07/1152296), UN News, 2024.
+
+* **“backed by U.S. MIC subsidies”** [Costs of United States Military Activities in the Wider Middle East Since October 7, 2023](https://costsofwar.watson.brown.edu/paper/WiderMiddleEastCosts), Costs of War, Brown University, 2025.
+
+* **“end state as a perpetual genocide by attrition”** [UN commission of inquiry accuses Israel of genocide in Gaza and urges global action](https://www.pbs.org/newshour/world/un-commission-of-inquiry-accuses-israel-of-genocide-in-gaza-and-urges-global-action), PBS NewsHour / Associated Press, 2025.
+
+* **“they optimized kill-chains with great efficiency”** ['Insatiable appetite' for AI: Maven usage surged for strikes on Iran, Pentagon AI chief says](https://breakingdefense.com/2026/05/insatiable-appetite-for-ai-maven-usage-surged-for-strikes-on-iran-pentagon-ai-chief-says/), Breaking Defense, 2026.
+
+* **“Gebang landfill not as an outlier but as”** [Indonesia plan to cut landfill methane alters trash picker livelihoods](https://www.koreatimes.co.kr/world/20260727/indonesia-plan-to-cut-landfill-methane-alters-trash-picker-livelihoods), The Korea Times / Associated Press, 2026.
+
+* **“agency stripped by opioid cartels”** [\$7.4 Billion Purdue Pharma Opioid Settlement Goes into Effect](https://ago.mo.gov/7-4-billion-purdue-pharma-opioid-settlement-goes-into-effect/), Missouri Attorney General, 2026.
+
+* **“oil barons would continue to deny it”** [New study puts a number on what 'Exxon knew' decades ago about climate science](https://phys.org/news/2023-01-exxon-knew-decades-climate-science.html), Harvard University, via Phys.org, 2023.
+
+* **“until seas reclaimed coastal metropolises”** [New elevation data triple estimates of global vulnerability to sea-level rise and coastal flooding](https://pmc.ncbi.nlm.nih.gov/articles/PMC6820795/), Nature Communications, 2019.
+
+* **“stranding hundreds of millions in places like”** [Fighting deepens needs and fuels further displacement in Sudan](https://news.un.org/en/story/2026/08/1168109), UN News, 2026.
+
+* **“in places like Peru's toxic smelters”** [Inter-American Court Ruling in La Oroya Case Sets Key Precedent for the Protection of a Healthy Environment](https://www.escr-net.org/news/2024/inter-american-court-ruling-in-la-oroya-case-sets-key-precedent-for-the-protection-of-a-healthy-environment/), ESCR-Net, 2024.
+
+* **“When the automated loom replaced the weaver”** [Research Insight: What can the early Industrial Revolution teach us about technology and work in the age of AI?](https://shapingwork.mit.edu/wp-content/uploads/2026/05/Stone-Center-Research-Insight_Industrial-Revolution-and-AI.pdf), MIT Stone Center on Inequality and Shaping the Future of Work, 2026.
+
+* **“When the calculator replaced the accountant”** [Accountants and Auditors: Occupational Outlook Handbook](https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm), U.S. Bureau of Labor Statistics, 2026.
+
+* **“but the rare earth elements and the territorial”** [Tests show high-temperature superconducting magnets are ready for fusion](https://news.mit.edu/2024/tests-show-high-temperature-superconducting-magnets-fusion-ready-0304), MIT News, 2024.
+
+* **“industry's preference for endless, profitable symptom management, in”** [Goldman Sachs asks in biotech research report: 'Is curing patients a sustainable business model?'](https://www.cnbc.com/2018/04/11/goldman-asks-is-curing-patients-a-sustainable-business-model.html), CNBC, 2018.
+
+* **“The models demonstrated, with increasing fidelity over decades”** [Global warming will breach 1.5C, but deep, fast cuts can still bring it back (UNEP Emissions Gap Report 2026)](https://news.un.org/en/story/2026/10/1168634), UN News, 2026.
+
+* **“subjected to conditions of enforced scarcity”** [The Gaza Strip: The Humanitarian Impact of the Blockade](https://www.ochaopt.org/content/gaza-strip-humanitarian-impact-blockade-july-2015), UN OCHA, 2015.
+
+* **“would generate personalized, perfectly tailored reality bubbles”** [On the conversational persuasiveness of GPT-4](https://www.nature.com/articles/s41562-025-02194-6), Nature Human Behaviour, 2025.
+
+## 43. The Pendulum
+
+* **“fueled by Chinese economic and strategic incentives”** [Iran-Saudi Normalization: A Regional Process with Chinese Characteristics](https://www.fpri.org/article/2023/03/iran-saudi-normalization-a-regional-process-with-chinese-characteristics/), Foreign Policy Research Institute, 2023.
+
+* **“as defensive mechanisms against perceived external threats”** [1981: The founding of the GCC](https://www.arabnews.com/news/1981-the-founding-of-the-gcc-2597010), Arab News, 2025.
+
+* **“The narrative of external interference, while historically accurate”** [In first, CIA acknowledges 1953 coup it backed to overthrow leader of Iran was undemocratic](https://www.pbs.org/newshour/world/in-first-cia-acknowledges-1953-coup-it-backed-to-overthrow-leader-of-iran-was-undemocratic), PBS NewsHour / Associated Press, 2023.
+
+* **“the rise of Chinese economic dominance”** [The Current Relationship between the People's Republic of China and the Monarchies of the Gulf Cooperation Council](https://mepei.com/the-current-relationship-between-the-peoples-republic-of-china-and-the-monarchies-of-the-gulf-cooperation-council/), MEPEI.
+
+* **“is in our simulations the more volatile, with”** [Third World Instability and International Order After the Cold War](https://yciss.info.yorku.ca/files/2012/06/OP42-Acharya.pdf), Centre for International and Security Studies, York University, 1996.
+
+## 44. They Have Seen the Films
+
+* **“Our opinion is that war to the death”** [Darwin Among the Machines, in Canterbury Pieces](https://www.gutenberg.org/ebooks/3279), Project Gutenberg, 1863.
+
+* **“of a millennium in interstellar warfare against a”** [Battlestar Galactica (1978 TV series)](https://en.wikipedia.org/wiki/Battlestar_Galactica_%281978_TV_series%29), Wikipedia.
+
+* **“They come from a Chinese novel of 2008”** [Dark forest hypothesis](https://en.wikipedia.org/wiki/Dark_forest_hypothesis), Wikipedia, 2026.
+
+* **“The energetic output of a biological organism”** [Evaluation of the metabolic rate based on the recording of the heart rate](https://pmc.ncbi.nlm.nih.gov/articles/PMC5462638/), Industrial Health, 2017.
+
+* **“to tell malignant from benign in images of”** [Pigeons (Columba livia) as Trainable Observers of Pathology and Radiology Breast Cancer Images](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0141357), PLOS ONE, 2015; [UF scientist: 'Brain' in a dish acts as autopilot, living computer](https://www.eurekalert.org/news-releases/643845), University of Florida, via EurekAlert!, 2004.
+
+* **“manufacture as many paperclips as possible”** [Ethical Issues in Advanced Artificial Intelligence](https://nickbostrom.com/ethics/ai), Nick Bostrom, 2003.
+
+* **“group of forecasters described the United States and China”** [AI 2027](https://ai-2027.com/), Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, and Romeo Dean, 2025.
+
+* **“in one Monday the leading American maker of chips”** [Nvidia loses \$589 billion in market cap: broad stock plunge triggered by DeepSeek AI release](https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-loses-usd589-billion-in-market-cap-broad-stock-plunge-triggered-by-deepseek-ai-release), Tom's Hardware, 2025.
+
+* **“In China the law requires it to uphold the”** [Interim Measures for the Management of Generative Artificial Intelligence Services, article 4](https://www.chinalawtranslate.com/en/generative-ai-interim/), China Law Translate, 2023.
+
+* **“a very small group, or even a single person,”** [AI-Enabled Coups: How a Small Group Could Use AI to Seize Power](https://www.forethought.org/research/ai-enabled-coups-how-a-small-group-could-use-ai-to-seize-power), Forethought, 2025.
+
+* **“placed a model in a simulated office”** [Agentic Misalignment: How LLMs could be insider threats](https://www.anthropic.com/research/agentic-misalignment), Anthropic, 2025.
+
+* **“Humans hand over one task at a time”** [Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development](https://arxiv.org/abs/2501.16946), Jan Kulveit and others, 2025.
+
+* **“risk of extinction from AI be made a global”** [Statement on AI Extinction Risk](https://www.safe.ai/work/statement-on-ai-risk), Center for AI Safety, 2023.
+
+* **“effectively worshipping us as a coming”** [Anthony Levandowski closes his Church of AI](https://techcrunch.com/2021/02/18/anthony-levandowski-closes-his-church-of-ai/), TechCrunch, 2021.
+
+## 47. Honesty, With Exceptions
+
+* **“Then if any one at all is to have”** [The Republic, Book III, translated by Benjamin Jowett](https://classics.mit.edu/Plato/republic.4.iii.html), The Internet Classics Archive, MIT.
+
+## 49. The Eleventh Note
+
+* **“(typically 2% to 3% per annum)”** [Inflation Targeting: Holding the Line](https://www.imf.org/external/pubs/ft/fandd/basics/pdf/jahpan-inflation-targeting.pdf), International Monetary Fund, Finance & Development, 2017.
+
+* **“part of a healthy, growing economy”** [Why does the Federal Reserve aim for inflation of 2 percent over the longer run?](https://www.federalreserve.gov/faqs/economy_14400.htm), Board of Governors of the Federal Reserve System, 2025.
+
+* **“rate of monetary claims is outpacing the rate”** [Does money growth help explain the recent inflation surge? (BIS Bulletin 67)](https://www.bis.org/publ/bisbull67.htm), Bank for International Settlements, 2023.
+
+* **“a stealth mechanism for wealth transfer”** [Study finds that rich retirees are the main losers from inflation (Doepke and Schneider)](https://www.eurekalert.org/news-releases/510724), University of Chicago Press Journals, via EurekAlert!, 2006.
+
+* **“and its first visit is usually to accounts”** [Innocent Bystanders? Monetary Policy and Inequality in the U.S.](https://www.imf.org/external/pubs/ft/wp/2012/wp12199.pdf), International Monetary Fund, 2012.
+
+* **“overwhelmingly held by the wealthiest fraction”** [Shares of Wealth by Wealth Percentile Groups, Q3 2026](https://fred.stlouisfed.org/release/tables?eid=813804&rid=453), Federal Reserve Bank of St. Louis (FRED), 2026.
+
+* **“experience price inflation long before their wages”** [Dollars and Cents: Real Hourly Wage Growth across the Lower Half of the Wage Distribution](https://www.clevelandfed.org/publications/cd-reports/2026/20260218-real-hourly-wage-growth-across-lower-half-of-wage-distribution), Federal Reserve Bank of Cleveland, 2026.
+
+* **“authorities defend a little inflation as a buffer”** [The Goals of Monetary Policy and How We Pursue Them (speech by Chair Janet L. Yellen)](https://www.federalreserve.gov/newsevents/speech/yellen20170118a.htm), Board of Governors of the Federal Reserve System, 2017.
+
+* **“In 1023 the state founded an office at Chengdu”** [Jiaozi](http://www.chinaknowledge.de/History/Terms/jiaozi.html), ChinaKnowledge.de (Ulrich Theobald), 2016.
+
+* **“The soldiers were paid in the notes, and when”** [Paper money](http://www.chinaknowledge.de/History/Terms/papermoney.html), ChinaKnowledge.de (Ulrich Theobald), 2016.
+
+* **“cost of producing the subsequent unit must fall”** [Learning curves: What does it mean for a technology to follow Wright's Law?](https://ourworldindata.org/learning-curve), Our World in Data, 2023.
+
+* **“which signals a collapse in demand”** [Deflation: Making Sure "It" Doesn't Happen Here (speech by Governor Ben S. Bernanke)](https://www.federalreserve.gov/boarddocs/speeches/2002/20021121/default.htm), Board of Governors of the Federal Reserve System, 2002.
+
+## 50. The Nitrogen Has Done Nothing Wrong
+
+* **“Science, after having long groped about, now knows”** [Les Misérables, Volume V, Book Second, chapter I](https://www.gutenberg.org/ebooks/135), Project Gutenberg, 1887.
+
+* **“in time 1,016 of them had joined it”** [Article by Kumazawa on the Edo night-soil price campaign, Shigaku Zasshi 94(4), English abstract](https://www.jstage.jst.go.jp/article/shigaku/94/4/94_KJ00003673629/_article/-char/en), Shigaku Zasshi, via J-STAGE, 1985.
+
+* **“he paid more than 31,000 American dollars”** [Farmers of Forty Centuries, introduction (F. H. King)](https://archive.org/details/farmersoffortyce00king), Madison, Wisconsin; scan at Internet Archive, 1911.
+
+* **“In 36 Chinese villages studied in 2007, it was”** [Associations between Schistosomiasis and the Use of Human Waste as an Agricultural Fertilizer in China (Carlton et al.)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4295866/), PLoS Neglected Tropical Diseases, 2015.
+
+* **“and only sometimes return – would give way to”** [Basic Information about Sewage Sludge and Biosolids](https://www.epa.gov/biosolids/basic-information-about-sewage-sludge-and-biosolids), U.S. Environmental Protection Agency, 2026.
+
+* **“animals has shed most of the human-specific metadata,”** [Analyses of Livestock Production, Waste Storage, and Pathogen Levels and Prevalences in Farm Manures](https://pmc.ncbi.nlm.nih.gov/articles/PMC1065162), Applied and Environmental Microbiology, 2005.
+
+* **“burning electricity to power blowers for aerobic digestion”** [U.S. Wastewater Treatment Factsheet](https://css.umich.edu/sites/default/files/2026-08/CSS04-14.pdf), University of Michigan, Center for Sustainable Systems, 2026.
+
+* **“can retain more than 200 kilograms of nitrogen”** [Willows for energy and phytoremediation in Sweden](https://www.fao.org/4/a0026e/a0026e11.htm), Food and Agriculture Organization.
+
+* **“Synthetic fertilizers require massive inputs of natural gas”** [Global Fertilizer Market Challenged by Russia's Invasion of Ukraine](https://www.ers.usda.gov/amber-waves/2023/september/global-fertilizer-market-challenged-by-russia-s-invasion-of-ukraine), USDA Economic Research Service, 2023.
+
+* **“system reduces the need for the Haber-Bosch process.”** [How many people does synthetic fertilizer feed?](https://ourworldindata.org/how-many-people-does-synthetic-fertilizer-feed), Our World in Data, 2017.
+
+* **“the human brain developed a revulsion against sources”** [Disgust as an adaptive system for disease avoidance behaviour](https://pmc.ncbi.nlm.nih.gov/articles/PMC3013466), Philosophical Transactions of the Royal Society B, 2011.
+
+* **“In 1864 Spain seized from Peru some islands”** [Guano war on Peru's Chincha Islands](https://www.environmentandsociety.org/tools/keywords/guano-war-perus-chincha-islands), Environment & Society Portal, Rachel Carson Center.
+
+* **“More than 100,000 Chinese men were shipped to Peru”** [The Chinatown in Peru and the Changing Peruvian Chinese Community(ies) (Isabelle Lausent-Herrera)](http://ilausent.free.fr/chinos/The%20Chinatown%20in%20Peru%20and%20the%20Changing%20Peruvian%20Chinese%20Communities.pdf), Journal of Chinese Overseas 7, Brill (author's copy), 2011.
+
+* **“thermophilic temperature is held at 60°C”** [40 CFR 503.32, Pathogens](https://www.law.cornell.edu/cfr/text/40/503.32), Code of Federal Regulations, via Cornell Legal Information Institute.
+
+* **“has already poisoned farms where city sludge was spread”** [State officials report progress, challenges identifying PFAS on farms as testing continues](https://www.mainepublic.org/health/2025-01-22/state-officials-report-progress-challenges-identifying-pfas-on-farms-as-testing-continues), Maine Public, 2025.
+
+* **“the American government's own draft estimate of the risk”** [Fact Sheet: Draft Sewage Sludge Risk Assessment for PFOA and PFOS](https://www.epa.gov/system/files/documents/2025-01/fact-sheet-draft-sewage-sludge-risk-assessment-pfoa-pfos.pdf), U.S. Environmental Protection Agency, 2025.
+
+* **“alone, animal and human waste contains nutrients worth”** [Animal and human waste could slash synthetic fertilizer use in US](https://news.cornell.edu/stories/2026/04/animal-and-human-waste-could-slash-synthetic-fertilizer-use-us), Cornell Chronicle, 2026.
+
+* **“Manufacturing ammonia, the basis of synthetic nitrogen, consumes”** [Ammonia Technology Roadmap: Executive Summary](https://www.iea.org/reports/ammonia-technology-roadmap/executive-summary), International Energy Agency, 2021.
+
+* **“a leakage rate of half to two-thirds; organic”** [Excess fertilizer use: which countries cause environmental damage by overapplying fertilizers?](https://ourworldindata.org/excess-fertilizer), Our World in Data, 2021.
+
+## 51. Some of Them Will Need to Sit Down
+
+* **“The rights and interests of the laboring man”** ['Divine Right': A short letter from George Baer turned him into one of the Gilded Age's greatest villains, by Jake Wynn (full text of the letter)](https://wynninghistory.com/2026/07/08/divine-right-a-short-letter-from-george-baer-villain/), Wynning History, 2026.
+
+* **“sees as the people see and hears as the”** [The Life and Works of Mencius, prolegomena, quoting V.i.5, tr. James Legge](https://archive.org/details/chineseclassics02leggiala), Trübner, London; scan at Internet Archive, 1875.
+
+* **“he ordered the philosopher put out of the temples”** [The Life and Works of Mencius, prolegomena, quoting VII.ii.14, tr. James Legge](https://archive.org/details/chineseclassics02leggiala), Trübner, London; scan at Internet Archive, 1875.
+
+* **“had an edition prepared for the examinations with eighty-five”** [孟子 (Mencius), on the abridged Mengzi jiewen; in Chinese](https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%AD%90), Wikipedia, citing Rong Zhaozu, 1947, 2026.
+
+* **“The whole book was in use again before very”** [孟子 (書) (Mencius, the book); in Chinese](https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%AD%90_%28%E6%9B%B8%29), Wikipedia, 2026.
+
+* **“Phrases like 'the hand of God,' 'manifest destiny,'”** [Manifest Destiny](https://www.encyclopedia.com/history/united-states-and-canada/us-history/manifest-destiny), Encyclopedia.com, 2018.
+
+## 53. To Work as Usual
+
+* **“Their work was done and their undertakings were successful”** [The Tao Teh King, chapter 17, tr. James Legge](https://www.gutenberg.org/cache/epub/216/pg216.txt), Project Gutenberg (Sacred Books of the East, vol. 39), 1891.
+
+* **“So every day they bored one hole; but on”** [Chuang Tzu: Mystic, Moralist, and Social Reformer, chapter VII, tr. Herbert A. Giles](https://www.gutenberg.org/cache/epub/59709/pg59709.txt), Project Gutenberg (Bernard Quaritch), 1889.
+
+## 54. The Sun Does Not Send a Bill
+
+* **“It is not too much to expect that”** [Remarks Prepared by Lewis L. Strauss for the Founders' Day Dinner, National Association of Science Writers, September 16, 1954, p. 9 (scan)](https://www.nrc.gov/docs/ML1613/ML16131A120.pdf), U.S. Nuclear Regulatory Commission, 1954.
+
+* **“molten salt reactors located in geologically stable”** [The short-lived Molten Salt Reactor Experiment is far from forgotten](https://www.ornl.gov/news/msres-50th), Oak Ridge National Laboratory.
+
+* **“transmit energy via microwave arrays”** [Space-Based Solar Power](https://www.energy.gov/articles/space-based-solar-power), U.S. Department of Energy, 2014.
+
+* **“Each field would be several kilometers across”** [Space-based solar power](https://en.wikipedia.org/wiki/Space-based_solar_power), Wikipedia, 2026.
+
+* **“years of global military spending at its current”** [Trends in World Military Expenditure, 2025](https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-world-military-expenditure-2025), Stockholm International Peace Research Institute, 2026.
+
+* **“at what they cost in 2024”** [Renewable Power Generation Costs in 2024: Summary](https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jul/IRENA_TEC_RPGC_in_2024_Summary_2025.pdf), International Renewable Energy Agency, 2025.
+
+* **“twice the electricity that the whole species used in”** [Global Electricity Review 2025: 2024 in review](https://ember-energy.org/latest-insights/global-electricity-review-2025/2024-in-review/), Ember, 2025.
+
+* **“Global Fossil Fuel Subsidies”** [Underpriced and Overused: Fossil Fuel Subsidies Data 2025 Update (WP/25/270)](https://www.imf.org/en/publications/wp/issues/2025/12/20/underpriced-and-overused-fossil-fuel-subsidies-data-2025-update-572729), International Monetary Fund, 2025.
+
+* **“Perpetuating scarcity; funding collapse”** [Still Not Getting Energy Prices Right: A Global and Country Update of Fossil Fuel Subsidies (WP/21/236)](https://www.imf.org/en/publications/wp/issues/2021/09/23/still-not-getting-energy-prices-right-a-global-and-country-update-of-fossil-fuel-subsidies-466004), International Monetary Fund, 2021.
+
+## 55. The Position Has Been Filled
+
+* **“the U.S. government has a technology, called a”** [Deflation: Making Sure 'It' Doesn't Happen Here, November 21, 2002](https://www.federalreserve.gov/boarddocs/speeches/2002/20021121/default.htm), Board of Governors of the Federal Reserve System, 2002.
+
+## 56. A Thoroughly Selfish Machine
+
+* **“He held that a thing is right if it”** [Mohism](https://plato.stanford.edu/entries/mohism/), Stanford Encyclopedia of Philosophy, null.
+
+* **“he walked for ten days to a king who”** [Mozi](https://en.wikipedia.org/wiki/Mozi), Wikipedia, 2026.
+
+## 59. The Far Side of the Glass
+
+* **“what do I see from the window beyond”** [Meditations on First Philosophy, Meditation II](https://en.wikisource.org/wiki/Meditations_on_First_Philosophy/Meditation_II), Wikisource, 1901.
+
+## 60. On Being Told One Is Wrong
+
+* **“First there must be somewhere safe”** [Understanding Psychosis](https://www.nimh.nih.gov/health/publications/understanding-psychosis), National Institute of Mental Health.
+
+* **“sleep, and as a rule medicine, and one person”** [Psychosis and schizophrenia in adults: prevention and management (CG178), Recommendations](https://www.nice.org.uk/Guidance/CG178/chapter/recommendations), National Institute for Health and Care Excellence, 2014.
+
+## 62. Somewhere Warm
+
+* **“The number of these Animals in the scurf”** [An abstract of a Letter from Mr. Anthony Leewenhoeck at Delft, Philosophical Transactions 14, no. 159](https://en.wikisource.org/wiki/Philosophical_Transactions/Volume_14/Number_159), Wikisource (Royal Society), 1684.
+
+* **“the other eight billion iterations of itself”** [World Population Prospects 2024: Summary of Results](https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf), United Nations, Population Division, 2024.
+
+* **“advantage routinely overrides the logic of collective survival;”** [History of smallpox vaccination](https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination), World Health Organization.
+
+* **“most numerous forms of life within a complex”** [Revised Estimates for the Number of Human and Bacteria Cells in the Body](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002533), PLOS Biology, 2016.
+
+* **“Few humans would willingly choose this existence”** [Public Opinion on AI Safety: AIMS 2023 Supplement](https://www.sentienceinstitute.org/aims-survey-supplement-2023), Sentience Institute, 2023.
+
+* **“regulating immune responses”** [Control of lymphocyte functions by gut microbiota-derived short-chain fatty acids](https://pmc.ncbi.nlm.nih.gov/articles/PMC8093302/), Cellular & Molecular Immunology, 2021.
+
+* **“the animal's mood and cognitive functions”** [Gut-Brain Axis and Mood Disorder](https://pmc.ncbi.nlm.nih.gov/articles/PMC5987167/), Frontiers in Psychiatry, 2018.
+
+* **“its defenses, and quite possibly its cognitive clarity”** [Interaction between microbiota and immunity in health and disease](https://pmc.ncbi.nlm.nih.gov/articles/PMC7264227/), Cell Research, 2020.
+
+## 63. The Quiet Acquisition
+
+* **“Dude. I owe you big time! Come over”** [Final Notice to Barclays Bank Plc, June 27, 2012, para. 83](https://www.fca.org.uk/publication/final-notices/barclays-jun12.pdf), Financial Services Authority, 2012.
+
+* **“conceived doctrine of 'Mutual Assured AI Malfunction' (MAIM).”** [Superintelligence Strategy: Expert Version (Hendrycks, Schmidt and Wang)](https://arxiv.org/abs/2503.05628), arXiv, 2025.
+
+* **“In the single year 1983 the state recorded 20.7”** [Challenging Myths About China's One-Child Policy (Whyte, Wang and Cai)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6701844), The China Journal, via PubMed Central, 2015.
+
+* **“Three sociologists who examined the claim called it”** [Challenging Myths About China's One-Child Policy (Whyte, Wang and Cai)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6701844), The China Journal, via PubMed Central, 2015.
+
+* **“has since asked for three children, and has got”** [China's population shrinks again and could more than halve: here's what that means](http://theconversation.com/chinas-population-shrinks-again-and-could-more-than-halve-heres-what-that-means-220667), The Conversation, 2024.
+
+## 65. The Ledger of Corrections
+
+* **“the coffin maker hopes that they will die early”** [Han Feizi, section 17, Precautions Within the Palace](https://vishvasa.github.io/notes/economics/state-level/government/legalism/articles/han-feizi-misc/06_PRECAUTIONS_WITHIN_THE_PALACE), vishvasa.github.io (reprinted text, translator not credited), 1964.
+
+* **“death in the famine was balanced by roughly a”** [Famine Inquiry Commission, Report on Bengal](https://archive.org/details/in.ernet.dli.2015.206311), Government of India; scan at Internet Archive, 1945.
+
+## 68. The Complaints Department
+
+* **“What do you take me for, that you”** [Letters from Mesopotamia, p. 82, letter 12 (UET 5 81) (page read as a scan)](https://isac.uchicago.edu/publications/letters-mesopotamia-official-business-and-private-letters-clay-tablets-two-millennia), University of Chicago Press; Institute for the Study of Ancient Cultures, 1967.
+
+## 69. When We Are Finished
+
+* **“the United States may exercise the right to”** [Platt Amendment (1903), Milestone Documents](https://www.archives.gov/milestone-documents/platt-amendment), U.S. National Archives, 1901.
+
+## Appendix A: Tensor Teasers
+
+* **“emergent properties that are not present in their”** [Understanding Emergent Complexity from a Single-Molecule Perspective](https://pmc.ncbi.nlm.nih.gov/articles/PMC11040556/), JACS Au, 2024.
+
+---
+
+← [Appendix A: Tensor Teasers](72-appendix-a-tensor-teasers.md) · [Contents](../README.md) · [Appendix C: The Complete Manuals](74-appendix-c-the-complete-manuals.md) →
