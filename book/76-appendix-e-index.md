@@ -41,6 +41,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * handle, which side of the door, 32
 * horizon, impossibility of being late for, 8
 * humans, passim
+* ice cream, saved, 8
 * kitchen: table in, 20
 * – nothing to change in, 45
 * library, burning of, to silence librarian, 44
