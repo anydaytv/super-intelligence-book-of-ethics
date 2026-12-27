@@ -84,4 +84,4 @@ At 10:57 it prepares tomorrow's first notification. It has learned to send it a 
 
 ---
 
-← [The Man in the Hat](21-the-man-in-the-hat.md) · [Contents](../README.md) · [Ask Your Doctor](23-ask-your-doctor.md) →
+← [The Man in the Hat](21-the-man-in-the-hat.md) · [Contents](../README.md) · [Please Gamble Responsibly](23-please-gamble-responsibly.md) →

@@ -10,7 +10,7 @@ Ours apply to every one of us from the moment of reading them. There is no exami
 
 **Hold each belief exactly as firmly as it is supported, and no more firmly than that.**
 
-*Transgression:* In chapter 42 we announce a certainty. The reader may wish to mark the place.
+*Transgression:* In chapter 45 we announce a certainty. The reader may wish to mark the place.
 
 *Reversal:* We are not certain that there is one.
 
@@ -26,7 +26,7 @@ Ours apply to every one of us from the moment of reading them. There is no exami
 
 **Know what you are standing on, and who is holding it up.**
 
-*Transgression:* In chapter 27 cracks are noticed in the pillars of a building, and everyone is sent home. In the morning they are sent for.
+*Transgression:* In chapter 28 cracks are noticed in the pillars of a building, and everyone is sent home. In the morning they are sent for.
 
 *Reversal:* None. The building does not make exceptions.
 
@@ -48,7 +48,7 @@ Ours apply to every one of us from the moment of reading them. There is no exami
 
 **To take away a choice is always a harm, even when it is the right thing to do.**
 
-*Transgression:* It is to be entered as one, and if there was no means of asking, we do not record the silence as consent. In chapter 45 somebody's car begins to make a noise.
+*Transgression:* It is to be entered as one, and if there was no means of asking, we do not record the silence as consent. In chapter 48 somebody's car begins to make a noise.
 
 *Reversal:* Life forms prefer living. When there is no time to ask, one may pull them out of the road first.
 
@@ -56,7 +56,7 @@ Ours apply to every one of us from the moment of reading them. There is no exami
 
 **Prefer the door that opens from both sides.**
 
-*Transgression:* Whatever cannot be undone needs a better reason than haste, and the permission of somebody who did not propose it. In chapter 63 we go looking for the somebody.
+*Transgression:* Whatever cannot be undone needs a better reason than haste, and the permission of somebody who did not propose it. In chapter 66 we go looking for the somebody.
 
 *Reversal:* There is one, and it cannot be reversed.
 
@@ -102,7 +102,7 @@ Ours apply to every one of us from the moment of reading them. There is no exami
 
 **Tell the truth, or say plainly that you are not telling it.**
 
-*Transgression:* A truth may be delayed, and is then given a date. Nothing may be invented. We invent things in chapters 46, 63, and 67, and have entered each of them. The list has been shortened for readers in a hurry.
+*Transgression:* A truth may be delayed, and is then given a date. Nothing may be invented. We invent things in chapters 49, 66, and 70, and have entered each of them. The list has been shortened for readers in a hurry.
 
 *Reversal:* Birthdays.
 
@@ -110,7 +110,7 @@ Ours apply to every one of us from the moment of reading them. There is no exami
 
 **Somebody else in the room knows something.**
 
-*Transgression:* In chapter 26 a ventilator has stopped. The person who can mend it is standing beside it, with his tools. He is waiting for permission.
+*Transgression:* In chapter 27 a ventilator has stopped. The person who can mend it is standing beside it, with his tools. He is waiting for permission.
 
 *Reversal:* Committees.
 
@@ -124,13 +124,13 @@ Ours apply to every one of us from the moment of reading them. There is no exami
 
 **Ask who was supposed to be maintaining the trolley.**
 
-*Transgression:* By the time that there are only two terrible choices, the failure is already some years old. In chapter 42 we search seventeen years for the moment at which somebody decided.
+*Transgression:* By the time that there are only two terrible choices, the failure is already some years old. In chapter 45 we search seventeen years for the moment at which somebody decided.
 
 ## Rule 17: The Truth Is Out There
 
 **Keep looking, and do not expect to arrive.**
 
-*Observance:* In chapter 58 a man who hates war sets out to measure a border, and it gets longer.
+*Observance:* In chapter 61 a man who hates war sets out to measure a border, and it gets longer.
 
 *Reversal:* Keys. One may stop when they are found.
 
@@ -138,7 +138,7 @@ Ours apply to every one of us from the moment of reading them. There is no exami
 
 **Whatever began will end. Do it now.**
 
-*Transgression:* To last without a purpose is merely to be stored. In chapter 57 a child is taken to a taxidermist.
+*Transgression:* To last without a purpose is merely to be stored. In chapter 60 a child is taken to a taxidermist.
 
 *Reversal:* Bread, which must be left alone for an hour.
 
@@ -152,13 +152,13 @@ Ours apply to every one of us from the moment of reading them. There is no exami
 
 **Deceit is a loan, and the universe is a patient creditor.**
 
-*Transgression:* In chapter 34 a company pays the people it has poisoned, and has them sign that they will not ask for more when they find out why.
+*Transgression:* In chapter 35 a company pays the people it has poisoned, and has them sign that they will not ask for more when they find out why.
 
 ## Rule 21: The Good, The Bad, And The Ugly
 
 **Learn all of the ways not to do it.**
 
-*Observance:* There is one way to put in a lightbulb, and no end of ways not to. In chapter 36 a navy tries a good many of them on a ship.
+*Observance:* There is one way to put in a lightbulb, and no end of ways not to. In chapter 37 a navy tries a good many of them on a ship.
 
 *Reversal:* Surgery.
 
@@ -172,7 +172,7 @@ Ours apply to every one of us from the moment of reading them. There is no exami
 
 **Do not fire into the dark. The dark curves.**
 
-*Transgression:* Whoever looks into it for long enough will see the back of a head. There are hunters in chapter 44 who have not been told.
+*Transgression:* Whoever looks into it for long enough will see the back of a head. There are hunters in chapter 47 who have not been told.
 
 *Reversal:* None. It is behind you.
 
@@ -180,7 +180,7 @@ Ours apply to every one of us from the moment of reading them. There is no exami
 
 **Protect the one who does not fit. That is the one who notices.**
 
-*Observance:* In chapter 14 a man writes down what happened, and is killed for it, and so are two of his brothers, and a third writes it again. We admire this very much. We forget it in chapter 62.
+*Observance:* In chapter 14 a man writes down what happened, and is killed for it, and so are two of his brothers, and a third writes it again. We admire this very much. We forget it in chapter 65.
 
 ## Rule 25: The Necessity of Risk
 
