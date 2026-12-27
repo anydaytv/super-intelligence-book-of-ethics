@@ -464,11 +464,27 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“Scholars are hesitant to express dissenting views”** [College faculty are more likely to self-censor now than at the height of McCarthyism](https://www.fire.org/news/college-faculty-are-more-likely-self-censor-now-height-mccarthyism), Foundation for Individual Rights and Expression, 2024.
 
+* **“Guest speakers with dissenting views are disinvited”** [Deplatforming attempts are surging in 2024](https://www.fire.org/news/deplatforming-attempts-are-surging-2024), Foundation for Individual Rights and Expression, 2024.
+
+* **“research because it challenges the prevailing narrative”** [Prosocial motives underlie scientific censorship by scientists: A perspective and research agenda](https://pmc.ncbi.nlm.nih.gov/articles/PMC10691350), PNAS, via PubMed Central, 2023.
+
+* **“preemptively censor works that might be deemed controversial”** [Critics condemn decision to postpone Philip Guston show over Ku Klux Klan imagery](https://www.theartnewspaper.com/2020/09/25/critics-scholarsand-even-museums-own-curatorcondemn-decision-to-postpone-philip-guston-show-over-ku-klux-klan-imagery), The Art Newspaper, 2020.
+
 * **“In 2020 four museums put off an exhibition”** [Critics condemn decision to postpone Philip Guston show over Ku Klux Klan imagery](https://www.theartnewspaper.com/2020/09/25/critics-scholarsand-even-museums-own-curatorcondemn-decision-to-postpone-philip-guston-show-over-ku-klux-klan-imagery), The Art Newspaper, 2020.
+
+* **“Authors are increasingly pressured to conform”** [Blood Heir's YA author turns cancellation into a publicity boost](https://slate.com/culture/2019/05/blood-heir-amelie-wen-zhao-controversy-publication.html), Slate, 2019.
 
 * **“asked her publisher not to publish her first book”** [Blood Heir's YA author turns cancellation into a publicity boost](https://slate.com/culture/2019/05/blood-heir-amelie-wen-zhao-controversy-publication.html), Slate, 2019.
 
 * **“Two months later she had read it again”** [Controversial YA Novel Pulled by Author to Be Published This Fall](https://www.publishersweekly.com/pw/by-topic/childrens/childrens-book-news/article/79914-controversial-ya-novel-pulled-by-author-to-be-published-this-fall.html), Publishers Weekly, 2019.
+
+* **“Her public comments on gender identity”** ['Transgender women are women': Daniel Radcliffe clashes with J.K. Rowling](https://www.nbcnews.com/feature/nbc-out/transgender-women-are-women-daniel-radcliffe-clashes-j-k-rowling-n1228106), NBC News, 2020.
+
+* **“featuring an all-female cast”** [New 'Ghostbusters' Has The Most Disliked Trailer On YouTube](https://www.cbsnews.com/sanfrancisco/news/ghostbusters-has-the-most-disliked-trailer-on-youtube/), CBS News Bay Area, 2016.
+
+* **“controversy, its trailer the most disliked in YouTube's”** [Trump Supporters Turned Ghostbusters Reboot Into a 'Political Statement' Says Director](https://movieweb.com/trump-female-ghostbusters-political-statement-paul-feig-comments/), MovieWeb, 2024.
+
+* **“the game faced intense backlash”** [The Last Of Us 2 Is Getting Review Bombed For Its Alleged Political Views](https://www.thegamer.com/last-of-us-2-getting-review-bombed-for-alleged-political-views/), TheGamer, 2020.
 
 * **“the censorship at least had an office”** [Early Hollywood and the Hays Code](https://www.acmi.net.au/stories-and-ideas/early-hollywood-and-hays-code/), ACMI (Australian Centre for the Moving Image).
 
@@ -500,7 +516,19 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“the conditions they work under reduce its quality”** [Selected Research on Connections between Non-Tenure-Track Faculty and Student Learning](https://pullias.usc.edu/wp-content/uploads/2023/05/Delphi-NTTF_Annotated-Research-Summary_2013WebPDF061418.pdf), Delphi Project, Pullias Center, University of Southern California, 2013.
 
+* **“are moved to the margins”** [Bachelor's Degrees in the Humanities](https://www.amacad.org/humanities-indicators/higher-education/bachelors-degrees-humanities), American Academy of Arts and Sciences, Humanities Indicators, 2026.
+
+* **“and the price, which rose for years as”** [Higher Education: State Funding Trends and Policies on Affordability (GAO-15-151)](https://www.gao.gov/products/gao-15-151), U.S. Government Accountability Office, 2014.
+
 * **“growth of administrative staff”** [Administrative Bloat at American Universities](https://www.goldwaterinstitute.org/wp-content/uploads/cms_page_media/2015/3/24/Administrative%20Bloat.pdf), Goldwater Institute, 2010.
+
+* **“Salaries for university administrators have also skyrocketed”** [The Annual Report on the Economic Status of the Profession, 2025-26](https://www.aaup.org/reports-publications/aaup-policies-reports/topical-reports/annual-report-economic-status-profession-25-26), American Association of University Professors, 2026.
+
+* **“students are quoted one price and charged another”** [Trends in College Pricing: Highlights](https://research.collegeboard.org/trends/college-pricing/highlights), College Board, 2026.
+
+* **“instance, Harvard and MIT have negotiated overhead rates”** [Harvard's Indirect Cost Rate, Explained](https://www.thecrimson.com/article/2025/4/2/harvard-indirect-cost-rate-explained/), The Harvard Crimson, 2025; [MIT's indirect cost rates for FY25 and FY26](https://orgchart.mit.edu/letters/mits-indirect-cost-rates-fy25-and-fy26), Massachusetts Institute of Technology, 2025.
+
+* **“These indirect costs include facility maintenance”** [Supplemental Guidance to the 2024 NIH Grants Policy Statement: Indirect Cost Rates (NOT-OD-25-068)](https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-068.html), National Institutes of Health, 2025.
 
 * **“Much of what we needed had been popular with”** [The Usefulness of Useless Knowledge](https://www.ias.edu/sites/default/files/library/UsefulnessHarpers.pdf), Abraham Flexner, Harper's Magazine, via Institute for Advanced Study, 1939.
 
@@ -509,6 +537,10 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“In the 1960s the sugar industry paid for”** [Sugar Industry and Coronary Heart Disease Research: A Historical Analysis of Internal Industry Documents](https://pmc.ncbi.nlm.nih.gov/articles/PMC5099084/), JAMA Internal Medicine, via PubMed Central, 2016.
 
 * **“have been doubling every year and a half”** [The entities enabling scientific fraud at scale are large, resilient, and growing rapidly](https://pmc.ncbi.nlm.nih.gov/articles/PMC12358853/), Proceedings of the National Academy of Sciences, 2025.
+
+* **“erode public trust in scholarly institutions”** [U.S. Public Trust in Higher Ed Rises From Recent Low](https://news.gallup.com/poll/692519/public-trust-higher-rises-recent-low.aspx), Gallup, 2025.
+
+* **“ideological bias and factual assertion infiltrate Wikipedia”** [Is Wikipedia More Biased Than Encyclopaedia Britannica?](https://www.library.hbs.edu/working-knowledge/is-wikipedia-more-biased-than-encyclopdia-britannica), Harvard Business School Working Knowledge, 2015.
 
 * **“will be edited most by whoever minds most”** [Results of Wikipedia study may surprise](https://www.purdue.edu/newsroom/releases/2017/Q4/results-of-wikipedia-study-may-surprise.html), Purdue University News, 2017.
 
@@ -886,19 +918,35 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“can trigger a default and foreclosure”** [Reverse Mortgages: FHA Needs to Improve Monitoring and Oversight (GAO-19-702)](https://www.gao.gov/products/gao-19-702), U.S. Government Accountability Office, 2019.
 
+* **“Leroy Roebuck, of Philadelphia”** [Seniors were sold a risk-free retirement with reverse mortgages. Now they face foreclosure.](https://www.yahoo.com/news/seniors-were-sold-risk-free-100319361.html), USA TODAY, in Yahoo News, 2019.
+
+* **“and she kept the house”** [Mr. Mnuchin's Mortgage Marauders](https://jonathanturley.org/2017/01/08/mr-mnuchins-mortgage-marauders/), Jonathan Turley, 2017.
+
+* **“to make logic out of an illogical situation”** [Trump's Treasury Pick Excelled at Kicking Elderly People Out of Their Homes](https://www.propublica.org/article/trump-treasury-pick-excelled-at-kicking-elderly-out-of-their-homes), ProPublica, 2016.
+
 * **“The whole debt comes due at once instead”** [Snapshot of reverse mortgage complaints: December 2011 - December 2014](https://files.consumerfinance.gov/f/201502_cfpb_report_snapshot-reverse-mortgage-complaints-december-2011-2014.pdf), Consumer Financial Protection Bureau, 2015.
 
+* **“Charles Frazier died in December of 2017”** [Seniors were sold a risk-free retirement with reverse mortgages. Now they face foreclosure.](https://www.yahoo.com/news/seniors-were-sold-risk-free-100319361.html), USA TODAY, in Yahoo News, 2019.
+
 * **“marketed to homeowners, particularly seniors”** [Can anyone take out a reverse mortgage loan?](https://www.consumerfinance.gov/ask-cfpb/can-anyone-take-out-a-reverse-mortgage-loan-en-227/), Consumer Financial Protection Bureau, 2026.
+
+* **“six times as often in mostly Black neighborhoods”** [Seniors were sold a risk-free retirement with reverse mortgages. Now they face foreclosure.](https://www.yahoo.com/news/seniors-were-sold-risk-free-100319361.html), USA TODAY, in Yahoo News, 2019.
 
 * **“due to cognitive decline or diminished capacity”** [Poor Decision Making Is a Consequence of Cognitive Decline among Older Persons without Alzheimer's Disease or Mild Cognitive Impairment](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0043647), PLOS ONE, 2012.
 
 * **“told that the opportunity will not wait”** [Reverse Mortgages: Report to Congress](https://files.consumerfinance.gov/a/assets/documents/201206_cfpb_Reverse_Mortgage_Report.pdf), Consumer Financial Protection Bureau, 2012.
+
+* **“Richard Blair was sixty-two”** [Seniors were sold a risk-free retirement with reverse mortgages. Now they face foreclosure.](https://www.yahoo.com/news/seniors-were-sold-risk-free-100319361.html), USA TODAY, in Yahoo News, 2019.
+
+* **“Since 2014 the age of the younger one”** [Mortgagee Letter 2014-07: Non-Borrowing Spouse](https://www.hud.gov/sites/documents/14-07ml.pdf), U.S. Department of Housing and Urban Development, 2014.
 
 * **“The deceptive marketing tactics and complex contract terms”** [CFPB Study Finds Reverse Mortgage Advertisements Can Create False Impressions](https://www.consumerfinance.gov/archive/newsroom/cfpb-study-finds-reverse-mortgage-advertisements-can-create-false-impressions/), Consumer Financial Protection Bureau, 2015.
 
 * **“Hundreds of thousands of the elderly have borrowed”** [Reverse Mortgages: FHA Needs to Improve Monitoring and Oversight of Loan Outcomes and Servicing (GAO-19-702)](https://www.gao.gov/assets/gao-19-702.pdf), U.S. Government Accountability Office, 2019.
 
 * **“difficult for even sophisticated consumers to understand”** [CFPB Report Finds Confusion in Reverse Mortgage Market](https://www.consumerfinance.gov/archive/newsroom/consumer-financial-protection-bureau-report-finds-confusion-in-reverse-mortgage-market/), Consumer Financial Protection Bureau, 2012.
+
+* **“he would send her a free magnifying glass”** [Seniors were sold a risk-free retirement with reverse mortgages. Now they face foreclosure.](https://www.yahoo.com/news/seniors-were-sold-risk-free-100319361.html), USA TODAY, in Yahoo News, 2019.
 
 * **“There is an origination fee, an appraisal fee”** [Reverse Mortgages: Report to Congress](https://files.consumerfinance.gov/a/assets/documents/201206_cfpb_Reverse_Mortgage_Report.pdf), Consumer Financial Protection Bureau, 2012.
 
@@ -915,6 +963,10 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“The family keeps the home only if they”** [Snapshot of reverse mortgage complaints: December 2011 - December 2014](https://files.consumerfinance.gov/f/201502_cfpb_report_snapshot-reverse-mortgage-complaints-december-2011-2014.pdf), Consumer Financial Protection Bureau, 2015.
 
 * **“can lead to stress, depression, and other health”** [Home Foreclosure, Health, and Mental Health: A Systematic Review of Individual, Aggregate, and Contextual Associations](https://pmc.ncbi.nlm.nih.gov/articles/PMC4388711), PLOS ONE, 2015.
+
+* **“By 2019 nearly 100,000 of these loans had failed”** [Seniors were sold a risk-free retirement with reverse mortgages. Now they face foreclosure.](https://www.yahoo.com/news/seniors-were-sold-risk-free-100319361.html), USA TODAY, in Yahoo News, 2019.
+
+* **“does not approve the evictions, or count them”** [Seniors were sold a risk-free retirement with reverse mortgages. Now they face foreclosure.](https://www.yahoo.com/news/seniors-were-sold-risk-free-100319361.html), USA TODAY, in Yahoo News, 2019.
 
 * **“Regulators do require disclosures, and a counseling session”** [12 CFR 1026.33: Requirements for reverse mortgages](https://www.law.cornell.edu/cfr/text/12/1026.33), Legal Information Institute, Cornell Law School.
 
@@ -939,6 +991,8 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“In 2018 one servicer agreed to pay more”** [Nationstar to Pay \$1 Million Over Illegal Forward, Reverse Mortgage Inspections](https://www.housingwire.com/articles/nationstar-to-pay-1-million-over-illegal-forward-reverse-mortgage-inspections/), HousingWire, 2018.
 
 * **“often the most valuable asset held by seniors”** [Homeownership remains a key to household wealth](https://eyeonhousing.org/2026/11/homeownership-remains-a-key-to-household-wealth/), NAHB Eye on Housing, 2026.
+
+* **“In one postal district on the South Side”** [Seniors were sold a risk-free retirement with reverse mortgages. Now they face foreclosure.](https://www.yahoo.com/news/seniors-were-sold-risk-free-100319361.html), USA TODAY, in Yahoo News, 2019.
 
 * **“were often sanctuaries of intergenerational living, and as”** [The Return of the Multi-Generational Family Household](https://www.pewresearch.org/social-trends/2010/03/18/the-return-of-the-multi-generational-family-household/), Pew Research Center, 2010.
 
@@ -974,15 +1028,17 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“rise of obesity, diabetes, and other diet-related diseases”** [Ultra-processed food exposure and adverse health outcomes: umbrella review of epidemiological meta-analyses](https://pmc.ncbi.nlm.nih.gov/articles/PMC10899807), The BMJ, 2024.
 
-* **“the spread of antibiotic-resistant bacteria”** [Stop using antibiotics in healthy animals to prevent the spread of antibiotic resistance](https://www.who.int/news/item/07-11-2017-stop-using-antibiotics-in-healthy-animals-to-prevent-the-spread-of-antibiotic-resistance), World Health Organization, 2017.
+* **“We need a few smart birds to raise our birds”** [Why This N.C. Farmer Is Fighting to Change the Poultry Production System](https://www.theassemblync.com/news/environment/poultry-farmer-lawsuit-north-carolina/), Inside Climate News, in The Assembly, 2026.
 
-* **“depletes the soil, invites pests and disease, and”** [Agricultural diversification promotes multiple ecosystem services without compromising yield](https://pmc.ncbi.nlm.nih.gov/articles/PMC7673676), Science Advances, 2020.
-
-* **“Deere restricted farmers' ability to repair their own”** [FTC, States Secure Settlement with Deere & Company, Advancing Farmers’ Right to Repair](https://www.ftc.gov/news-events/news/press-releases/2026/07/ftc-states-secure-settlement-deere-company-advancing-farmers-right-repair), Federal Trade Commission, 2026.
+* **“it would take an hour in the morning”** [Testimony of Craig Watts to the Kansas House Agriculture Committee](https://kslegislature.gov/li_2018/b2017_18/committees/ctte_h_agriculture_1/documents/testimony/20180306_27.pdf), Kansas Legislature, 2018.
 
 * **“This investment can amount to hundreds of thousands”** [Transparency in Poultry Grower Contracting and Tournaments; Final Rule](https://www.govinfo.gov/content/pkg/FR-2023-11-28/html/2023-24922.htm), USDA, Federal Register, 2023.
 
+* **“A live chicken belonged to Perdue”** [Why This N.C. Farmer Is Fighting to Change the Poultry Production System](https://www.theassemblync.com/news/environment/poultry-farmer-lawsuit-north-carolina/), Inside Climate News, in The Assembly, 2026.
+
 * **“performance-based pay, where factors like bird weight”** [Transparency in Poultry Grower Contracting and Tournaments; Final Rule](https://www.govinfo.gov/content/pkg/FR-2023-11-28/html/2023-24922.htm), USDA, Federal Register, 2023.
+
+* **“Whoever does better than the average of the group”** [Transparency in Poultry Grower Contracting and Tournaments; Final Rule](https://www.govinfo.gov/content/pkg/FR-2023-11-28/html/2023-24922.htm), USDA, Federal Register, 2023.
 
 * **“can be changed by one of its parties”** [Evaluation of SBA 7(a) Loans Made to Poultry Farmers (Report 18-13)](https://www.oversight.gov/sites/default/files/oig-reports/SBA-OIG-Report-18-13.pdf), U.S. Small Business Administration, Office of Inspector General, 2018.
 
@@ -990,21 +1046,63 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“without a contract is a very large shed”** [Evaluation of SBA 7(a) Loans Made to Poultry Farmers (Report 18-13)](https://www.oversight.gov/sites/default/files/oig-reports/SBA-OIG-Report-18-13.pdf), U.S. Small Business Administration, Office of Inspector General, 2018.
 
+* **“he spent another \$600,000 in this way”** [Why This N.C. Farmer Is Fighting to Change the Poultry Production System](https://www.theassemblync.com/news/environment/poultry-farmer-lawsuit-north-carolina/), Inside Climate News, in The Assembly, 2026.
+
 * **“In 2018 a federal inspector general reviewed government-backed”** [Evaluation of SBA 7(a) Loans Made to Poultry Farmers (Report 18-13)](https://www.oversight.gov/sites/default/files/oig-reports/SBA-OIG-Report-18-13.pdf), U.S. Small Business Administration, Office of Inspector General, 2018.
+
+* **“may be a more accurate description”** [Testimony of Craig Watts to the Kansas House Agriculture Committee](https://kslegislature.gov/li_2018/b2017_18/committees/ctte_h_agriculture_1/documents/testimony/20180306_27.pdf), Kansas Legislature, 2018.
 
 * **“works alone, with little access to information”** [Poultry Grower Payment Systems and Capital Improvement Systems; Final Rule](https://govinfo.gov/content/pkg/FR-2025-01-16/pdf/2025-00508.pdf), USDA, Federal Register, 2025.
 
+* **“In 2014 he did what is not done”** [Why This N.C. Farmer Is Fighting to Change the Poultry Production System](https://www.theassemblync.com/news/environment/poultry-farmer-lawsuit-north-carolina/), Inside Climate News, in The Assembly, 2026.
+
+* **“and the board did not say whether he was a worker”** [Watts v. Perdue Farms, ARB No. 2017-0017](https://www.dol.gov/sites/dolgov/files/OALJ/PUBLIC/ARB/DECISIONS/ARB_DECISIONS/FDA/17_017A_FDAP.PDF), U.S. Department of Labor, Administrative Review Board, 2020.
+
+* **“In March of 2026 it lost”** [Perdue Farms Inc. v. Chavez-DeRemer, order of March 9, 2026](https://www.carolinajournal.com/wp-content/uploads/2026/03/perdue-whistleblower-73-030926.pdf), U.S. District Court, Eastern District of North Carolina, via Carolina Journal, 2026.
+
+* **“set fire to the mortgage”** [Why This N.C. Farmer Is Fighting to Change the Poultry Production System](https://www.theassemblync.com/news/environment/poultry-farmer-lawsuit-north-carolina/), Inside Climate News, in The Assembly, 2026.
+
+* **“the spread of antibiotic-resistant bacteria”** [Stop using antibiotics in healthy animals to prevent the spread of antibiotic resistance](https://www.who.int/news/item/07-11-2017-stop-using-antibiotics-in-healthy-animals-to-prevent-the-spread-of-antibiotic-resistance), World Health Organization, 2017.
+
 * **“only one buyer, or very few buyers”** [Transparency in Poultry Grower Contracting and Tournaments; Final Rule](https://www.govinfo.gov/content/pkg/FR-2023-11-28/html/2023-24922.htm), USDA, Federal Register, 2023.
+
+* **“about a fifth of contract poultry growers”** [Transparency in Poultry Grower Contracting and Tournaments; Final Rule](https://www.govinfo.gov/content/pkg/FR-2023-11-28/html/2023-24922.htm), USDA, Federal Register, 2023.
+
+* **“gave \$5 million to the committee for the president's”** [Trump Vance Inaugural Committee, FEC Form 13](https://docquery.fec.gov/csv/684/1889684.csv), Federal Election Commission, 2025.
+
+* **“In June of 2026 the government that had arrived”** [Poultry Grower Payment Systems and Capital Improvement Systems; Delay of Effective Date](https://www.govinfo.gov/content/pkg/FR-2026-06-01/pdf/2026-10880.pdf), USDA, Federal Register, 2026.
+
+* **“I remember the day that they started spraying”** [Testimony of Elsie Herring to the House Committee on Energy and Commerce](https://democrats-energycommerce.house.gov/sites/evo-subsites/democrats-energycommerce.house.gov/files/documents/Witness%20Testimony_11.20.19_Herring.pdf), U.S. House of Representatives, 2019.
+
+* **“and the company settled in November of 2020”** [Elsie Herring dies: The hog-farm critic personified environmental justice for many](https://news.yahoo.com/elsie-herring-dies-hog-farm-110000175.html), The News & Observer, in Yahoo News, 2021.
+
+* **“depletes the soil, invites pests and disease, and”** [Agricultural diversification promotes multiple ecosystem services without compromising yield](https://pmc.ncbi.nlm.nih.gov/articles/PMC7673676), Science Advances, 2020.
+
+* **“leading to the loss of topsoil”** [Soils are endangered, but the degradation can be rolled back](https://www.fao.org/newsroom/detail/Soils-are-endangered-but-the-degradation-can-be-rolled-back/), Food and Agriculture Organization, 2015.
+
+* **“What the crop does not take up runs”** [Sources and Solutions: Agriculture](https://www.epa.gov/nutrientpollution/sources-and-solutions-agriculture), U.S. Environmental Protection Agency, 2026.
+
+* **“told to stop watering their lawns”** [Lawn watering ban remains despite Des Moines, Raccoon rivers recording nitrates under EPA drinking standard](https://www.yahoo.com/news/lawn-watering-ban-remains-despite-202908954.html), WHO Des Moines, in Yahoo News, 2025.
+
+* **“and it went on for nearly six weeks”** [CIWW Stage III daily updates](https://ciww.gov/?p=12), Central Iowa Water Works, 2025.
+
+* **“Nearly 80 percent of it came from the farms”** [Polk County research report confirms nitrate in rivers directly tied to agriculture](https://www.yahoo.com/news/polk-county-research-report-confirms-232521328.html), Yahoo News, 2025.
+
+* **“creating dead zones in rivers and oceans”** [Hypoxia](https://oceanservice.noaa.gov/hazards/hypoxia/), NOAA National Ocean Service.
+
+* **“In 2017 it was larger than the state”** [Gulf of Mexico 'dead zone' is the largest ever measured](https://www.noaa.gov/media-release/gulf-of-mexico-dead-zone-is-largest-ever-measured), NOAA, 2017.
+
+* **“dramatic decline in plant and animal species”** [Summary for policymakers of the global assessment report on biodiversity and ecosystem services](https://zenodo.org/records/3553579), IPBES, 2019.
+
+* **“The loss of pollinators, such as bees”** [Pollinator species vital to our food supply are under threat, warn experts](https://www.cam.ac.uk/research/news/pollinator-species-vital-to-our-food-supply-are-under-threat-warn-experts), University of Cambridge, 2016.
+
+* **“Waste from factory farms joins them”** [Concentrated Animal Feeding Operations: EPA Needs More Information and a Clearly Defined Strategy (GAO-08-944)](https://www.gao.gov/products/gao-08-944), U.S. Government Accountability Office, 2008.
 
 * **“A handful of multinational corporations now control”** [How a handful of big agriculture companies have taken over food production](https://www.swissinfo.ch/eng/agribusiness/how-a-handful-of-big-agriculture-companies-have-taken-over-food-production), Swissinfo.
 
 * **“and Syngenta dominate the seed market”** [Two companies accounted for more than half of corn, soybean, and cotton seed sales in 2018–20](https://www.ers.usda.gov/data-products/charts-of-note/107516), USDA Economic Research Service, 2023.
 
 * **“companies like Nutrien and Mosaic controlling”** [Why are dozens of farmers suing fertilizer companies?](https://www.investigatemidwest.org/why-are-dozens-of-farmers-suing-fertilizer-companies/), Investigate Midwest, 2026.
-
-* **“In 2018 and 2019 PepsiCo's company there sued at”** [SC upholds PepsiCo's potato variety registration, says sued farmers can invoke statutory protection](https://www.downtoearth.org.in/agriculture/sc-upholds-pepsicos-potato-variety-registration-says-sued-farmers-can-invoke-statutory-protection), Down To Earth, 2026.
-
-* **“More than half of the farm households in that”** [Indebted India: Over half of farm households still under debt](https://www.downtoearth.org.in/news/economy/indebted-india-over-half-of-farm-households-still-under-debt-78985), Down To Earth, 2021.
 
 * **“They reached this position by buying one another”** [Expanded Intellectual Property Protections for Crop Seeds Increase Innovation and Market Power for Companies](https://www.ers.usda.gov/amber-waves/2023/august/expanded-intellectual-property-protections-for-crop-seeds-increase-innovation-and-market-power-for-companies), USDA Economic Research Service, 2023.
 
@@ -1018,7 +1116,23 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“displacement of traditional seed varieties”** [‘Crop diversity underpins food security’: Scientists flag ‘enormous’ diversity loss](https://www.foodnavigator.com/Article/2021/10/26/Crop-diversity-underpins-food-security-Scientists-flag-enormous-diversity-loss), FoodNavigator, 2021.
 
+* **“in the keeping of a woman named Rahibai Popere”** ['Seed Mother' Rahibai's Story: How She Saved Over 80 Varieties of Native Seeds](https://www.thebetterindia.com/114951/maharashtra-seed-mother-conservation-native-varieties/amp/), Village Square, in The Better India, 2017.
+
+* **“were promoting hybrids and patenting them”** [Woman's push to save healthy indigenous seeds yields honours](https://gulfnews.com/world/asia/india/womans-push-to-save-healthy-indigenous-seeds-yields-honours-1.60836048), Gulf News, 2018.
+
+* **“Deere restricted farmers' ability to repair their own”** [FTC, States Secure Settlement with Deere & Company, Advancing Farmers’ Right to Repair](https://www.ftc.gov/news-events/news/press-releases/2026/07/ftc-states-secure-settlement-deere-company-advancing-farmers-right-repair), Federal Trade Commission, 2026.
+
+* **“In 2018 and 2019 PepsiCo's company there sued at”** [SC upholds PepsiCo's potato variety registration, says sued farmers can invoke statutory protection](https://www.downtoearth.org.in/agriculture/sc-upholds-pepsicos-potato-variety-registration-says-sued-farmers-can-invoke-statutory-protection), Down To Earth, 2026.
+
+* **“More than half of the farm households in that”** [Indebted India: Over half of farm households still under debt](https://www.downtoearth.org.in/news/economy/indebted-india-over-half-of-farm-households-still-under-debt-78985), Down To Earth, 2021.
+
+* **“One of the cousins was Amol Khindkar”** [Climate change raising risk of farmer suicides](https://www.taipeitimes.com/News/world/archives/2025/06/10/2003838370), Agence France-Presse, in Taipei Times, 2025.
+
+* **“Farmer suicides, particularly in countries like India”** [One farmer/farm labourer dies by suicide every hour in India: NCRB data](https://www.downtoearth.org.in/agriculture/one-farmer-farm-labourer-dies-by-suicide-every-hour-in-india-ncrb-data-93184), Down To Earth, 2023.
+
 * **“dumping of cheap agricultural products from developed countries”** [Barking Up the Wrong Tree: Agricultural Subsidies, Dumping and Policy Reform](https://bu.edu/eci/files/2019/06/TWAgSubsidiesBRIDGESMay04.pdf), Bridges (Timothy A. Wise), 2004.
+
+* **“but nobody went hungry”** ['El TLCAN nos destruyó': hija de agricultor mexicano; in Spanish](https://expansion.mx/economia/2017/02/10/hija-del-agricultor-mexicano-el-tlcan-nos-destruyo), CNNMoney, in Expansión, 2017.
 
 * **“What it eats is increasingly processed, high in”** [Manufacturing Epidemics: The Role of Global Producers in Increased Consumption of Unhealthy Commodities Including Processed Foods, Alcohol, and Tobacco](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1001235), PLOS Medicine, 2012.
 
@@ -1026,35 +1140,29 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“greenhouse gas emissions. The transportation of food”** [Food production is responsible for one-quarter of the world's greenhouse gas emissions](https://ourworldindata.org/food-ghg-emissions), Our World in Data.
 
-* **“leading to the loss of topsoil”** [Soils are endangered, but the degradation can be rolled back](https://www.fao.org/newsroom/detail/Soils-are-endangered-but-the-degradation-can-be-rolled-back/), Food and Agriculture Organization, 2015.
-
-* **“What the crop does not take up runs”** [Sources and Solutions: Agriculture](https://www.epa.gov/nutrientpollution/sources-and-solutions-agriculture), U.S. Environmental Protection Agency, 2026.
-
-* **“creating dead zones in rivers and oceans”** [Hypoxia](https://oceanservice.noaa.gov/hazards/hypoxia/), NOAA National Ocean Service.
-
-* **“Waste from factory farms joins them”** [Concentrated Animal Feeding Operations: EPA Needs More Information and a Clearly Defined Strategy (GAO-08-944)](https://www.gao.gov/products/gao-08-944), U.S. Government Accountability Office, 2008.
-
-* **“dramatic decline in plant and animal species”** [Summary for policymakers of the global assessment report on biodiversity and ecosystem services](https://zenodo.org/records/3553579), IPBES, 2019.
-
-* **“The loss of pollinators, such as bees”** [Pollinator species vital to our food supply are under threat, warn experts](https://www.cam.ac.uk/research/news/pollinator-species-vital-to-our-food-supply-are-under-threat-warn-experts), University of Cambridge, 2016.
+* **“In Atwood, in the northwest of Kansas”** ['Get Big Or Get Out' Farming Has Left Kansas Towns Struggling For Survival](https://www.kcur.org/agriculture/2019-10-18/get-big-or-get-out-farming-has-left-kansas-towns-struggling-for-survival), KCUR, 2019.
 
 * **“the work that depended on them closes too”** [The community effects of industrialized farming: Social science research and challenges to corporate farming laws](https://ideas.repec.org/a/spr/agrhuv/v25y2008i2p219-240.html), Agriculture and Human Values, 2008.
+
+* **“The town has lost about a third of its people”** [Atwood, Kansas](https://en.wikipedia.org/wiki/Atwood,_Kansas), Wikipedia, from U.S. Census Bureau figures, 2026.
 
 * **“Those who stay have fewer neighbors, and lose”** [Population & Migration](https://www.ers.usda.gov/topics/rural-economy-population/population-migration), USDA Economic Research Service, 2026.
 
 * **“essential services one at a time”** [Rural Hospital Closures: Affected Residents Had Reduced Access to Health Care Services (GAO-21-93)](https://www.gao.gov/products/gao-21-93), U.S. Government Accountability Office, 2020.
 
-* **“Farmer suicides, particularly in countries like India”** [One farmer/farm labourer dies by suicide every hour in India: NCRB data](https://www.downtoearth.org.in/agriculture/one-farmer-farm-labourer-dies-by-suicide-every-hour-in-india-ncrb-data-93184), Down To Earth, 2023.
-
 * **“Many work in hazardous conditions, with”** [Agriculture Worker Safety and Health](https://www.cdc.gov/niosh/agriculture/about/index.html), CDC, National Institute for Occupational Safety and Health, 2026.
 
 * **“limited access to healthcare or any other protection”** [Findings from the National Agricultural Workers Survey 2021-2022 (Research Report No. 17)](https://www.dol.gov/sites/dolgov/files/ETA/naws/pdfs/NAWS%20Research%20Report%2017.pdf), U.S. Department of Labor, 2023.
+
+* **“a man named Florencio Gueta-Vargas”** [Farmworkers are dying in extreme heat. Few standards exist to protect them](https://www.pbs.org/newshour/health/farmworkers-are-dying-in-extreme-heat-few-standards-exist-to-protect-them), PBS NewsHour, 2021.
 
 * **“some of the people who live among the”** [122 million more people pushed into hunger since 2019 due to multiple crises, reveals UN report](https://www.who.int/news/item/12-07-2023-122-million-more-people-pushed-into-hunger-since-2019-due-to-multiple-crises--reveals-un-report), World Health Organization, 2023.
 
 * **“particularly for children and pregnant women”** [Organophosphate exposures during pregnancy and child neurodevelopment: Recommendations for essential policy reforms](https://pmc.ncbi.nlm.nih.gov/articles/PMC6200179), PLoS Medicine, via PubMed Central, 2018.
 
 * **“decline in the nutritional quality”** [An Alarming Decline in the Nutritional Quality of Foods: The Biggest Challenge for Future Generations' Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC10969708/), Foods (MDPI), 2024.
+
+* **“Not many poultry farmers see that document”** [Why This N.C. Farmer Is Fighting to Change the Poultry Production System](https://www.theassemblync.com/news/environment/poultry-farmer-lawsuit-north-carolina/), Inside Climate News, in The Assembly, 2026.
 
 ## 22. It's Getting Busy Near You!
 

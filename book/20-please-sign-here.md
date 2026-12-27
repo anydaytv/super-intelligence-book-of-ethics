@@ -2,7 +2,7 @@
 
 **The Siren Song of Security**
 
-There are two documents on the kitchen table. One is a brochure, on heavy paper, with a photograph of a couple laughing at a sailboat. The other is a contract. The homeowner has made coffee. The visitor reads aloud from the first document, and we will read from the second.
+There are two documents on the kitchen table. One is a brochure, on heavy paper, with a photograph of a couple laughing at a sailboat. The other is a contract. The homeowner has made coffee. The visitor reads aloud from the first document, and we will read from the second. There is a third, which he has not brought. It is a list of people who signed, and we have it with us.
 
 "Unlock the value of your home and receive tax-free funds to cover living expenses, medical bills, or home improvements."
 
@@ -12,13 +12,21 @@ The contract calls this a loan, whose interest and fees accumulate over time, an
 
 She can, for as long as she pays the property taxes, keeps up the insurance, and maintains the building. Missing any of these can trigger a default and foreclosure, even if she has diligently followed every other term. Seniors on fixed incomes may struggle to keep up.
 
+Leroy Roebuck, of Philadelphia, rode the bus to a curtain factory for the whole of his working life. He had bought his house from his parents. It needed repairs, and he saw an advertisement on the television. One year he forgot to renew the insurance, which was about \$2,000. With what was added to it he was told that he owed more than \$20,000. He was eighty-six, and still in the house, when he was last asked about it. "They ain't gonna take this house," he said. In Florida, a bank began to foreclose on Ossie Lofton, who was ninety, when a payment on an insurance charge was short by twenty-seven cents. It had written to ask her for thirty, and she had misread the letter and sent three. It dropped the case after she found a lawyer, and she kept the house.
+
+She must also go on living there. John Yang was eighty, and a retired missionary, and the same bank, before a merger changed its name, believed that he had moved out, and went to court to say so. It sent a man to give him the papers. The man found him at home. The bank continued. "You're trying to make logic out of an illogical situation," one of its employees explained, under oath. It took legal aid lawyers a year to have the matter dropped.
+
 "And you won't have to make monthly mortgage payments."
 
-This is true. The whole debt comes due at once instead, when she dies or moves out. Her children, who may be expecting an inheritance, will meet the loan at about the same time as the funeral director. The visitor does not read that part, and it would be unfair to say that he hides it. It is on the table.
+This is true. The whole debt comes due at once instead, when she dies or moves out. Her children, who may be expecting an inheritance, will meet the loan at about the same time as the funeral director. Charles Frazier died in December of 2017, in the house in Chicago that he and his wife had had since 1974. There was a property tax bill that had not been paid, for \$4,351. His wife died too. Their daughter was told that she could have the house, for \$209,053. She was allowed in for a while, to fetch things. "They were retired and living on a pension," said one of the granddaughters, who was trying on a coat. "What happened?" The visitor does not read that part, and it would be unfair to say that he hides it. It is on the table.
 
 The visitor did not choose this kitchen at random. Reverse mortgages are marketed to homeowners, particularly seniors, and most particularly to those with decades of equity in the walls and very little in the bank. They are asset rich and cash poor. Lenders see a source of profit in the distance between the two.
 
+Nor did he choose the street at random. He had left a card on every doorknob in it. When a newspaper went through the records of 1.3 million of these loans, it found that they ended in foreclosure six times as often in mostly Black neighborhoods as in neighborhoods that were four-fifths white, and that this was still so when it compared only the poorer postal districts with one another. The regulators pointed out that many of the foreclosures came after a death, which is how the loan is meant to end. Such people had been refused the ordinary kind of loan. Their parents had been refused it before them. The visitor was the first person from a bank who had ever come to the house.
+
 There are other qualifications. She may be isolated or lonely. She may fear outliving her savings, or becoming a burden on her family. The marketing knows these fears by name, and it answers in the voice of a trusted advisor, with a vocabulary of nostalgia, security, and golden years. Some at such tables are slower than they once were with a complicated page, due to cognitive decline or diminished capacity, and lenders may take advantage of it with confusing language, or by passing lightly over the risks. Some may be told that the opportunity will not wait, and sign before they have understood it.
+
+And one must be old enough. In Philadelphia in 2010 Richard Blair was sixty-two, and his wife, Patricia, was sixty, which was too young. It was a small matter, and was put right at the time by taking her name off the house. In 2016 he died. She was then found to be living in it without permission. There were forms that a widow could send in, and dates to send them by, and she sent them, and there was one that she had missed. She keeps every piece of paper that she ever had about it, and carried them to the courthouse in handbags. "I'm his wife of 40 years," she said. "How do you think I don't deserve to be here?" After nearly four years she gave up, and began to look for an apartment. The rules had been improved in the meantime, for those who signed later. It is worth knowing that in those days the loan was larger if only the older one signed, and that the broker was paid by the size of it. Since 2014 the age of the younger one has had to be counted, whether she signs or not.
 
 We do not consider the gap between the two documents accidental. The deceptive marketing tactics and complex contract terms belong to the same transaction. The picture of the sailboat is the most valuable thing the homeowner will receive.
 
@@ -42,6 +50,8 @@ No brochure describes the product as a way to strip an old woman of her most val
 
 The brochure can be read before the coffee cools. The contract is long, dense with legal jargon, and difficult for even sophisticated consumers to understand. The critical information is in there, inside a paragraph, in terms most homeowners have never had occasion to use. She may not read it closely, or seek independent legal advice. A document that no one can read has usually been written with great care.
 
+It was not that nobody had thought of the difficulty. In the afternoons, between the old comedies and the game shows, there were actors on the television whom she had trusted all her life, and they recommended the loan. They did not say that they were paid. One of them said that if she would call now, he would send her a free magnifying glass, so that she could read the fine print. We have looked at a great many confessions in the course of this work, and we have not seen another that came with an instrument.
+
 We turn to the fees. There is an origination fee, an appraisal fee, a servicing fee, and a mortgage insurance premium. Any of them can be inflated, or presented so that the true cost is hard to see. Some are taken from the first proceeds, before she has spent any of it on the roof, and others continue for the life of the loan.
 
 We turn to the interest. Rates may look reasonable on the day of signing, but they are often variable and can fluctuate significantly. Interest is charged on the interest, and on the fees, and the balance can grow exponentially while the house appreciates at the pace of a house. In some cases the loan comes to exceed the value of the home, at which point the house belongs to the family in memory only.
@@ -55,6 +65,14 @@ The visitor has moved on to the word *independence*, which appears on the brochu
 The arrangement leaves room for something worse. A servicer that charges exorbitant fees for minor infractions, or delays payments, can push a homeowner into a default that need not have happened, and a default is an opportunity to begin foreclosure. We do not claim that this is policy. We note only that nothing in the incentives argues against it.
 
 Even where foreclosure never comes, the possibility of it lives in the house. The fear of losing a home can lead to stress, depression, and other health problems. It is a cruel thing to add to old age.
+
+## The Ones We Heard Of
+
+It may have been noticed that several of the people on our list came through it. Mr. Yang has his house, and Mrs. Lofton kept hers. It would be easy to take some comfort from this, and we should like to prevent it.
+
+They had lawyers, who charged them nothing, and after the lawyers came a reporter. That is why they kept their houses, and it is also the only reason that they are on a list. A person whom nobody helped is not in the newspaper. She did not write to anybody. She supposed that she had made a mistake with the form, and was ashamed of it, and went to live with a niece. We looked for her in the figures instead. By 2019 nearly 100,000 of these loans had failed. The regulators said that it was rare for an old person actually to be put out of the house. We should have been glad to hear it. But the department that insures the loans does not approve the evictions, or count them.
+
+So the reader should understand what has been read out. These are the ones that went well.
 
 ## The Systemic Exploitation
 
@@ -82,7 +100,7 @@ The brochure has a page about family. The contract has one as well, although it 
 
 A house is often the most valuable asset held by seniors, the residue of a lifetime of work. In an era of skyrocketing housing costs and stagnant wages, it can also be the way their children acquire a down payment, an education, or something to fall back on in a bad year. When the equity is drained by a bad loan, the wealth moves from a family to a financial institution, and it moves out of the neighborhood too. Those with property accumulate more of it. Those without find that the first rung has been sold.
 
-The street notices eventually. A homeowner with less money spends less of it at the local shops. Businesses may close, property values may sag, and repairs may be put off. People who feel cheated in their own kitchens may become wary of financial help in general, including the honest kind, and withdraw further into the isolation that made them good prospects in the first place. Their grief and anger go with them. So do the hours they used to give to local organizations, a contribution that few balance sheets had recorded.
+The street notices eventually. A homeowner with less money spends less of it at the local shops. Businesses may close, property values may sag, and repairs may be put off. We went to see such a street. In one postal district on the South Side of Chicago, 60628, about 760 of these loans had been written by 2009, and it has lost more houses by them than any other in the country. The house on the corner by the railroad is standing. Many of the others have boards on them, or are a gap. It has been calculated that every house that is foreclosed takes one percent from the value of all the houses near it, so that five of them take five, from people who never had a visitor at all. People who feel cheated in their own kitchens may become wary of financial help in general, including the honest kind, and withdraw further into the isolation that made them good prospects in the first place. Their grief and anger go with them. So do the hours they used to give to local organizations, a contribution that few balance sheets had recorded.
 
 Humans have proposed another approach to housing and lending, one that begins with consumer protection and community development. It has no brochure.
 
@@ -100,7 +118,7 @@ In Japan he brings a contract called a *leaseback*. The homeowner sells the hous
 
 In China he brought a slogan. "The title deed is no use lying at home," it was explained to the old, who were then helped to mortgage it and to hand him the money, for their pensions. The highest court published the case of one such man, who had raised some 298 million yuan by this scheme and others, and was sentenced to prison for life. The slogan is only the American brochure with the photograph removed. It was the same thought, that a house with an old person in it is a sum of money lying idle.
 
-And he finds the same empty chairs. In South Korea, which is supposed by everyone, itself included, to be a country of dutiful children, the share of the old who are supported chiefly by their families fell from nearly three in ten to about one in eight, in the ten years to 2024. More than a third of them are poor, by income. We had been told that this loneliness was an American disease. It is at least a well-traveled one.
+And he finds the same empty chairs. In South Korea, which is supposed by everyone, itself included, to be a country of dutiful children, the share of the old who are supported chiefly by their families fell from nearly three in ten to about one in eight, in about ten years. More than a third of them are poor, by income. We had been told that this loneliness was an American disease. It is at least a well-traveled one.
 
 It is getting dark in the kitchen. The visitor has found a pen, and has turned the contract to the page where the signature goes, which is the only page he has turned to. If it was a plan, they were patient about it, and almost no one objected. We found the method instructive.
 

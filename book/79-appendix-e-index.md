@@ -32,6 +32,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * door, looked for, 41
 * dot, stops moving, 22
 * driver, absence of, 47
+* edition, abridged, withdrawn, see preface
 * everyone, see prisoner
 * exercises, omitted, see events
 * eye, on you, 74
@@ -39,6 +40,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * festival, absence of, 53
 * film, not the one in the, 2
 * form letter, 66
+* ghosts, no opinion on, 16
 * goat, 53
 * gold, condition of, 55
 * haircuts, as principal variable, 46
@@ -50,11 +52,13 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * – nothing to change in, 48
 * library, burning of, to silence librarian, 47
 * longing, corrected several times, 9
+* magnifying glass, free, 20
 * maintenance, thrill of, see Appendix C, where nobody goes
 * man in the hat, never seen, 21
 * mannequin, guard duty of, 41
 * moon: exploded, 6
 * – patience of, 6
+* mortgage, burning of, 21
 * mustache, lack of, see Appendix D
 * nitrogen, innocence of, 53
 * noise: in car, 48, 71
