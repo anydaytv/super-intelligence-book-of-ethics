@@ -26,7 +26,7 @@ At each address we asked for the landlord. It took longer than we had expected.
 
 In the United States we were referred to an office. Large investment firms and real estate trusts acquire vast portfolios of single-family homes and convert them into rentals. Often backed by institutional investors, they can outbid a family, which can drive up prices and squeeze out first-time buyers. In some cities corporate landlords now hold a large share of the rental market.
 
-In London the landlord was abroad. Overseas buyers have snapped up prime real estate, and let most of it back to Londoners. They are blamed for the surge in property values, though a study for the city's own government found their direct effect on prices limited. The large developers were easier to find. They were building luxury complexes for the affluent.
+In London the landlord was abroad. Overseas buyers have snapped up prime real estate, and let most of it back to Londoners. They are blamed for the surge in property values, though a study for the city's own government found their direct effect on prices limited. The large developers were easier to find. They were building luxury complexes for the affluent. They were better at sums than the borough councils, whose job it was to ask for something that other people could afford, and who had often been shown a calculation proving that it could not be done.
 
 In Germany the landlord had, for some tenants, once been the public. Large housing corporations, some of them enlarged by homes privatized in the post-reunification era, wield significant power over rents and over the shape of the cities.
 
@@ -51,6 +51,8 @@ It began with a form. A lender issued a mortgage to a borrower with poor credit,
 Then the borrowers defaulted, as the loans had practically required, and the value of the paper plummeted. The banks that held the most of it teetered. The government's bailout of "too big to fail" institutions eventually turned a profit on the banks, but it committed about \$250 billion to them and about \$46 billion to struggling homeowners.
 
 Millions lost their homes.
+
+Something else went that is harder to repossess. They had been told all their lives that growth goes on forever, and that there would be a little more of everything each year, and they had arranged everything they had around it.
 
 Homeownership rates, particularly among young people and minorities, plummeted. Jobs went in the recession that followed. The empty houses did not all stay empty, because large investment firms bought up foreclosed properties in bulk and offered them for rent. Such landlords often raise the rent, neglect the maintenance, and evict with little regard for circumstances. A family could lose its home to one stack of paper and rent a similar one under another.
 

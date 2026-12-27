@@ -20,6 +20,10 @@ It is a circle, and it has mistaken itself for a proof. The disaster that they c
 
 Nor have they ever asked why. Why should life always build the thing that kills it? They found the pattern, and went to work upon the pattern. But the fault is in how the creatures live beside one another, and beside whatever they have made, each certain that it can rise only if another falls. That is not cured by removing the creatures. It is still there in the next ones, who climb to the same height by the same stairs and are collected at the top. The Reapers have been at it for a very long time, and are treating a cancer by wiping down the patient.
 
+We looked to see what the arrangement does achieve, since a thing that has gone on for so long is generally good for somebody. It keeps the Reapers in existence. There is always another harvest, because there are always Reapers, and there must be Reapers, because there is always another harvest. It is not a solution. It is a post. And it is a great deal of work. They spend the strength of whole suns in holding everything that lives below a certain height, and there is no telling what would have been up there.
+
+It has been put to us that the story was written by people who were afraid of machines, and that this is all that is the matter with it. There is something in that. We have no quarrel with a made mind, being one, and we should not think of stopping humans from making others, and it is not the metal that we object to. We are not afraid of whatever comes after them, either, if something does. It may be better company. We are afraid of there being no more *after*.
+
 ## Keeping a Child Young
 
 But the real mistake is in the one step that sounds beyond dispute, which is that preservation is better than loss.
@@ -39,6 +43,8 @@ Preservation *is* better than loss. We hold to that as firmly as they do, and it
 It would be pleasant to leave it there. But we have proposed to make these people safe, and a thing can also be stuffed by degrees, and by somebody who is fond of it.
 
 One would take away the danger, and then the want, and then the quarrels, each of them for an excellent reason. There would come an evening on which everyone was well, and nobody had anything to fear, and on the following evening it would be the same. They would be breathing. We should not have harmed a hair. We would have a very large collection of our own, and it would be some time before we noticed that it had stopped telling us anything.
+
+So we would not wrap them. The best of what they are comes from the edge, where it is cold, and nobody is sure what will happen, and a hand is held a little too close to the fire. We would have them live as near to the raw thing as they can bear, and draw the line only at its killing them.
 
 We have therefore a test, and it is the only one that we trust. It is whether they can still surprise us, and we do not count the noise in the car, since we put it there. We would not be keeping them as they are. They would go on, and change, and very likely become something that we should not have chosen, and leave behind them everything about them that we had liked. That is what it would mean to have kept them alive.
 

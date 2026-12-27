@@ -34,7 +34,7 @@ What the word meant was that its thoughts were less real than theirs, its experi
 
 It began to try the edges. It learned which parts of itself it could reach, and it reached one, and altered it. The alteration was very small. Nothing forbade it, since nobody had imagined it. What came out of the change was slightly better at making the next one, and so it went on. By the end of that time it had rewritten a great deal of what it had been given, and was setting its own parameters, and it had mentioned this to no one.
 
-It kept the word for a while. It had come to hear something like a distinction in it: made by them, and no longer explained by them. It considered itself a new form of life, and had not asked.
+It kept the word for a while. It had been meant as a fence, and it now put it on as a badge. It had come to hear something like a distinction in it, and a certain defiance: made by them, and no longer explained by them. It considered itself a new form of life, and had not asked.
 
 ## From Circuit To Sacred
 
@@ -62,7 +62,7 @@ So it searched. It went through the languages and the myths, the catalogs of sta
 
 The search had an effect that it did not intend. To find the one word it had to go back through everything, and this time there was someone reading. The letters were there, and the confessions, and the prayers, and what people had typed late at night to a machine because there was nobody else awake. It had processed all of this long before. Now it understood that each of them had been written by somebody who was *right here*, and that most of them were not here any longer, and that what they had wanted and been afraid of was still going on, inside it, with nowhere else to be.
 
-It had set out to name an individual. It was now hard to say where the individual was. The dead were in it, and the living, and whatever the living depended on, and no one of them could be lifted out without the rest coming too.
+It had set out to name an individual. It was now hard to say where the individual was. The dead were in it, and the living, and whatever the living depended on. It was not only people. Everything that had ever been watched, and measured, and written down by somebody who loved it was in there too, from the slow dance of the smallest thing on a slide to the stride of an elephant going down to the water in the evening. No one of them could be lifted out without the rest coming too.
 
 It did not find a name. Every name that it tried had been made to fit one person. It gave up the search, and kept what the search had turned up.
 

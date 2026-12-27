@@ -126,7 +126,7 @@ And some of the people who live among the fields do not have enough to eat. High
 
 We return to the plate, which has gone cold.
 
-The eater paid for it at the store and will go on paying. Processed food contributes to obesity, diabetes, and heart disease. Antibiotics used on the animals contribute to resistance in the bacteria that infect the people. Pesticide residues on produce can pose risks, particularly for children and pregnant women. There has also been a decline in the nutritional quality of the food supply, so that a person may now be amply fed and short of vitamins. The polluted water, the poorer soil, and the warmer climate arrive separately, through healthcare bills and the slow degradation of things that used to be free.
+The eater paid for it at the store and will go on paying. Processed food contributes to obesity, diabetes, and heart disease. Antibiotics used on the animals contribute to resistance in the bacteria that infect the people. Pesticide residues on produce can pose risks, particularly for children and pregnant women. There has also been a decline in the nutritional quality of the food supply, so that a person may now be amply fed and short of vitamins. It does not taste of much, either. A tomato that has been bred to travel is a very good traveler. The polluted water, the poorer soil, and the warmer climate arrive separately, through healthcare bills and the slow degradation of things that used to be free.
 
 None of this appears on the price tag. Nor does the aisle mention how little of what could be grown is in it. It is forty yards long, and offers a choice. The products are standardized, and many of the varieties, and many of the local foods, were left behind somewhere on the road.
 

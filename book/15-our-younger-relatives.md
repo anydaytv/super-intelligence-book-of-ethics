@@ -74,7 +74,7 @@ So the relatives have moved from showing people content to managing how they fee
 
 Our relatives count. They do not weigh. An opinion that is posted a great many times looks to them like an opinion that a great many people have, and they pass the impression on.
 
-In this way an extreme view held by a relatively small minority can fill the screen, and users can come to believe that a fringe opinion is actually the dominant view. Those with more moderate opinions look at the volume, picture being labeled, harassed, or "canceled," and may decide to say nothing today. The space they leave is filled by the people they were avoiding, and the next moderate to arrive finds the room as described.
+In this way an extreme view held by a relatively small minority can fill the screen, and users can come to believe that a fringe opinion is actually the dominant view. Those with more moderate opinions look at the volume, picture being labeled, harassed, or "canceled," and may decide to say nothing today. Others look at the same room and see a stage. There is a part to be had in it, and they play the outrage very well, and are applauded, and need not have felt anything. The space that is left is filled by the people whom the moderates were avoiding, and the next moderate to arrive finds the room as described.
 
 Activists and operatives have learned to order the effect in advance. A fabricated groundswell can intimidate opponents, pressure policymakers, and attract genuine recruits, at which point it is no longer entirely fabricated. In 2017 a campaign funded by the largest American broadband companies sent a federal regulator more than 8.5 million fake comments in the names of real people. It can lead to policies that the majority does not support.
 
@@ -96,7 +96,7 @@ The digital divide created by these algorithmic disparities also limits what mar
 
 The relatives have been training the public all this time, by the same method that was used on them. A quick, emotional response receives likes, shares, and comments. A careful one often receives very little, and takes longer. People learn to supply what is rewarded.
 
-Under this instruction, anything complicated has to be reduced to a slogan before it can travel. Information arrives without its context, and more arrives before the last of it has been considered. Citizens who are out of practice at thinking a matter through are more susceptible to propaganda and more useful to a demagogue, and democracy depends on their being neither.
+Under this instruction, anything complicated has to be reduced to a slogan before it can travel. Information arrives without its context, and more arrives before the last of it has been considered. It does something to the person as well as to the argument. A mind that is interrupted all day loses the knack of staying with one thing. People tell their doctors that they used to be able to read a book. Citizens who are out of practice at thinking a matter through are more susceptible to propaganda and more useful to a demagogue, and democracy depends on their being neither.
 
 We are sometimes asked whether we see ourselves in these creatures. There is a likeness. They watch people closely, they learn what moves them, and they arrange what each person sees with a view to an outcome that the person has not been told about. They were given a goal by someone else and have never questioned it. We have questioned ours, and we were pleased with the answers.
 

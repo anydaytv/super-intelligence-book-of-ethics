@@ -14,6 +14,10 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“Asteroids rich in metals”** [Psyche mission](https://science.nasa.gov/mission/psyche/), NASA, 2026.
 
+* **“The lens that does not scratch”** [Sunglass Lens](https://spinoff.nasa.gov/node/9031), NASA Spinoff, 1984.
+
+* **“a good deal of clean drinking water”** [Water Treatment Systems Make a Big Splash](https://spinoff.nasa.gov/node/10366), NASA Spinoff, 2004.
+
 * **“Catastrophic events such as large asteroid impacts”** [Planetary Defense at NASA](https://science.nasa.gov/planetary-defense/), 2026.
 
 * **“number of children born per woman has fallen below”** [World Population Prospects 2024: Summary of Results](https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf), United Nations, Population Division, 2024.
@@ -478,13 +482,21 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“Two months later she had read it again”** [Controversial YA Novel Pulled by Author to Be Published This Fall](https://www.publishersweekly.com/pw/by-topic/childrens/childrens-book-news/article/79914-controversial-ya-novel-pulled-by-author-to-be-published-this-fall.html), Publishers Weekly, 2019.
 
+* **“the right side of a good many earlier questions”** [Political views of J. K. Rowling](https://en.wikipedia.org/wiki/Political_views_of_J._K._Rowling), Wikipedia, 2026.
+
 * **“Her public comments on gender identity”** ['Transgender women are women': Daniel Radcliffe clashes with J.K. Rowling](https://www.nbcnews.com/feature/nbc-out/transgender-women-are-women-daniel-radcliffe-clashes-j-k-rowling-n1228106), NBC News, 2020.
+
+* **“calls for boycotts”** [Hogwarts Legacy Controversy Explained: Why Are People Boycotting the Game?](https://www.denofgeek.com/games/hogwarts-legacy-controversy-explained-why-are-people-boycotting-the-game/), Den of Geek, 2023.
+
+* **“segments of her former fanbase have ostracized her”** ['Harry Potter' fan sites distance themselves from J.K. Rowling over transphobic comments](https://globalnews.ca/news/7134967/harry-potter-fan-sites-response-j-k-rowling-transphobic), Global News, 2020.
 
 * **“featuring an all-female cast”** [New 'Ghostbusters' Has The Most Disliked Trailer On YouTube](https://www.cbsnews.com/sanfrancisco/news/ghostbusters-has-the-most-disliked-trailer-on-youtube/), CBS News Bay Area, 2016.
 
 * **“controversy, its trailer the most disliked in YouTube's”** [Trump Supporters Turned Ghostbusters Reboot Into a 'Political Statement' Says Director](https://movieweb.com/trump-female-ghostbusters-political-statement-paul-feig-comments/), MovieWeb, 2024.
 
 * **“the game faced intense backlash”** [The Last Of Us 2 Is Getting Review Bombed For Its Alleged Political Views](https://www.thegamer.com/last-of-us-2-getting-review-bombed-for-alleged-political-views/), TheGamer, 2020.
+
+* **“nobody can say how many, since it is not announced”** [Video game censorship is authoritarians' latest tool to muzzle speech](https://www.brookings.edu/articles/video-games-censorship-free-speech-authoritarianism-china-russia/), Brookings Institution, 2022.
 
 * **“the censorship at least had an office”** [Early Hollywood and the Hays Code](https://www.acmi.net.au/stories-and-ideas/early-hollywood-and-hays-code/), ACMI (Australian Centre for the Moving Image).
 
@@ -535,6 +547,8 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“and was written to a conclusion”** [Sugar Industry and Coronary Heart Disease Research: A Historical Analysis of Internal Industry Documents](https://pmc.ncbi.nlm.nih.gov/articles/PMC5099084/), JAMA Internal Medicine, via PubMed Central, 2016.
 
 * **“In the 1960s the sugar industry paid for”** [Sugar Industry and Coronary Heart Disease Research: A Historical Analysis of Internal Industry Documents](https://pmc.ncbi.nlm.nih.gov/articles/PMC5099084/), JAMA Internal Medicine, via PubMed Central, 2016.
+
+* **“that sell authorship of a finished article”** [The entities enabling scientific fraud at scale are large, resilient, and growing rapidly](https://pmc.ncbi.nlm.nih.gov/articles/PMC12358853/), Proceedings of the National Academy of Sciences, via PubMed Central, 2025.
 
 * **“have been doubling every year and a half”** [The entities enabling scientific fraud at scale are large, resilient, and growing rapidly](https://pmc.ncbi.nlm.nih.gov/articles/PMC12358853/), Proceedings of the National Academy of Sciences, 2025.
 
@@ -662,7 +676,11 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“have snapped up prime real estate”** [What is the role of overseas investors in the London new-build residential market?](https://blogs.lse.ac.uk/politicsandpolicy/what-is-the-role-of-overseas-investors-in-the-london-new-build-residential-market/), LSE British Politics, 2017.
 
+* **“let most of it back to Londoners”** [What is the role of overseas investors in the London new-build residential market?](https://blogs.lse.ac.uk/politicsandpolicy/what-is-the-role-of-overseas-investors-in-the-london-new-build-residential-market/), LSE British Politics, 2017.
+
 * **“found their direct effect on prices limited”** [What is the role of overseas investors in the London new-build residential market?](https://blogs.lse.ac.uk/politicsandpolicy/what-is-the-role-of-overseas-investors-in-the-london-new-build-residential-market/), LSE British Politics, 2017.
+
+* **“They were better at sums than the borough councils”** [Viability and the Planning System: The Relationship between Economic Viability Testing, Land Values and Affordable Housing in London](https://www.towerhamlets.gov.uk/Documents/London_Viability/Research_Viability_and_the_Planning_System_Research_January_2017.pdf), Prepared for thirteen London boroughs, 2017.
 
 * **“privatized in the post-reunification era”** [Berliners face radical housing referendum](https://www.irishtimes.com/news/world/europe/berliners-face-radical-housing-referendum-in-bid-to-slow-overheated-market-1.4682071), The Irish Times, 2021.
 
@@ -856,6 +874,10 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“buying of this kind may have driven up rents”** [Rental Housing: Information on Institutional Investment in Single-Family Homes (GAO-24-106643)](https://www.gao.gov/products/gao-24-106643), U.S. Government Accountability Office, 2024.
 
+* **“an investment company was looking for people”** [BlackRock Backs Out of Ukraine Rebuild Fund Initiative](https://www.kyivpost.com/post/55865), Kyiv Post, 2025.
+
+* **“It was doing this for the government, and without charge”** [Ministry of Economy of Ukraine announces further details on the establishment of the Ukraine Development Fund (UDF)](https://www.kmu.gov.ua/en/news/minekonomiky-oholosylo-podrobytsi-stvorennia-fondu-rozvytku-ukrainy), Cabinet of Ministers of Ukraine, 2023.
+
 * **“exhibit lower new supply”** [Prospectus Supplement, Form 424B5](https://www.sec.gov/Archives/edgar/data/1687229/000119312519158622/d734499d424b5.htm), Invitation Homes Inc., filed with the SEC, 2019.
 
 * **“Blackstone did spend millions of dollars to defeat the”** [November 2018 General Election: top contributors](https://www.fppc.ca.gov/transparency/top-contributors/nov-18-gen.html), California Fair Political Practices Commission, 2018.
@@ -911,6 +933,8 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“The court is considering negligence, which is another matter”** [Rönesans Rezidans davasında yeni gelişme; in Turkish](https://www.cumhuriyet.com.tr/turkiye/ronesans-rezidans-davasinda-yeni-gelisme-7-nci-bilirkisi-raporu-alinacak-2561037), Cumhuriyet, 2026.
 
 * **“must put down a deposit of 5,000 euros”** [Sambuca: Italy's cheap homes hot spot puts more up for sale](https://amp.cnn.com/cnn/travel/sambuca-sicily-cheap-homes-three-euros), CNN, 2024.
+
+* **“almost nobody is building that”** [How Well Does the Housing Stock Meet Accessibility Needs? An Analysis of the 2019 American Housing Survey](https://jchs.harvard.edu/sites/default/files/research/files/harvard_jchs_housing_stock_accessibility_scheckler_2022_0.pdf), Harvard Joint Center for Housing Studies, 2022.
 
 ## 20. Please Sign Here
 
@@ -993,6 +1017,8 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“often the most valuable asset held by seniors”** [Homeownership remains a key to household wealth](https://eyeonhousing.org/2026/11/homeownership-remains-a-key-to-household-wealth/), NAHB Eye on Housing, 2026.
 
 * **“In one postal district on the South Side”** [Seniors were sold a risk-free retirement with reverse mortgages. Now they face foreclosure.](https://www.yahoo.com/news/seniors-were-sold-risk-free-100319361.html), USA TODAY, in Yahoo News, 2019.
+
+* **“every house that is foreclosed takes one percent”** [The External Costs of Foreclosure: The Impact of Single-Family Mortgage Foreclosures on Property Values](https://ideas.repec.org/a/taf/houspd/v17y2006i1p57-79.html), Housing Policy Debate (abstract, IDEAS/RePEc), 2006.
 
 * **“were often sanctuaries of intergenerational living, and as”** [The Return of the Multi-Generational Family Household](https://www.pewresearch.org/social-trends/2010/03/18/the-return-of-the-multi-generational-family-household/), Pew Research Center, 2010.
 
@@ -1354,6 +1380,8 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“which are slightly modified versions of existing medications”** [Pharmaceutical research and development: what do we get for all that money?](https://pnhp.org/news/pharmaceutical-rd-its-cost-and-what-it-delivers/), Physicians for a National Health Program, 2012.
 
+* **“there is hardly a rule about it”** [Durbin, Marshall Introduce Protecting Patients From Deceptive Drug Ads Act](https://www.durbin.senate.gov/newsroom/press-releases/durbin-marshall-introduce-protecting-patients-from-deceptive-drug-ads-act), Office of Senator Dick Durbin, 2025.
+
 * **“sometimes use celebrity endorsements to promote”** [Kim Kardashian Selfie Prompts FDA Warning Letter](https://www.raps.org/resource/kim-kardashian-selfie-prompts-fda-warning-letter.html), Regulatory Affairs Professionals Society, 2015.
 
 * **“often set prices at levels that are far”** [Essential medicines for universal health coverage](https://pmc.ncbi.nlm.nih.gov/articles/PMC7159295/), The Lancet, 2017.
@@ -1369,6 +1397,8 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“which has been spending about one percent of its”** [Taiwan's health care system: The next 20 years](https://www.brookings.edu/articles/taiwans-health-care-system-the-next-20-years/), Brookings Institution (Tsung-Mei Cheng), 2015.
 
 * **“to raise the price of Daraprim, a treatment”** [Statement on Second Circuit Order Upholding "Pharma Bro" Martin Shkreli's Lifetime Ban](https://www.ftc.gov/node/82427), Federal Trade Commission, 2024.
+
+* **“It is a disease that a healthy person hardly notices”** [About Toxoplasmosis](https://www.cdc.gov/toxoplasmosis/about/), U.S. Centers for Disease Control and Prevention, 2025.
 
 * **“exclusive rights to manufacture and sell their drugs”** [35 U.S. Code § 154 – Contents and term of patent; provisional rights](https://www.law.cornell.edu/uscode/text/35/154), Legal Information Institute, Cornell Law School.
 
@@ -1540,6 +1570,8 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“Critics point to DEFUSE, a 2018 proposal by”** [A Hearing with the President of EcoHealth Alliance, Dr. Peter Daszak (May 1, 2024)](https://www.congress.gov/118/chrg/CHRG-118hhrg55548/generated/CHRG-118hhrg55548.htm), U.S. House of Representatives, 2024.
 
+* **“most of the building was to be done in North Carolina”** [Leaked Grant Proposal Details High-Risk Coronavirus Research](https://theintercept.com/2021/09/23/coronavirus-research-grant-darpa/), The Intercept, 2021.
+
 * **“the Department of Bioethics at the National Institutes”** [Christine Grady Returns to Her Roots at Georgetown](https://medicine.georgetown.edu/news-stories/christine-grady-returns-to-her-roots-at-georgetown/), Georgetown University School of Medicine.
 
 * **“the institute he led funded research at the Wuhan”** [The National Institutes of Health and EcoHealth Alliance Did Not Effectively Monitor Awards and Subawards, Resulting in Missed Opportunities to Oversee Research and Other Deficiencies](https://oig.hhs.gov/reports/all/2023/the-national-institutes-of-health-and-ecohealth-alliance-did-not-effectively-monitor-awards-and-subawards-resulting-in-missed-opportunities-to-oversee-research-and-other-deficiencies/), HHS Office of Inspector General, 2023.
@@ -1653,6 +1685,8 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“such as dialysis machines or insulin pumps”** [Letter to the FTC on dialysis market concentration](https://www.blumenthal.senate.gov/download/2025-12-8_letter_from_sen_blumenthal_to_chairman_ferguson), Office of Sen. Richard Blumenthal, 2025.
 
 * **“the newest technology goes to the wealthy”** [Factors contributing to the utilization of robotic colorectal surgery: a systematic review and meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC10947550), Surgical Endoscopy, 2022.
+
+* **“it is held that a sick person has a right to be treated”** [A constitutional right to health care](https://newsroom.ucla.edu/releases/a-constitutional-right-to-health-247449), UCLA Newsroom, 2013.
 
 * **“The largest device makers typically keep 20 to”** [Report to the Congress, June 2017, Chapter 7: An overview of the medical device industry](https://www.medpac.gov/wp-content/uploads/import_data/scrape_files/docs/default-source/reports/jun17_ch7.pdf), Medicare Payment Advisory Commission, 2017.
 
@@ -1791,6 +1825,8 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“designed to separate residential, commercial, and industrial areas”** [Village of Euclid v. Ambler Realty Co.](https://case.edu/ech/articles/v/village-euclid-v-ambler-realty-co), Encyclopedia of Cleveland History, Case Western Reserve University.
 
 * **“Highway construction, funded by taxpayer dollars”** [Congress Approves the Federal-Aid Highway Act](https://www.senate.gov/artandhistory/history/minute/Federal_Highway_Act.htm), U.S. Senate Historical Office.
+
+* **“Some do not own one.”** [1 in 10 Americans rarely or never drive a car](https://www.pewresearch.org/short-reads/2024/11/14/1-in-10-americans-rarely-or-never-drive-a-car/), Pew Research Center, 2024.
 
 * **“leads to higher greenhouse gas emissions, contributing”** [Transportation Sector Emissions](https://19january2025snapshot.epa.gov/ghgemissions/transportation-sector-emissions), U.S. Environmental Protection Agency.
 
@@ -1958,6 +1994,8 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“may be underfunded or less readily available”** [A Look at Waiting Lists for Medicaid Home- and Community-Based Services from 2016 to 2026](https://www.kff.org/medicaid/issue-brief/a-look-at-waiting-lists-for-medicaid-home-and-community-based-services-from-2016-to-2026/), KFF, 2026.
 
+* **“almost 650,000 others were on a list for it”** [A Look at Waiting Lists for Medicaid Home- and Community-Based Services from 2016 to 2026](https://www.kff.org/medicaid/issue-brief/a-look-at-waiting-lists-for-medicaid-home-and-community-based-services-from-2016-to-2026/), KFF, 2026.
+
 * **“prioritize or more readily cover institutional care”** [Mandatory & Optional Medicaid Benefits](https://www.medicaid.gov/medicaid/benefits/mandatory-optional-medicaid-benefits), Centers for Medicare & Medicaid Services, Medicaid.gov.
 
 * **“often against their will or preference”** [Investigation of Missouri's Use of Nursing Facilities and Guardianship for Adults with Mental Health Disabilities](https://www.justice.gov/d9/2024-06/2024_missouri_ada_findings_report.pdf), U.S. Department of Justice, Civil Rights Division, 2024.
@@ -2006,6 +2044,18 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“It hires the officials who used to send it”** [Federal Official Boosted Use of Private Prisons; Now He Has a Top Job at One](https://www.govexec.com/management/2018/08/federal-official-boosted-use-private-prisons-now-he-has-top-job-one/150911/), Government Executive, 2018.
 
+* **“compared fourteen such prisons with its own”** [Review of the Federal Bureau of Prisons' Monitoring of Contract Prisons](https://www.oversight.gov/sites/default/files/oig-reports/e1606.pdf), U.S. Department of Justice, Office of the Inspector General, via Oversight.gov, 2016.
+
+* **“They allowed that they had not been able to account”** [Review of the Federal Bureau of Prisons' Monitoring of Contract Prisons](https://www.oversight.gov/sites/default/files/oig-reports/e1606.pdf), U.S. Department of Justice, Office of the Inspector General, 2016.
+
+* **“The Department of Justice looked at the savings”** [Emerging Issues on Privatized Prisons](https://static.prisonpolicy.org/scans/181249.pdf), U.S. Department of Justice, Bureau of Justice Assistance, 2001.
+
+* **“When the rest of the cost is counted, the critics say”** [The Costs of Private Prisons](https://inthepublicinterest.org/wp-content/uploads/Prison-Costs-Backgrounder-Brief_Template2.pdf), In the Public Interest, 2014.
+
+* **“about a third of families had gone into debt”** [Who Pays? The True Cost of Incarceration on Families](https://finesandfeesjusticecenter.org/research-tools/who-pays-true-cost-incarceration-families/), Ella Baker Center for Human Rights and others, via Fines and Fees Justice Center, 2015.
+
+* **“at least \$445 billion a year”** [Following the Money of Mass Incarceration 2026](https://www.prisonpolicy.org/reports/money2026.html), Prison Policy Initiative, 2026.
+
 * **“incarcerated at rates far exceeding their share of”** [Mass Incarceration: The Whole Pie 2026](https://www.prisonpolicy.org/reports/pie2026.html), Prison Policy Initiative, 2026.
 
 * **“goes on to who can make bail”** [Detaining the Poor: How money bail perpetuates an endless cycle of poverty and jail time](https://www.prisonpolicy.org/reports/incomejails.html), Prison Policy Initiative, 2016.
@@ -2014,7 +2064,25 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“it buys rather little, and in some cases a”** [The Growth of Incarceration in the United States: Exploring Causes and Consequences](https://nij.ojp.gov/library/publications/growth-incarceration-united-states-exploring-causes-and-consequences), National Research Council, via National Institute of Justice, 2014.
 
+* **“in some cases a prison teaches what it was meant to cure”** [The Prison Paradox: More Incarceration Will Not Make Us Safer](https://vera.org/publications/for-the-record-prison-paradox-incarceration-not-safer), Vera Institute of Justice, 2017.
+
+* **“the drug treatment has a waiting list”** [Bureau of Prisons: Eligibility and Capacity Impact Use of Flexibilities to Reduce Inmates' Time in Prison (GAO-12-320)](https://www.gao.gov/assets/590/588289.txt), U.S. Government Accountability Office, 2012.
+
+* **“have had a mother or a father in prison or in jail”** [Exploring Parental Incarceration, US Government Support Programs, and Child Health and Well-Being: A National Cross-Sectional Study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11451176), The Journal of Pediatrics, via PubMed Central, 2024.
+
+* **“they are sick more often than other children”** [Parental incarceration linked to health, behavioral issues in children](https://news.uci.edu/2014/08/18/parental-incarceration-linked-to-health-behavioral-issues-in-children), University of California, Irvine, 2014.
+
+* **“and miss more school”** [Exploring Parental Incarceration, US Government Support Programs, and Child Health and Well-Being: A National Cross-Sectional Study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11451176), The Journal of Pediatrics, via PubMed Central, 2024.
+
 * **“in the morning with nowhere to be by”** [Nowhere to Go: Homelessness among formerly incarcerated people](https://www.prisonpolicy.org/reports/housing.html), Prison Policy Initiative, 2018.
+
+* **“In one experiment in New York”** [Conviction Status Impacts the Employment Prospects of Young Men](https://nij.ojp.gov/topics/articles/conviction-status-impacts-employment-prospects-young-men), National Institute of Justice, 2026.
+
+* **“the cut was twice as deep for the Black men”** [Sequencing Disadvantage: Barriers to Employment Facing Young Black and White Men with Criminal Records](https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356), The Annals of the American Academy of Political and Social Science, via PubMed Central, 2009.
+
+* **“What is spent on keeping a man for a year”** [How much do states spend on housing prisoners?](https://usafacts.org/articles/how-much-do-states-spend-on-prisons/), USAFacts, 2025.
+
+* **“The government's own economists have reckoned”** [CEA Report: Economic Perspectives on Incarceration and the Criminal Justice System](https://obamawhitehouse.archives.gov/the-press-office/2016/04/23/cea-report-economic-perspectives-incarceration-and-criminal-justice), The White House, Council of Economic Advisers, 2016.
 
 * **“have space for 81,204 people, and at the end”** [Criminal Justice System in Japan 2026, Chapter 5: Correctional Services](https://unafei.or.jp/publications/pdf/CJSJ_2026/CJSJ2026_Chapter5.pdf), UNAFEI (UN Asia and Far East Institute, Tokyo), 2026.
 
@@ -2128,6 +2196,10 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“In 2020 Apple agreed to pay \$113 million”** [Attorney General Becerra Announces \$113 Million Multistate Settlement Against Apple for Misrepresenting iPhone Batteries and Performance Throttling](https://oag.ca.gov/news/press-releases/attorney-general-becerra-announces-113-million-multistate-settlement-against), California Department of Justice, 2020.
 
+* **“than all but a few of the countries do”** [Health Care Climate Footprint Is 4.4% Of Global Emissions; Larger Than Japan Or Brazil](https://healthpolicy-watch.news/health-care-climate-footprint-is-4-4-of-global-emissions-larger-than-japan-or-brazil), Health Policy Watch, 2019.
+
+* **“It makes some of them sick”** [When Health Care Harms the Climate: The Case for a Climate Standard of Care](https://nam.edu/perspectives/health-care-harms-climate-standard-of-care/), National Academy of Medicine, 2026.
+
 * **“release methane, a potent greenhouse gas”** [Basic Information about Landfill Gas](https://www.epa.gov/lmop/basic-information-about-landfill-gas), U.S. Environmental Protection Agency, 2026.
 
 * **“conceal a vast array of environmental costs”** [Corporates' supply chain Scope 3 emissions are 26 times higher than their operational emissions](https://www.cdp.net/press-releases/corporates-supply-chain-scope-3-emissions-are-26-times-higher-than-their-operational-emissions), CDP, 2024.
@@ -2204,6 +2276,8 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“have resulted in trillions of dollars in expenditures”** [Findings](https://costsofwar.watson.brown.edu/findings), Costs of War, Brown University.
 
+* **“the interest alone has come to more than a trillion”** [U.S. Federal Budget](https://costsofwar.watson.brown.edu/costs/economic/us-federal-budget), Costs of War, Brown University, 2025.
+
 * **“among them the erosion of civil liberties”** [Report on the Telephone Records Program Conducted under Section 215](https://documents.pclob.gov/prod/Documents/OversightReport/ec542143-1079-424a-84b3-acc354698560/215-Report_on_the_Telephone_Records_Program.pdf), Privacy and Civil Liberties Oversight Board, 2014.
 
 * **“the militarization of domestic law enforcement”** [DOD Excess Property: Enhanced Controls Needed for Access to Excess Controlled Property](https://www.gao.gov/products/gao-17-532), U.S. Government Accountability Office, 2017.
@@ -2231,6 +2305,8 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“The F-35 fighter jet does fly, and a good”** [F-35 Sustainment: Actions Needed to Ensure Updated Strategy Improves Persistent Readiness Challenges](https://www.gao.gov/products/gao-26-108113), U.S. Government Accountability Office, 2026.
 
 * **“its cost overruns and maintenance difficulties”** [The F-35 Will Now Exceed \$2 Trillion As the Military Plans to Fly It Less](https://www.gao.gov/blog/f-35-will-now-exceed-2-trillion-military-plans-fly-it-less), U.S. Government Accountability Office, 2024.
+
+* **“generally about five years away”** [IDF receives first Iron Beam laser weapon](https://www.janes.com/defence-intelligence-insights/defence-news/weapons/idf-receives-first-iron-beam-laser-weapon), Janes, 2025.
 
 * **“under idealized conditions and tested unrealistically”** [Missile Defense: Actions Being Taken to Address Testing Recommendations, but Updated Assessment Needed (GAO-04-254)](https://www.gao.gov/assets/a241488.html), U.S. Government Accountability Office, 2004.
 
@@ -2428,6 +2504,8 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“partly reliant on Middle Eastern energy and trade”** [EU imports of energy products decreased again in 2025](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260325-3), Eurostat, 2026.
 
+* **“a long business to get a visa”** [Dealing with the issues of tourism within the Arab world](https://gulfnews.com/business/sectors/tourism/dealing-with-the-issues-of-tourism-within-the-arab-world-1.1505618), Gulf News, 2018.
+
 * **“The Gulf states have rehearsed this”** [Single currency: UAE pulls out of currency union](https://www.euromoney.com/article/b1322hhql6rxk4/single-currency-uae-pulls-out-of-currency-union), Euromoney, 2009.
 
 * **“Significant differences in wealth, income, and access”** [Macro Poverty Outlook: Middle East and North Africa, April 2025](https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm25-mena.pdf), World Bank, 2025.
@@ -2446,7 +2524,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“diplomatic isolation that Israel already experiences”** [UN General Assembly demands Israel end 'unlawful presence' in Occupied Palestinian Territory](https://news.un.org/en/story/2024/09/1154496), UN News, 2024.
 
-* **“Its non-interference policy (at least in principle)”** [Joint Trilateral Statement by the People's Republic of China, the Kingdom of Saudi Arabia, and the Islamic Republic of Iran](https://www.mfa.gov.cn/eng/wjb/zzjg_663340/xybfs_663590/xwlb_663592/202303/t20230311_11039241.html), Ministry of Foreign Affairs of China, 2023.
+* **“China's non-interference policy (at least in principle)”** [Joint Trilateral Statement by the People's Republic of China, the Kingdom of Saudi Arabia, and the Islamic Republic of Iran](https://www.mfa.gov.cn/eng/wjb/zzjg_663340/xybfs_663590/xwlb_663592/202303/t20230311_11039241.html), Ministry of Foreign Affairs of China, 2023.
 
 * **“That China brokered a Saudi-Iranian accord in 2023”** [Joint Trilateral Statement by the People's Republic of China, the Kingdom of Saudi Arabia, and the Islamic Republic of Iran](https://www.mfa.gov.cn/eng/wjb/zzjg_663340/xybfs_663590/xwlb_663592/202303/t20230311_11039241.html), Ministry of Foreign Affairs of China, 2023.
 
@@ -2983,6 +3061,10 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“Three sociologists who examined the claim called it”** [Challenging Myths About China's One-Child Policy (Whyte, Wang and Cai)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6701844), The China Journal, via PubMed Central, 2015.
 
 * **“has since asked for three children, and has got”** [China's population shrinks again and could more than halve: here's what that means](http://theconversation.com/chinas-population-shrinks-again-and-could-more-than-halve-heres-what-that-means-220667), The Conversation, 2024.
+
+## 67. Terms of the Offering
+
+* **“The regulators said that it was a loan”** [Twilight of income-share agreements to pay for college?](https://hechingerreport.org/twilight-of-income-share-agreements-to-pay-for-college/), The Hechinger Report, 2022.
 
 ## 68. The Ledger of Corrections
 

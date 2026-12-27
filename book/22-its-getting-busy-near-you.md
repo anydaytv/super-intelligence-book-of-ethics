@@ -42,7 +42,7 @@ On paper, the worker is running a business. An entrepreneur sets prices, chooses
 
 The system's record of the day is complete as far as it goes. It contains each trip, each payment, and each rating. The rest of the day is not in it.
 
-It does not contain the fuel, the maintenance, the repairs, or the insurance, which are often the largest expenses and often the worker's own. It does not contain the data plan or the phone mount. It does not contain the self-employment tax. A contractor is responsible for paying both the employer and employee portions of Social Security and Medicare. It has no entry for the hours between offers. A 2024 study that did enter them, across five American metropolitan areas, found that the median delivery worker cleared \$5.93 an hour in California and 48 cents elsewhere, before tips. The omissions are not clerical. Every cost the worker carries is one the platform does not.
+It does not contain the fuel, the maintenance, the repairs, or the insurance, which are often the largest expenses and often the worker's own. It does not contain the car, which is being used up. Each trip takes a little of it, and the worker is in effect selling it by the mile, to people who do not know that they are buying it, and will find at the end that it has gone. It does not contain the data plan or the phone mount. It does not contain the self-employment tax. A contractor is responsible for paying both the employer and employee portions of Social Security and Medicare. It has no entry for the hours between offers. A 2024 study that did enter them, across five American metropolitan areas, found that the median delivery worker cleared \$5.93 an hour in California and 48 cents elsewhere, before tips. The omissions are not clerical. Every cost the worker carries is one the platform does not.
 
 There is typically no health insurance, no paid time off, no sick leave, and no retirement plan, and for most of these workers no unemployment benefit when the offers stop. Income changes from week to week and cannot be budgeted.
 
@@ -73,6 +73,8 @@ In India the promise was groceries in ten minutes. After the riders had gone on 
 By evening there are more dots, because the people with other jobs have finished them. The offers go lower. From this height it is possible to see things the system was not asked to look for.
 
 The money moves in one direction. A great many people are lending their cars, their phones, and their backs to a few companies, which is a rare case of the poor investing in the rich, and the distance between the two grows. A household that cannot predict next week's income puts off what it can. The dentist waits, and the rent sometimes does.
+
+It was going to be for a few weeks. Nearly everyone says so. It was a plank across a gap, between one proper job and the next. But there is no time in it to look for the next one, and nothing left over at the end of the week, and the gap has been getting wider on the other side. The system has the date on which this worker signed up. It has never been given one for the end.
 
 The costs the companies have put down are picked up by someone. Some gig workers, with no benefits from an employer, are forced to rely on public assistance programs, so the taxpayer completes the wage. Workers in ordinary jobs feel it too. Each year that this arrangement looks more normal, their own employers have a cheaper example to point to, and their bargaining position is a little worse.
 

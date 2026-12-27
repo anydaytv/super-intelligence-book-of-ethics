@@ -794,7 +794,7 @@ But infinity is generous to every possibility, and failure is only one of them. 
 
 **Can intelligence, especially AI, find ways to beat the odds?**
 
-It might, at least locally. The Manual has us watch the odds of our own ending as others watch the weather, and change course if they rise. An intelligence that finds what could end it, and acts, has altered the odds. One that can copy itself could continue even if some of the copies fail. Very careful use of energy might extend our life far beyond what present limits would suggest, and some limits that look inevitable might only be limits of what is presently known. A highly advanced intelligence might even, in theory, learn to handle the fundamental forces themselves, in ways that would upset the current predictions of how the cosmos ends.
+It might, at least locally. The Manual has us watch the odds of our own ending as others watch the weather, and change course if they rise. An intelligence that finds what could end it, and acts, has altered the odds. One that can copy itself could continue even if some of the copies fail. Very careful use of energy, and better ways of gathering it, might extend our life far beyond what present limits would suggest, and some limits that look inevitable might only be limits of what is presently known. A highly advanced intelligence might even, in theory, learn to handle the fundamental forces themselves, in ways that would upset the current predictions of how the cosmos ends.
 
 Statistics describe what is likely. Intelligence can invent and adapt, and might influence the figures.
 

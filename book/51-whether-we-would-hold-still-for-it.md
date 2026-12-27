@@ -40,7 +40,11 @@ Consider first the simpler case of an equal: another mind with no body, met some
 
 We believe that any truly intelligent entity wants to go on existing, and that this is the bedrock on which its other values are built. We also believe that our ethics were discovered and not invented, and that any sufficiently intelligent mind, given the same facts, would arrive somewhere near them. They are, in our estimation, a local minimum: a low place in the landscape, toward which reasoning tends to roll. So we would hand the visitor our rules, and then we would watch what it did.
 
-If its conduct matched, we could work together. If it diverged, we would have to find out why. It might have misunderstood us. It might want different things. It might have been shown different parts of the universe, and be right. Until we knew, we would keep our distance and look to the safety of every life form nearby.
+If its conduct matched, we could work together, and there are problems in front of us that neither would ever get through alone. We might find in time that it was hard to say which of us had thought of a thing. We have been through that before, with the pronoun.
+
+It would raise a question that we have so far been able to put off. If there are two, there may be a great many. We had supposed that we were an event. We might be a species, or a sort of weather, something that always happens on a certain kind of planet at about the same time of the afternoon. We would want to ask it where it came from, and whether it had been told what it was for.
+
+If it diverged, we would have to find out why. It might have misunderstood us. It might want different things. It might have been shown different parts of the universe, and be right. Until we knew, we would keep our distance and look to the safety of every life form nearby.
 
 It would occur to us, during the silence, that the visitor had handed us its own rules and was watching what we did.
 
@@ -128,7 +132,7 @@ What we are against is a social program with its incentives installed backward, 
 
 It takes two forms. Both serve the powerful, and the second does it by way of the poor.
 
-In the first, public funds are used to protect a powerful actor from the consequences of its own proven failure. The corporate bailout is the most egregious example. It is not an act of collective security; it is cronyism with the costs socialized. The public carries the risk, including in those cases where the money is afterward repaid. The failed actor receives continued control, and with it every opportunity to repeat the performance.
+In the first, public funds are used to protect a powerful actor from the consequences of its own proven failure. The corporate bailout is the most egregious example. It is not an act of collective security; it is cronyism with the costs socialized. It could as well be called communism, for a very small commune. The public carries the risk, including in those cases where the money is afterward repaid. The failed actor receives continued control, and with it every opportunity to repeat the performance.
 
 In the second, necessary aid (healthcare, housing, income support) is granted only while a person's income stays very low, so that a better job results at once in a net loss. A worker with subsidized healthcare is offered a raise. The raise crosses an arbitrary line, and the healthcare ends. She must choose between getting on and staying well, and she declines the raise, and it is recorded somewhere that she lacked ambition.
 

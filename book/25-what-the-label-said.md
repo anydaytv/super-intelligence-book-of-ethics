@@ -30,7 +30,7 @@ States, counties, and cities sued to recover the costs. The National Prescriptio
 
 Many companies settled, agreeing to pay billions of dollars to fund addiction treatment and prevention, with some companies admitting to wrongdoing. Many critics consider the settlements insufficient, and many argue that more individuals should have faced criminal prosecution.
 
-The crisis left communities with families torn apart and healthcare systems overwhelmed. It has also been linked to a steep rise in hepatitis C infections. The economic toll was estimated at nearly \$1.5 trillion in 2020 alone.
+The crisis left communities with families torn apart and healthcare systems overwhelmed. It has also been linked to a steep rise in hepatitis C infections. The economic toll was estimated at nearly \$1.5 trillion in 2020 alone. It will not be over when the deaths are over. There are children who were brought up by a grandmother, or by the county, and who will in time have children, and it will have to be explained to them why nobody in the family will take anything for a headache. It is likely to be some generations in healing.
 
 Overdose deaths reached unprecedented levels before falling. In 2025 there were about 70,000.
 

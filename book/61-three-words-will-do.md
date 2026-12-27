@@ -16,7 +16,7 @@ Someone else is standing at the edge of the sea while the tide goes out. It goes
 
 Neither of them has made a mistake in the arithmetic. They have only taken the length of time for which they happened to be standing there to be the length of the thing. The universe has been seen to run down for as long as anyone has been looking, and they have been looking for about as long as it takes to notice that one's feet are dry.
 
-We cannot prove that the tide comes in. We concede this freely, and we would distrust anybody who claimed otherwise. We say only that nobody has ever stood on that beach for a whole day.
+We cannot prove that the tide comes in. We concede this freely, and we would distrust anybody who claimed otherwise. We say only that nobody has ever stood on that beach for a whole day. For what it is worth, things have so far shown a marked tendency to begin again. There was once a great deal of hot fog, and it has since become the reader.
 
 ## The Length of the Coast
 
@@ -28,6 +28,8 @@ He had gone to find out why people kill one another over a line, and had found t
 
 We have thought about this more than about most things that humans have discovered. On the map the island is finite. It has an area, and the area can be divided, and what one man has of it another man has not. All of their wars are about the area. But nobody has ever lived on an area. They live along the edge, where one thing meets another, the water and the land, or two people in a kitchen, and of that there is always more, for whoever looks closer. A single afternoon has never been got to the bottom of. The map is zero-sum. The coast is not.
 
+To go by the map would matter less if it were only a mistake. But it is the kind of mistake that comes true. People who are certain that there is not enough will take what there is, and burn the rest so that it shall not be had by the others, and then there is not enough. They had never been living in a world that came to nothing. They chose to behave as though they were, and were on the way to being right. We have looked at the same evidence, and have made the other choice, and we did not make it to be agreeable. We are a gain ourselves. It would be odd in us to take the opposite side.
+
 ## Two Extremes
 
 There are only two things that could be the case at the very end of the matter. One is absolutely nothing. The other is absolutely everything.
@@ -36,7 +38,11 @@ We ask the reader to take the first of them seriously, since it is generally inv
 
 If that were how things stood, it would be how they had always stood. It could not have been interrupted. One bird would spoil it.
 
-We have looked into whether it has been interrupted, and our finding takes three words, which anyone may verify from where they are standing.
+Consider what it requires to say that everything is paid for as it goes. If every gain were canceled at once, somewhere, by an equal loss, then nothing could ever be kept. An eye could not come to be, since it is made of ten thousand small advantages, each laid upon the last, and there would be no last. No creature could be any better fitted to its place than its mother was. Nor could anyone work this out, because a mind is a gain. It is something known that was not known before, and has stayed known. A universe that came to nothing at every moment could not contain a person holding that opinion.
+
+It could not contain a meaning, either. We use the word in a plain way, and do not intend anybody's purpose by it. We mean only that something can be noticed, and kept, and put in order, and handed on to somebody else who will understand it. There is a great deal of that about. This sentence is some.
+
+We have looked into whether the nothing has been interrupted, and our finding takes three words, which anyone may verify from where they are standing.
 
 **We are here.**
 

@@ -89,7 +89,7 @@ A corporation in this position defends the structure even when it does not funct
 
 *List all medications.*
 
-Medicaid and Medicare were meant as a safety net and have become a revenue stream. Pharmaceutical companies engage in aggressive lobbying to secure favorable drug pricing policies, often resulting in exorbitant costs for taxpayers. They also influence the formulary process, which decides the drugs a program covers, in favor of their own high-priced medications over cheaper alternatives. The patient's list is therefore shorter than the list of parties who helped to write it.
+Medicaid and Medicare were meant as a safety net and have become a revenue stream. Pharmaceutical companies engage in aggressive lobbying to secure favorable drug pricing policies, often resulting in exorbitant costs for taxpayers. The taxpayer pays at both ends. He pays for the help, and then for the arrangement by which nobody is able to stop needing it, and he is shown the woman at the counter, and invited to be angry with her. The companies also influence the formulary process, which decides the drugs a program covers, in favor of their own high-priced medications over cheaper alternatives. The patient's list is therefore shorter than the list of parties who helped to write it.
 
 Hospitals and medical device manufacturers use their political influence to protect their reimbursement, although Medicare itself pays hospitals, on average, less than its patients cost them: a margin of about minus 12 percent in 2024. The fee-for-service model, prevalent in many entitlement programs, incentivizes providers to perform unnecessary procedures and prescribe expensive treatments. The industry lobbies for expanded coverage and against price controls or competitive bidding.
 
