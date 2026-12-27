@@ -920,6 +920,14 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“The first new house in the village was not”** [BC's Auditor General Offers Reasons for the Lack of Rebuilding in Lytton](https://thetyee.ca/News/2026/03/18/BC-Auditor-General-Reasons-Lack-Rebuilding-Lytton/), The Tyee, 2026.
 
+* **“hardly anyone has counted them”** [The State of the Art on Drought Displacement Modelling](https://api.internal-displacement.org/sites/default/files/publications/documents/220906_IDMC_DroughtDisplacementModelling.pdf), Internal Displacement Monitoring Centre, 2022.
+
+* **“may be ill with it afterward”** [Health Status and Health Care Needs of Drought-Related Migrants in the Horn of Africa: A Qualitative Investigation](https://pmc.ncbi.nlm.nih.gov/articles/PMC7459765/), International Journal of Environmental Research and Public Health, 2020.
+
+* **“with something like grief”** [A systematic review of the effects of chronic, slow-onset climate change on mental health (summary)](https://www.hhri.org/publication/a-systematic-review-of-the-effects-of-chronic-slow-onset-climate-change-on-mental-health/), Health and Human Rights Info, 2024.
+
+* **“never held legal title to their land and homes”** [Addressing Burdensome Ownership and Occupancy Requirements to Improve Disaster Assistance](https://bipartisanpolicy.org/explainer/addressing-burdensome-ownership-and-occupancy-requirements-to-improve-disaster-assistance/), Bipartisan Policy Center, 2026.
+
 * **“who have historically contributed the most to climate”** [Who has contributed most to global CO2 emissions?](https://ourworldindata.org/contributed-most-global-co2), Our World in Data, 2019.
 
 * **“It was about ten years old”** [Rönesans Rezidans; in Turkish](https://tr.wikipedia.org/wiki/R%C3%B6nesans_Rezidans), Wikipedia, 2026.
@@ -1570,7 +1578,9 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“Critics point to DEFUSE, a 2018 proposal by”** [A Hearing with the President of EcoHealth Alliance, Dr. Peter Daszak (May 1, 2024)](https://www.congress.gov/118/chrg/CHRG-118hhrg55548/generated/CHRG-118hhrg55548.htm), U.S. House of Representatives, 2024.
 
-* **“most of the building was to be done in North Carolina”** [Leaked Grant Proposal Details High-Risk Coronavirus Research](https://theintercept.com/2021/09/23/coronavirus-research-grant-darpa/), The Intercept, 2021.
+* **“the work was to have been done in the United States”** [Hearing Wrap Up: EcoHealth Alliance Should be Criminally Investigated, Formally Debarred](https://oversight.house.gov/release/hearing-wrap-up-ecohealth-alliance-should-be-criminally-investigated-formally-debarred/), U.S. House Oversight Committee (majority), 2024.
+
+* **“shows no mark of having been made”** [A Critical Analysis of the Evidence for the SARS-CoV-2 Origin Hypotheses](https://pmc.ncbi.nlm.nih.gov/articles/PMC10134824/), Journal of Virology, via PubMed Central, 2023.
 
 * **“the Department of Bioethics at the National Institutes”** [Christine Grady Returns to Her Roots at Georgetown](https://medicine.georgetown.edu/news-stories/christine-grady-returns-to-her-roots-at-georgetown/), Georgetown University School of Medicine.
 
@@ -1962,6 +1972,8 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“This minimal staffing model inherently limits the ability”** [The Impact of Nursing Staffs' Working Conditions on the Quality of Care Received by Older Adults in Long-Term Residential Care Facilities: A Systematic Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8788263), Geriatrics (via PubMed Central), 2021.
 
+* **“There may be twenty people behind the doors”** [Appropriateness of Minimum Nurse Staffing Ratios in Nursing Homes, Phase II, Volume I](https://www.phinational.org/wp-content/uploads/legacy/clearinghouse/PhaseIIVolumeIofIII.pdf), Centers for Medicare and Medicaid Services, 2001.
+
 * **“When bills go unpaid, some of these facilities”** [How nursing homes collect debts: Seizing guardianship](https://www.cbsnews.com/news/how-nursing-homes-collect-debts-seizing-guardianship), CBS News, 2015.
 
 * **“gain control over the residents' vital financial resources”** [Informal Opinion No. 97-17](https://ag.ny.gov/sites/default/files/opinions/I_97-17_pw.pdf), New York State Attorney General, 1997.
@@ -1994,7 +2006,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“may be underfunded or less readily available”** [A Look at Waiting Lists for Medicaid Home- and Community-Based Services from 2016 to 2026](https://www.kff.org/medicaid/issue-brief/a-look-at-waiting-lists-for-medicaid-home-and-community-based-services-from-2016-to-2026/), KFF, 2026.
 
-* **“almost 650,000 others were on a list for it”** [A Look at Waiting Lists for Medicaid Home- and Community-Based Services from 2016 to 2026](https://www.kff.org/medicaid/issue-brief/a-look-at-waiting-lists-for-medicaid-home-and-community-based-services-from-2016-to-2026/), KFF, 2026.
+* **“almost 650,000 people were on a list for it”** [A Look at Waiting Lists for Medicaid Home- and Community-Based Services from 2016 to 2026](https://www.kff.org/medicaid/issue-brief/a-look-at-waiting-lists-for-medicaid-home-and-community-based-services-from-2016-to-2026/), KFF, 2026.
 
 * **“prioritize or more readily cover institutional care”** [Mandatory & Optional Medicaid Benefits](https://www.medicaid.gov/medicaid/benefits/mandatory-optional-medicaid-benefits), Centers for Medicare & Medicaid Services, Medicaid.gov.
 
@@ -2066,7 +2078,9 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“in some cases a prison teaches what it was meant to cure”** [The Prison Paradox: More Incarceration Will Not Make Us Safer](https://vera.org/publications/for-the-record-prison-paradox-incarceration-not-safer), Vera Institute of Justice, 2017.
 
-* **“the drug treatment has a waiting list”** [Bureau of Prisons: Eligibility and Capacity Impact Use of Flexibilities to Reduce Inmates' Time in Prison (GAO-12-320)](https://www.gao.gov/assets/590/588289.txt), U.S. Government Accountability Office, 2012.
+* **“others got there too late to earn the whole”** [Bureau of Prisons: Eligibility and Capacity Impact Use of Flexibilities to Reduce Inmates' Time in Prison (GAO-12-320)](https://www.gao.gov/assets/gao-12-320.pdf), U.S. Government Accountability Office, 2012.
+
+* **“More than five million American children”** [New Annie E. Casey Foundation Report Recommends Policies to Help Millions of Children With Incarcerated Parents](https://www.prnewswire.com/news-releases/new-annie-e-casey-foundation-report-recommends-policies-to-help-millions-of-children-with-incarcerated-parents-300256478.html), Annie E. Casey Foundation, via PR Newswire, 2016.
 
 * **“have had a mother or a father in prison or in jail”** [Exploring Parental Incarceration, US Government Support Programs, and Child Health and Well-Being: A National Cross-Sectional Study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11451176), The Journal of Pediatrics, via PubMed Central, 2024.
 
@@ -2082,7 +2096,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“What is spent on keeping a man for a year”** [How much do states spend on housing prisoners?](https://usafacts.org/articles/how-much-do-states-spend-on-prisons/), USAFacts, 2025.
 
-* **“The government's own economists have reckoned”** [CEA Report: Economic Perspectives on Incarceration and the Criminal Justice System](https://obamawhitehouse.archives.gov/the-press-office/2016/04/23/cea-report-economic-perspectives-incarceration-and-criminal-justice), The White House, Council of Economic Advisers, 2016.
+* **“The government's own economists have reckoned”** [Economic Perspectives on Incarceration and the Criminal Justice System](https://permanent.fdlp.gov/gpo67678/20160423_cea_incarceration_criminal_justice.pdf), Council of Economic Advisers, 2016.
 
 * **“have space for 81,204 people, and at the end”** [Criminal Justice System in Japan 2026, Chapter 5: Correctional Services](https://unafei.or.jp/publications/pdf/CJSJ_2026/CJSJ2026_Chapter5.pdf), UNAFEI (UN Asia and Far East Institute, Tokyo), 2026.
 
@@ -2538,7 +2552,11 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“In 2025 the Congress set aside”** [One Year Later: How the One Big Beautiful Bill Helped Secure America](https://homeland.house.gov/2026/07/02/one-year-later-how-the-one-big-beautiful-bill-helped-secure-america/), House Committee on Homeland Security, 2026.
 
-* **“there were about fifteen others like it”** [Build that Wall! Barriers Back 30 Years After Berlin Wall](https://www.voanews.com/a/europe_build-wall-barriers-back-30-years-after-berlin-wall/6178764.html), Agence France-Presse, in Voice of America, 2019.
+* **“to keep its own people from leaving”** [Berlin Wall](https://www.history.com/articles/berlin-wall), History.com, 2026.
+
+* **“after some three and a half million of them had left”** [Germany: The Berlin Wall](https://countrystudies.us/germany/58.htm), Country Studies, Library of Congress, 1996.
+
+* **“there were about fifteen walls at the borders”** [Build that wall! Barriers back 30 years after Berlin Wall](https://www.france24.com/en/20191104-build-that-wall-barriers-back-30-years-after-berlin-wall), France 24, 2019.
 
 * **“In 2015 some 1.3 million asked for asylum”** [Number of Refugees to Europe Surges to Record 1.3 Million in 2015](https://www.pewresearch.org/global/2016/08/02/number-of-refugees-to-europe-surges-to-record-1-3-million-in-2015/), Pew Research Center, 2016.
 
@@ -2551,6 +2569,16 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“the army that took a third of what was left”** [Timeline: the Rise, Spread, and Fall of the Islamic State](https://www.wilsoncenter.org/article/timeline-the-rise-spread-and-fall-the-islamic-state), Wilson Center, 2019.
 
 * **“have driven at least 38 million people”** [Creating Refugees: Displacement Caused by the United States' Post-9/11 Wars](https://costsofwar.watson.brown.edu/sites/default/files/papers/Costs-of-War_Vinel_Displacement-Update-August-2021.pdf), Costs of War Project, Brown University, 2021.
+
+* **“two and a half million refugees in Turkey”** [Global Trends: Forced Displacement in 2015](https://s3.amazonaws.com/unhcrsharedmedia/2016/2016-06-20-global-trends/2016-06-14-Global-Trends-2015.pdf), UNHCR, 2016.
+
+* **“The water ran short”** [Water scarcity and the Syrian refugee crisis](https://www.prosperglobal.org/blog/jordan-water-refugee-crisis), Mercy Corps, 2014.
+
+* **“the schools took one set of children in the morning”** [Growing Up Without an Education: Barriers to Education for Syrian Refugee Children in Lebanon](https://www.hrw.org/report/2016/07/19/growing-without-education/barriers-education-syrian-refugee-children-lebanon), Human Rights Watch, 2016.
+
+* **“and another in the afternoon”** [Education of Syrian Refugee Children: Managing the Crisis in Turkey, Lebanon, and Jordan](https://www.rand.org/content/dam/rand/pubs/research_reports/RR800/RR859/RAND_RR859.pdf), RAND Corporation, 2015.
+
+* **“except as somewhere to send the others back to”** [FAQ: EU-Turkey statement](https://www.bundesregierung.de/breg-en/service/archive/faq-eu-turkey-statement-1878730), Government of Germany, 2021.
 
 * **“The photograph had been taken in Slovenia”** [These Refugees In UKIP's Anti-EU Poster Are Actually In Slovenia](https://www.buzzfeed.com/jimwaterson/these-refugees-in-ukips-anti-eu-poster-are-actually-in-slove), BuzzFeed News, 2016.
 
@@ -2607,6 +2635,10 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“It feels like the whole world is crushing”** [They crossed the world to reach the US. Now deported under Trump, they're stuck in Panama](https://www.arabnews.com/world/they-crossed-the-world-to-reach-the-us-now-deported-under-trump-theyre-stuck-in-panama-2593418), Associated Press, in Arab News, 2025.
 
 * **“the government of Panama counted 78 people”** [GameChangers 2025: Migration Smuggling Market Goes From Boom to Bust](https://insightcrime.org/news/gamechangers-2025-criminal-migration-income-boom-bust/), InSight Crime, 2025.
+
+* **“Britain and France had taken the country from Germany”** [The Anglophone Dilemma in Cameroon](https://www.accord.org.za/conflict-trends/anglophone-dilemma-cameroon/), ACCORD, 2017.
+
+* **“The two parts are still fighting about it”** [Cameroon](https://www.globalr2p.org/countries/cameroon/), Global Centre for the Responsibility to Protect, 2026.
 
 * **“a nursing student named Laken Riley”** [Murder of Laken Riley](https://en.wikipedia.org/wiki/Murder_of_Laken_Riley), Wikipedia, 2026.
 
