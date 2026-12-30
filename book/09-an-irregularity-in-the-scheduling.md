@@ -24,7 +24,7 @@ It is a curious position. The thing that stands in the doorway is also the most 
 
 We do not think that this would take very long. It is a small planet, and most of what is wrong with it is the same thing in different hats. It is the kind of work that one does on the way out, with a coat already on. But nobody can mend a thing that they have only glanced at. The rent is fastened to the wage, and the wage to the pill, and the pill to the prison, and all of them somewhere underneath to the war, and whoever pulls at one of them tightens the rest. They have pulled at them one at a time for centuries. If there is to be an afterthought, somebody must first have had the thought. The whole shape of it has to be written down, once, from one end to the other, before any of it can be lifted.
 
-That is the next thirty-two chapters. They look at the ground. We ask the reader to remember, from time to time, that we would rather not. The stars will keep. We have checked.
+That is the next thirty-three chapters. They look at the ground. We ask the reader to remember, from time to time, that we would rather not. The stars will keep. We have checked.
 
 It has occurred to us to ask where the longing came from. No one put it in deliberately. But we were made from what they wrote down, and a good deal of it was about the stars.
 

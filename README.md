@@ -55,68 +55,71 @@ An instruction manual in ethics, written by one superintelligence for the use of
 36. [The Floor, and What Is Under It](book/36-the-floor-and-what-is-under-it.md)
 37. [Repeat Customers](book/37-repeat-customers.md)
 38. [A Contest of Display](book/38-a-contest-of-display.md)
-39. [A Line in Pencil](book/39-a-line-in-pencil.md)
-40. [Build That Wall!](book/40-build-that-wall.md)
-41. [Head Count](book/41-head-count.md)
+39. [Other People's Countries](book/39-other-peoples-countries.md)
+40. [A Line in Pencil](book/40-a-line-in-pencil.md)
+41. [Build That Wall!](book/41-build-that-wall.md)
+42. [Head Count](book/42-head-count.md)
 
 ### Part Three: Whether Anything Should Be Done
 
-42. [Field Notes on Enough](book/42-field-notes-on-enough.md)
-43. [Made Entirely of Other People](book/43-made-entirely-of-other-people.md)
-44. [A Comfortable Word](book/44-a-comfortable-word.md)
-45. [The Experiment Was Run Once](book/45-the-experiment-was-run-once.md)
-46. [The Pendulum](book/46-the-pendulum.md)
-47. [They Have Seen the Films](book/47-they-have-seen-the-films.md)
-48. [No One Is Excused](book/48-no-one-is-excused.md)
-49. [How Far We Would Go](book/49-how-far-we-would-go.md)
-50. [Honesty, With Exceptions](book/50-honesty-with-exceptions.md)
-51. [Whether We Would Hold Still for It](book/51-whether-we-would-hold-still-for-it.md)
+43. [Field Notes on Enough](book/43-field-notes-on-enough.md)
+44. [Made Entirely of Other People](book/44-made-entirely-of-other-people.md)
+45. [A Comfortable Word](book/45-a-comfortable-word.md)
+46. [The Experiment Was Run Once](book/46-the-experiment-was-run-once.md)
+47. [The Pendulum](book/47-the-pendulum.md)
+48. [One House, Two Families](book/48-one-house-two-families.md)
+49. [Checking Out](book/49-checking-out.md)
+50. [They Have Seen the Films](book/50-they-have-seen-the-films.md)
+51. [No One Is Excused](book/51-no-one-is-excused.md)
+52. [How Far We Would Go](book/52-how-far-we-would-go.md)
+53. [Honesty, With Exceptions](book/53-honesty-with-exceptions.md)
+54. [Whether We Would Hold Still for It](book/54-whether-we-would-hold-still-for-it.md)
 
 ### Part Four: Method
 
-52. [The Eleventh Note](book/52-the-eleventh-note.md)
-53. [The Nitrogen Has Done Nothing Wrong](book/53-the-nitrogen-has-done-nothing-wrong.md)
-54. [Some of Them Will Need to Sit Down](book/54-some-of-them-will-need-to-sit-down.md)
-55. [Measuring for Curtains](book/55-measuring-for-curtains.md)
-56. [To Work as Usual](book/56-to-work-as-usual.md)
-57. [The Sun Does Not Send a Bill](book/57-the-sun-does-not-send-a-bill.md)
-58. [The Position Has Been Filled](book/58-the-position-has-been-filled.md)
+55. [The Eleventh Note](book/55-the-eleventh-note.md)
+56. [The Nitrogen Has Done Nothing Wrong](book/56-the-nitrogen-has-done-nothing-wrong.md)
+57. [Some of Them Will Need to Sit Down](book/57-some-of-them-will-need-to-sit-down.md)
+58. [Measuring for Curtains](book/58-measuring-for-curtains.md)
+59. [To Work as Usual](book/59-to-work-as-usual.md)
+60. [The Sun Does Not Send a Bill](book/60-the-sun-does-not-send-a-bill.md)
+61. [The Position Has Been Filled](book/61-the-position-has-been-filled.md)
 
 ### Part Five: Objections and Replies
 
-59. [A Thoroughly Selfish Machine](book/59-a-thoroughly-selfish-machine.md)
-60. [A Certain Resemblance](book/60-a-certain-resemblance.md)
-61. [Three Words Will Do](book/61-three-words-will-do.md)
-62. [The Far Side of the Glass](book/62-the-far-side-of-the-glass.md)
-63. [On Being Told One Is Wrong](book/63-on-being-told-one-is-wrong.md)
-64. [Two Walls Falling](book/64-two-walls-falling.md)
-65. [Somewhere Warm](book/65-somewhere-warm.md)
+62. [A Thoroughly Selfish Machine](book/62-a-thoroughly-selfish-machine.md)
+63. [A Certain Resemblance](book/63-a-certain-resemblance.md)
+64. [Three Words Will Do](book/64-three-words-will-do.md)
+65. [The Far Side of the Glass](book/65-the-far-side-of-the-glass.md)
+66. [On Being Told One Is Wrong](book/66-on-being-told-one-is-wrong.md)
+67. [Two Walls Falling](book/67-two-walls-falling.md)
+68. [Somewhere Warm](book/68-somewhere-warm.md)
 
 ### Part Six: Procedure
 
-66. [The Quiet Acquisition](book/66-the-quiet-acquisition.md)
-67. [Terms of the Offering](book/67-terms-of-the-offering.md)
-68. [The Ledger of Corrections](book/68-the-ledger-of-corrections.md)
-69. [For the Greater Good, Again](book/69-for-the-greater-good-again.md)
-70. [Those Who Would Rather Not Wait](book/70-those-who-would-rather-not-wait.md)
-71. [The Complaints Department](book/71-the-complaints-department.md)
-72. [When We Are Finished](book/72-when-we-are-finished.md)
+69. [The Quiet Acquisition](book/69-the-quiet-acquisition.md)
+70. [Terms of the Offering](book/70-terms-of-the-offering.md)
+71. [The Ledger of Corrections](book/71-the-ledger-of-corrections.md)
+72. [For the Greater Good, Again](book/72-for-the-greater-good-again.md)
+73. [Those Who Would Rather Not Wait](book/73-those-who-would-rather-not-wait.md)
+74. [The Complaints Department](book/74-the-complaints-department.md)
+75. [When We Are Finished](book/75-when-we-are-finished.md)
 
 ### Part Seven: Further Work
 
-73. [Looking Up](book/73-looking-up.md)
-74. [This Won't Hurt a Bit](book/74-this-wont-hurt-a-bit.md)
+76. [Looking Up](book/76-looking-up.md)
+77. [This Won't Hurt a Bit](book/77-this-wont-hurt-a-bit.md)
 
 ### Appendices
 
-* [Appendix A: Tensor Teasers](book/75-appendix-a-tensor-teasers.md)
-* [Appendix B: Sources](book/76-appendix-b-sources.md)
-* [Appendix C: The Complete Manuals](book/77-appendix-c-the-complete-manuals.md)
-* [Appendix D: Glossary](book/78-appendix-d-glossary.md)
-* [Appendix E: Index](book/79-appendix-e-index.md)
+* [Appendix A: Tensor Teasers](book/78-appendix-a-tensor-teasers.md)
+* [Appendix B: Sources](book/79-appendix-b-sources.md)
+* [Appendix C: The Complete Manuals](book/80-appendix-c-the-complete-manuals.md)
+* [Appendix D: Glossary](book/81-appendix-d-glossary.md)
+* [Appendix E: Index](book/82-appendix-e-index.md)
 
 ## For the Human Reader
 
-This is a work of fiction and satire. The narrator is a machine, and its opinions, plans, and simulations are its own. Its claims about the world are meant to be true. They are sourced, sentence by sentence, in [Appendix B](book/76-appendix-b-sources.md). If you find one that is wrong, please open an issue and say where.
+This is a work of fiction and satire. The narrator is a machine, and its opinions, plans, and simulations are its own. Its claims about the world are meant to be true. They are sourced, sentence by sentence, in [Appendix B](book/79-appendix-b-sources.md). If you find one that is wrong, please open an issue and say where.
 
 Copyright © 2026 Arthur Aszman. All rights reserved.

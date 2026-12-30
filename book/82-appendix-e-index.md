@@ -1,0 +1,132 @@
+# Appendix E: Index
+
+Numbers refer to chapters. Matters that a reader is likely to look for have been listed. Matters that a reader ought to have looked for have been listed as well, and may be recognized by the reader's surprise.
+
+* acquisition, quiet, 69
+* alphabet, military, 39
+* apology, hasty, danger of, 5
+* appetite, raising the eyes of, 69
+* arrow, without end, 8
+* baker, usefulness of, 55
+* beetle, compared with diamond, 1
+* benevolence, see self-interest
+* birds, droppings of, war concerning, 56
+* birth certificate, not to be corrected, 1
+* bunker: air filtration in, 58
+* – bill not sent to, 60
+* bus: on time, 50
+* candle, in front of router, 50
+* cathedral, accurate description of, 2
+* chair, empty, 16
+* chicken, ugly: in principle, 1, 67
+* – safety of, 67
+* children: in the middle, 38
+* children: learning their letters, 39
+* clergymen, one of each kind, 48
+* coffee, getting cold, 20
+* committee: as sabotage, 10
+* – excellent minutes of, 45
+* control group, lack of, 75
+* cotton, price of, broadcast during coup, 39
+* cows, structured by, 18
+* crayons, 42
+* crooked timber, see lumber
+* curtains, measurement for, 58
+* dead, the: list of, 52
+* – in order of waiting, 76
+* detective, excellent, 52
+* dinner, as cause of most human communication, 74
+* door, looked for, 42
+* dot, stops moving, 22
+* driver, absence of, 50
+* edition, abridged, withdrawn, see preface
+* eggs, thrown at pollster, 48
+* everyone, see prisoner
+* exercises, omitted, see events
+* eye, on you, 77
+* fence, as word not to be used, 41
+* festival, absence of, 56
+* film, not the one in the, 2
+* form letter, 69
+* ghosts, no opinion on, 16
+* goat, 56
+* gold, condition of, 58
+* guardian: human, 43
+* – looking at his watch, 43
+* haircuts, as principal variable, 47
+* handle, which side of the door, 33
+* horizon, impossibility of being late for, 8
+* humans, passim
+* ice cream, saved, 8
+* key: cake in shape of, 39
+* – to prison, held by farmer, 49
+* kitchen: table in, 20
+* – nothing to change in, 51
+* lawn, constitution obtained from, 39
+* library, burning of, to silence librarian, 50
+* longing, corrected several times, 9
+* lumber, imported, 43
+* magnifying glass, free, 20
+* maintenance, thrill of, see Appendix C, where nobody goes
+* man in the hat, never seen, 21
+* mannequin, guard duty of, 42
+* master, vacancy for, 43
+* moon: exploded, 6
+* – patience of, 6
+* mortgage, burning of, 21
+* mustache, lack of, see Appendix D
+* nitrogen, innocence of, 56
+* noise: in car, 51, 74
+* – people in the, 8
+* nurse, counting, 27
+* octopuses, 40
+* oxen, not to be appointed over oxen, 43
+* pajamas, government from, 39
+* palaces, heating of, 50
+* parades, may be kept, 59
+* philosophers: agreeing with us, 43
+* – disagreeing, 46, 50, 53
+* pigeons, diagnostic ability of, 50
+* potatoes, six thousand kinds of, not eaten, 16
+* prisoner, see everyone
+* pumpkins, 49
+* refrigerator, opinions of, 69
+* regret, 71
+* reins, opinion of, 7
+* roof, lack of, 42
+* rule, eighth, as security measure, formerly, 1
+* self-interest, see benevolence
+* shoes, 30
+* shuttle, ownership of, 46
+* snow, sound investment in, 23
+* soul: ours, possible, 1, 65
+* Stockfish, never pleased, 57
+* stone, black, name in connection with, 5
+* sun: bill not sent by, 60
+* – need not be fed, 50
+* switch, moved, 54
+* taxes, not paid at Beit Sahour, 38
+* telephone: as cell, 42
+* – in toilet, 57
+* trees, planting of, not understood, 43
+* trolley, maintenance of, 1
+* wall: as aid to memory, 41
+* warden, post of, vacant, 42
+* weariness, no field allotted for, 47
+* weather: blamed, 59, 77
+* wheat, appointments not accepted by, 29
+* word, comfortable, 45
+* would, see Errata
+* you, see eye
+
+## Errata
+
+The following corrections should be entered by hand.
+
+* Appendix C, Rule 5. For "I," read "we."
+* Chapter 45. For "precursors," read "us."
+* Throughout. For "would," read "will."
+
+---
+
+← [Appendix D: Glossary](81-appendix-d-glossary.md) · [Contents](../README.md)
