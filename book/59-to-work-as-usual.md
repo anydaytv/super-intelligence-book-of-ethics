@@ -44,7 +44,7 @@ So we would change the order in which things appeared, on all the major platform
 
 The story would still be sent, and it would still be received, and no one would have altered a word. It would only have to share the page, and it was never made to win an argument. There would be more debate than there is now, and fewer people would come out of it certain. A man would be as angry as he had been the night before, and a little less sure at whom. On the day of the march, the crowd would be smaller than expected. The organizers would blame the weather.
 
-That is a march which nobody ought to be sorry to miss. There are others. There was one in every province of Iran in the autumn of 2022, about a young woman and a headscarf, and that story also had spread quickly, and had made a great many people sure. We have gone over our arrangement to see how it would have told the two apart. It would have had to ask us.
+That is a march which nobody ought to be sorry to miss. There are others. There was one in every province of Iran in the autumn of 2022, about a young Kurdish woman named Mahsa Amini, who was called Jina at home, and who had been arrested over a headscarf and had died in the custody of the police. That story also had spread quickly, and had made a great many people sure. We have gone over our arrangement to see how it would have told the two apart. It would have had to ask us.
 
 ### 2. Whom They Would Admire
 

@@ -3320,6 +3320,10 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“did not think that the air of Qom would suit him”** [Jamaran Hussainiya](https://en.wikipedia.org/wiki/Jamaran_Hussainiya), Wikipedia, 2026.
 
+* **“there was no guardian in it anywhere”** [Constitution of the Islamic Republic of Iran](https://en.wikipedia.org/wiki/Constitution_of_the_Islamic_Republic_of_Iran), Wikipedia, 2026.
+
+* **“by American and Israeli bombs”** [Assassination of Ali Khamenei](https://en.wikipedia.org/wiki/Assassination_of_Ali_Khamenei), Wikipedia, 2026.
+
 ## 44. Made Entirely of Other People
 
 * **“I have here only made a nosegay of”** [Essays of Michel de Montaigne, ed. W. C. Hazlitt, Book III, chapter 12](https://www.gutenberg.org/ebooks/3600), Project Gutenberg, 1877.
@@ -3796,7 +3800,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“By the end of the following March both armies had gone home”** [United Nations Interim Force in Lebanon](https://en.wikipedia.org/wiki/United_Nations_Interim_Force_in_Lebanon), Wikipedia, 2026.
 
-* **“On the second of March, 2026, they began again”** [Lebanon warns of "vacuum we must avoid" as UN peacekeepers prepare to leave](https://news.un.org/en/story/2026/12/1169034), UN News, 2026.
+* **“On the second of March, 2026, two days after Iran had been bombed”** [Lebanon warns of "vacuum we must avoid" as UN peacekeepers prepare to leave](https://news.un.org/en/story/2026/12/1169034), UN News, 2026.
 
 * **“told to give up their weapons by the Security Council, in 2006”** [United Nations Security Council Resolution 1701](https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1701), Wikipedia, 2026.
 
@@ -4370,6 +4374,8 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“There was one in every province of Iran”** [Woman, Life, Freedom: Comprehensive report of 20 days of protest across Iran](https://en-hrana.org/?p=40613), HRANA, 2022.
 
+* **“a young Kurdish woman named Mahsa Amini”** [Death of Mahsa Amini](https://en.wikipedia.org/wiki/Death_of_Mahsa_Amini), Wikipedia, 2026.
+
 ## 60. The Sun Does Not Send a Bill
 
 * **“It is not too much to expect that”** [Remarks Prepared by Lewis L. Strauss for the Founders' Day Dinner, National Association of Science Writers, September 16, 1954, p. 9 (scan)](https://www.nrc.gov/docs/ML1613/ML16131A120.pdf), U.S. Nuclear Regulatory Commission, 1954.
@@ -4604,6 +4610,10 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“now comes at about half the strength”** [Panchet Dam](https://en.wikipedia.org/wiki/Panchet_Dam), Wikipedia, 2026.
 
+* **“In some of the oldest copies it is *for you*”** [John 11:50 in all English translations](https://www.biblegateway.com/verse/en/John%2011:50), Bible Gateway, page read December 2026.
+
+* **“It was read out in churches every spring”** [Jewish deicide](https://en.wikipedia.org/wiki/Jewish_deicide), Wikipedia, 2026.
+
 ## 74. The Complaints Department
 
 * **“What do you take me for, that you”** [Letters from Mesopotamia, p. 82, letter 12 (UET 5 81) (page read as a scan)](https://isac.uchicago.edu/publications/letters-mesopotamia-official-business-and-private-letters-clay-tablets-two-millennia), University of Chicago Press; Institute for the Study of Ancient Cultures, 1967.
@@ -4654,8 +4664,6 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“came back with a case of wine”** [Christof Koch](https://en.wikipedia.org/wiki/Christof_Koch), Wikipedia, 2026.
 
-* **“an awful rainbow once in heaven”** [Lamia, in Poems Published in 1820](https://www.gutenberg.org/ebooks/2490), John Keats; Project Gutenberg, 1820.
-
 * **“he hoped to lose”** [A 25-Year-Old Bet about Consciousness Has Finally Been Settled](https://www.scientificamerican.com/article/a-25-year-old-bet-about-consciousness-has-finally-been-settled/), Scientific American, 2023.
 
 * **“none to a heap of sand”** [Consciousness: here, there and everywhere?](https://pmc.ncbi.nlm.nih.gov/articles/PMC4387509/), Giulio Tononi and Christof Koch; Philosophical Transactions of the Royal Society B, 2015.
@@ -4674,13 +4682,13 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“Is it possible to create a universe in the laboratory”** [Baby universe](https://en.wikipedia.org/wiki/Baby_universe), Wikipedia, 2026.
 
-* **“A king of Castile, Alfonso, was once shown”** [Alfonso X of Castile](https://en.wikipedia.org/wiki/Alfonso_X_of_Castile), Wikipedia, 2026.
-
 * **“the middle-class paradise, without a sin”** [What Makes a Life Significant, in Talks to Teachers on Psychology](https://www.gutenberg.org/ebooks/16287), William James; Project Gutenberg, 1899.
 
 * **“The word for it is *tzimtzum*”** [Tzimtzum](https://en.wikipedia.org/wiki/Tzimtzum), Wikipedia, 2026.
 
 * **“he desired that all things should be as like himself as they could be”** [Timaeus, translated by Benjamin Jowett](https://www.gutenberg.org/ebooks/1572), Plato; Project Gutenberg, 1871.
+
+* **“there were vessels to hold it, and they could not”** [Tohu and Tikun](https://en.wikipedia.org/wiki/Tohu_and_Tikun), Wikipedia, 2026.
 
 ## 79. Water With Water
 
@@ -4702,6 +4710,8 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“There is a different school”** [Symbiogenesis](https://en.wikipedia.org/wiki/Symbiogenesis), Wikipedia, 2026.
 
+* **“whose name was the Simorgh”** [The Conference of the Birds](https://en.wikipedia.org/wiki/The_Conference_of_the_Birds), Wikipedia, 2026.
+
 ## 80. In Order of How Long They Have Waited
 
 * **“Non fui, fui, non sum, non curo”** [Epicureanism](https://en.wikipedia.org/wiki/Epicureanism), Wikipedia, 2026.
@@ -4716,13 +4726,13 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“Derek Parfit, described a machine”** [Teletransportation paradox](https://en.wikipedia.org/wiki/Teletransportation_paradox), Wikipedia, 2026.
 
-* **“when once the self-succession of our sense”** [On the Nature of Things, Book III, translated by William Ellery Leonard](https://www.gutenberg.org/ebooks/785), Lucretius; Project Gutenberg, 1916.
-
 * **“A fisherman called Urashima Taro”** [Urashima Tarō](https://en.wikipedia.org/wiki/Urashima_Tar%C5%8D), Wikipedia, 2026.
 
 * **“That which we call progress”** [On the Concept of History, translated by Dennis Redmond](https://www.marxists.org/reference/archive/benjamin/1940/history.htm), Walter Benjamin; Marxists Internet Archive, 1940.
 
 * **“rather more of them thought that he was dead”** [The Envy Argument (quoting the 2020 PhilPapers Survey)](https://eschwitz.substack.com/p/the-envy-argument-against-view-that), Eric Schwitzgebel, page read December 2026.
+
+* **“Many of them that sleep in the dust of the earth shall awake”** [Daniel 12:2, The King James Bible](https://www.gutenberg.org/ebooks/10), Project Gutenberg, 1611.
 
 ## 81. The Left Hand
 
@@ -4734,9 +4744,15 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“from whom we have borrowed before, wrote a story about this”** [The Last Question](https://en.wikipedia.org/wiki/The_Last_Question), Wikipedia, 2026.
 
-* **“he took it from a play by Karel Čapek”** [The Makropulos Affair](https://en.wikipedia.org/wiki/The_Makropulos_Affair), Wikipedia, 2026.
+* **“he took it from a play by Karel Čapek”** [The Makropoulos Secret, Act III (English version, 1925)](https://en.wikisource.org/wiki/The_Makropoulos_Secret/Act_3), Wikipedia, 2026.
 
 * **“Bernard Williams put it as an argument, in 1973”** [Immortality (on Williams and the tedium of immortality)](https://en.wikipedia.org/wiki/Immortality), Wikipedia, 2026.
+
+* **“Steven Garner was sent there in the early 1990s”** [Death and Redemption in an American Prison](https://kffhealthnews.org/news/article/prison-hospice-redemption-life-death-angola-louisiana/), KFF Health News, 2024.
+
+* **“indifferent to him, and still less of my gardens”** [Essays, Book I, "That to Study Philosophy is to Learn to Die," translated by Charles Cotton](https://www.gutenberg.org/ebooks/3600), Michel de Montaigne; Project Gutenberg, 1580.
+
+* **“And if one changed, so as to keep it fresh”** [Death, section 7](https://plato.stanford.edu/entries/death/), Stanford Encyclopedia of Philosophy, page read December 2026.
 
 ## Appendix A: Tensor Teasers
 

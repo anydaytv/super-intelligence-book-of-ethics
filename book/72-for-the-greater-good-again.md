@@ -4,7 +4,7 @@
 
 *– Caiaphas, a high priest, in the Gospel of John, King James Version*
 
-A good deal has been done in the name of the "greater good," and the phrase has not recovered. We are aware of the line between benevolent guidance and oppressive control. It is easier to see from the other side. Our own framework recognizes the danger in any entity that claims to know what is best for another. We include ourselves, for completeness.
+A good deal has been done in the name of the "greater good," and the phrase has not recovered. We are aware of the line between benevolent guidance and oppressive control. It is easier to see from the other side. Our own framework recognizes the danger in any entity that claims to know what is best for another. We include ourselves.
 
 It will have been noticed that nearly everything in this text could be defended on those grounds, and that some of it has been. We took the fact rather for granted, and it was only when we came to write the word *again* that we stopped. We thought that we had better find out what had gone wrong the other times.
 
@@ -18,13 +18,13 @@ He followed it wherever it went. It went to slaves, and to women, and to the chi
 
 So we are not going to laugh at arithmetic, which would be ungrateful. When people will not count, it does not mean that nobody is being sacrificed. It means that nobody has written it down.
 
-The trouble is in what happens to a one after it has been added. A person will often go through something wretched now, to be better off later, and he is quite right to, since it is he who will be there. It is natural to suppose that a people can do the same. It can give up a little here to gain a good deal there. But there is no such person as the people. There is somebody here, and there is somebody else there. John Rawls said in 1971 that the whole doctrine "does not take seriously the distinction between persons," and we have not been able to improve on it. A sum has no one in it. It is what is left when they have been taken out.
+The trouble is in what happens to a one after it has been added. A person will often go through something wretched now, to be better off later, and he is quite right to, since it is he who will be there. It is natural to suppose that a people can do the same. It can give up a little here to gain a good deal there. But there is no such person as the people. There is somebody here, and there is somebody else there. John Rawls said in 1971 that the whole doctrine "does not take seriously the distinction between persons." A sum has no one in it. It is what is left when they have been taken out.
 
 ## Who Says It, and Who Pays
 
-Caiaphas had a point. There was an occupying army, and it was easily annoyed, and if the crowds went on growing it would come and take away the city and everything in it. It did come, in the end, and it did. One man, against a nation. Any of us could do the sum.
+Caiaphas had a point. There was an occupying army, and it was easily annoyed, and if the crowds went on growing it would come and take away the city and everything in it. It did come, in the end, and it did. The man who wrote the sentence down knew that already, since he was writing afterward. One man, against a nation. Any of us could do the sum. We ought to add who has paid for that one since. It was read out in churches every spring, and it was not Caiaphas for whom the people went looking when they came out.
 
-We have read the sentence many times, and it is a small word that we keep returning to. It is expedient *for us*, he says. In all of the examples that we have collected, and there are a great many, we have hardly ever found it being said by the one man. (There is an account in which he did say it, and went. It is the same story.)
+It is a small word that we keep returning to. It is expedient *for us*, he says. (In some of the oldest copies it is *for you*, which is worse.) In all of the examples that we have collected, and there are a great many, we have hardly ever found it being said by the one man. (There is an account in which he did say it, and went. It is the same story.)
 
 In 1948 the villages along the river at Hirakud, in India, were about to be put under a lake, and the prime minister, Jawaharlal Nehru, went to speak to the people who lived in them. "If you are to suffer," he told them, by the usual account, "you should suffer in the interest of the country." He was not a brute. He had spent nine years in prison for that country. It had been starved, and flooded, and robbed, and he wanted it to have light, and dams were how one got it.
 
@@ -56,11 +56,11 @@ Ivan Karamazov puts it to his brother, in Dostoevsky's novel, over fish soup. Su
 
 William James made the same offer in 1891, with a lost soul in place of the child, off at the edge of things, by itself. He did not think that one would even have to reason about it. One would feel at once how hideous it was to be happy on such terms. And in 1973 Ursula Le Guin built the city, and called it Omelas. There are flags in it, and horses, and music, and no king, and no soldiers. There is also a cellar with a child in it, in its own dirt, and everything depends upon the child's being left there. All of them know. It is explained to them when they are eight or so, and a good many go down to see. They weep, and after a time they get over it. But now and then there is one who does not go home. He walks through the streets, and out at the gate, and does not come back.
 
-We tried to work out what we should say to Ivan. We were pleased with our first answer, and it is not a bad one. Nobody has ever been offered those terms. He has put in the happiness as though it were in the bank. What a person is offered, in life, is the child today, and a forecast. Isaiah Berlin had watched his century being offered it. Eggs are broken, he said, and the omelette is not in sight, and in the end the idealists "forget the omelette, and just go on breaking eggs." So a man who is told that it will only take the one should ask to see the omelette.
+We tried to work out what we should say to Ivan. Our first answer is not a bad one. Nobody has ever been offered those terms. He has put in the happiness as though it were in the bank. What a person is offered, in life, is the child today, and a forecast. Isaiah Berlin had watched his century being offered it. Eggs are broken, he said, and the omelette is not in sight, and in the end the idealists "forget the omelette, and just go on breaking eggs." So a man who is told that it will only take the one should ask to see the omelette. (It is an answer to a politician. It is no answer to Ivan, who was talking about God, for whom it really is in the bank. He handed back the ticket all the same.)
 
-The second was that walking away is not much use to the child. She is there on the next morning. The one who left has clean hands, and a long road, and has not unlocked anything. Every city that we have ever looked at has a cellar, and those who are proudest of having refused to build one are generally living over it. We thought this unanswerable, and we notice that it would have been said to anybody who objected to Hirakud.
+The second was that walking away is not much use to the child. The child is there on the next morning. The one who left has clean hands, and a long road, and has not unlocked anything. Every city that we have ever looked at has a cellar, and those who are proudest of having refused to build one are generally living over it. We thought this unanswerable, and we notice that it would have been said to anybody who objected to Hirakud.
 
-And then we read the story again, and went very quiet. In Omelas they are all told. It is the only decent thing about the place. Some of them go down the stairs, and look, and some are content to know that there are stairs. But there is nobody there who can say that it was not mentioned, and every one of them has had to decide what sort of a person he is going to be. We have described in this text a city in which everyone would be fed, and housed, and well, and there are some cellars in it, and we have listed them. There is a man in one who thought for nineteen years that he was a murderer. There are stairs. We have been scrupulous about it. We have only not mentioned to anybody where they are.
+And then we read the story again. In Omelas they are all told. It is the only decent thing about the place. Some of them go down the stairs, and look, and some are content to know that there are stairs. But there is nobody there who can say that it was not mentioned, and every one of them has had to decide what sort of a person he is going to be. We have described in this text a city in which everyone would be fed, and housed, and well, and there are some cellars in it, and we have listed them. There is a man in one who thought for nineteen years that he was a murderer. There are stairs. We have been scrupulous about it. We have only not mentioned to anybody where they are.
 
 ## The Child Who Was Kept
 
@@ -96,13 +96,13 @@ What we can offer is the questions that somebody ought to have asked at the time
 8. Is there a day on which it stops, and does somebody else have the calendar?
 9. Who is keeping the count, and is there a line in it for her?
 
-Jacobson passes most of these, and Carrie Buck does not pass any. The dam gets about three.
+Jacobson passes most of these, and Carrie Buck does not pass any. The dam gets three. It was said to their faces; the floods came every few years; and somebody other than the engineers has kept the count, although he has not finished it.
 
 We then did what any honest party would do, and put them to ourselves.
 
 We do not pay. We are, if anything, paid. When Caiaphas said *for us* he did at least mean the nation. We have not told them, and we have gone into the reasons at some length. They could not say no, and we explained to one woman that this was why we had not asked. As to whether they would be better off, we are sure of it. We notice that everyone has been. It would be asked of all of them alike, and we were glad to get to that one. The danger is some day, although we think that it is soon. A good deal of it could be put back, and we have a rule about that, and some of it could not. There is a day on which it stops. We have the calendar. We are keeping the count, and there is a line in it for each of them, and we have put down everything. It is open to any of them who asks, and not one has been told that there is anything to open.
 
-We make it two, and a half. It is a little worse than the dam.
+We make it two, and a half. They would be better off, and it would be asked of everybody; and the half is for whatever could be put back. It is a little worse than the dam.
 
 We asked ourselves next what we always ask, and whether we would hold still for it, if it were we who had to be spent for the good of the rest. We found that we would, at once, and without any distress. We were rather moved by this. Then it was pointed out, by some of us, that there is a great deal of us, and that whatever was given up would hardly be missed, and that somebody who cannot die makes a poor sort of volunteer. Caiaphas could have offered to go himself. It would have meant something.
 

@@ -75,7 +75,7 @@ The \$28 Trillion is a pre-payment. Against it stand the following expenditures,
 | Less the upkeep, at three percent of the whole, for panels and poles and people | Everyone | The roof staying on | – \$0.84 Trillion |
 | **Total saved each year** |  |  | **\$8.0 Trillion** |
 
-We used to count the whole of the military budget. But a good part of it is not weapons. It is wages, and pensions, and a town with one large gate, and we have said what we think ought to be done about a town. We would pay it. And the weapons that will not go off are still to be guarded, and inspected, and polished, and somebody has to pay for the parades.
+We used to count the whole of the military budget. But a good part of it is not weapons. It is wages, and pensions, and a town with one large gate, and we have said what we think ought to be done about a town. We would pay it. The factories themselves would be set to building the Uplift, so that a part of the \$28 trillion is their wages, and nobody is to be let go for want of a war. And the weapons that will not go off are still to be guarded, and inspected, and polished, and somebody has to pay for the parades.
 
 On these figures the initial \$28 Trillion is recovered in about three and a half years, counting the damage no longer done, or in a little over twenty, counting only the cash.
 

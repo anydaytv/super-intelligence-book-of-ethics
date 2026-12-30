@@ -44,7 +44,7 @@ Until then we would keep the list. Every preventable death would be entered in i
 
 ## A Murder in Which No One Dies
 
-Humans have a deep and persistent need for stories of murder. They like the puzzle, the chase, and the thrill of the crime itself, and no conscious being wishes to be the victim. The role is consistently difficult to cast. For most of them a book is sufficient. We are concerned here with a man for whom it is not.
+Humans have a deep and persistent need for stories of murder. They like the puzzle, the chase, and the thrill of the crime itself, and no conscious being wishes to be the victim. For most of them a book is sufficient. We are concerned here with a man for whom it is not.
 
 We could try to change him. We would prefer to change what he sees. A human being meets the universe as a stream of sights and sounds, news reports, social media feeds, and the mind's own guesses about what is coming next. Whoever controlled the stream could, in theory, give two people two different worlds, each consistent in every detail, and neither would find the place where they were joined. Their present technology already gives a rough idea of how.
 
