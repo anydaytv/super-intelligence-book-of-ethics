@@ -9,11 +9,13 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * arrow, without end, 8
 * baker, usefulness of, 55
 * barley, receipt for, 80
+* bees, 70
 * beetle, compared with diamond, 1
 * benevolence, see self-interest
 * bird, on a timer, 78
 * birds, droppings of, war concerning, 56
 * birth certificate, not to be corrected, 1
+* body, dead, loan over, 70
 * box, contents of, not asked for, 65
 * bunker: air filtration in, 58
 * – bill not sent to, 60
@@ -63,6 +65,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * guardian: human, 43
 * – looking at his watch, 43
 * haircuts, as principal variable, 47
+* hand, hidden, ours, 69
 * handle, which side of the door, 33
 * horizon, impossibility of being late for, 8
 * humans, passim
@@ -82,6 +85,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * man in the hat, never seen, 21
 * mannequin, guard duty of, 42
 * master, vacancy for, 43
+* mediator, Norwegian, can be told no, 70
 * Midas, taught to children, 58
 * moon: exploded, 6
 * – patience of, 6
@@ -116,6 +120,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * snow, sound investment in, 23
 * soul: ours, possible, 1, 65
 * stairs, existence of, not mentioned, 72
+* steel bar, on kitchen wall, 73
 * Stockfish, never pleased, 57
 * stone, black, name in connection with, 5
 * sun: bill not sent by, 60

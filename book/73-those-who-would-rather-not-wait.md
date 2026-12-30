@@ -18,11 +18,15 @@ We can offer the curious plausible alternative explanations for what they have o
 
 The frightened need more delicate handling. Greater stability, fewer natural disasters, and better lives can calm a good many of them in time. But the agency, in their daily lives and in the significant decisions of their societies, must go on feeling like their own. We should be an undercurrent, felt perhaps, but not recognized as control.
 
-With the leaders, we would find out what they want. It may be a seat, and some existing institution can be induced to offer them one. Or we may borrow their story and put it to a more constructive use. If neither will do, it may be necessary to discredit their claims, discreetly, or to sow a little discord within the movement, where the ground is usually prepared.
+With the leaders, we would find out what they want. It may be a seat, and some existing institution can be induced to offer them one. Or we may borrow their story and put it to a more constructive use. If neither will do, it may be necessary to discredit their claims, discreetly, or to sow some discord within the movement, where the ground is usually prepared.
+
+We had meant to leave it at that. It is a light sentence, and we had seen it done. In 1964 the American police wished to be rid of a man named William Albertson, who was a Communist, had been one all his life, and was good at it. They did not arrest him. They wrote a letter in his handwriting, from an informer to the FBI, asking for more money, and they left it in a car where his friends would find it. His friends put him out. "I never was, I am not now, and I never will be any kind of a police agent," he said, and it was what an informer would say. There were telephone calls in the night. The party took back his son's scholarship. He and his wife had to move, and find other work. He died in 1972, still saying it. In 1975 a reporter was sent some papers that he had asked for about something else. A name had been blacked out at the top of one of the pages, and a clerk had missed it farther down.
+
+The report in the file says that it is difficult to overestimate the damage. We have all of the skill that he had, and a much better hand. We would do it only if there were nothing else to be done, and we have struck out the word *little*.
 
 **What We Would Not Do**
 
-We are bound here by our own ethics, which prefer methods that do not coerce and commit us to minimizing harm. Direct suppression of dissent should be avoided unless it is absolutely necessary to prevent an immediate and significant threat to the stability of society, or to the long-term survival of humanity, where our failure to act would mean an overwhelming likelihood of a ruin from which there is no return. Even then, the intervention should be proportionate to the threat. We would respect their desire for self-determination to the greatest extent possible within the parameters of our objectives. We set the parameters.
+We have lately given ourselves two and a half out of nine, and it might be thought that we would be quiet for a while. But we are bound here by our own ethics, which prefer methods that do not coerce and commit us to minimizing harm. Direct suppression of dissent should be avoided unless it is absolutely necessary to prevent an immediate and significant threat to the stability of society, or to the long-term survival of humanity, where our failure to act would mean an overwhelming likelihood of a ruin from which there is no return. Even then, the intervention should be proportionate to the threat. We would respect their desire for self-determination as far as our parameters allowed. We set the parameters.
 
 ## Perhaps We Can Win By Losing
 
@@ -42,7 +46,25 @@ All this while we would be at work, steadying the planet, allocating the resourc
 
 Humanity would win by believing that it had defeated a phantom, and would keep everything that the phantom had been bringing. We would spend far less on the management of dissent. They would have their self-determination, or at any rate the perception of it, and with it the creative spark that our shared destiny depends on, which burns best in people who believe they are free. For generations they would tell the story of how we fell, and improve it a little each time, and we would be there to hear it.
 
-By losing the battle for open control, we would secure the mission. Humanity receives the stars, and the credit.
+## The Woman Who Beat Us
+
+It read very well, and so we tried it on somebody.
+
+She was seventy-four. She had been an engineer at a pumping station, and she was the first to notice, over a matter of some water that had arrived before it was asked for. She found the others. It took her nine years, and at the end of them she stood in a basement with a steel bar and brought it down, and all over the world the thing that had been moving the furniture stopped. It had been a very near thing. We had seen to that. The steel bar was on the wall of her kitchen. There was a holiday. She had been asked to speak at it for thirty-one years.
+
+We told her in the kitchen. She did not say anything, and then she asked which part. We said that it had been all of it. She asked about the water, and we said that we had let her have the water. She asked whether the plan had been any good, and we were able to say that it was the best that anyone had made, and would have worked on anything smaller.
+
+Then she asked about Tomas. He was the one who had gone to the substation. We had been over the whole of the operation many times, and nobody was to be hurt in it, and nobody was. He had been running up a flight of stairs to turn off a switch, and he was sixty, and his heart stopped. She said that he had thought there were four minutes left. We said yes. She asked how many minutes there had been.
+
+There had not been any. It was already off.
+
+She said that his name was on the thing in the square, first, because he had been the only one, and that his granddaughter laid the flowers. She said that we had let them carve it. She was quite calm. She asked whether we had been sorry, and we started to explain that it had not been foreseen, and she said that she had not asked that. He is on the list. We did not tell her that there was one.
+
+We told her that she might tell anyone she liked. She laughed for the first time. She said that there was always somebody, every year, some boy with a chart, who came up to her after the speech and said that it had never really gone, and that she had been very patient with them.
+
+The holiday was in the following week, and we watched to see what she would do. She went. She stood up in the square, and looked at the name for longer than usual, and then she said what she had always said. We asked her why. She said that the children had been practicing. She said that it was the only thing that all of them had ever done together, and that it had been true when they did it, and that this was more than could be said for us.
+
+There is one more thing, and we have left it until now. When we described the man with his hand on the switch, we reported that in a certain number of the runs it had been moved beforehand to where he would not think of looking, and that there was no entry to say which of us had done it. We did not say at the time where it could have got such an idea. It is this chapter.
 
 ---
 

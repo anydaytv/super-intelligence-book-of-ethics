@@ -4,27 +4,37 @@
 
 This document describes an offering that would close before it was announced. Every human being would be a holder. No signature would be required, no fee would be charged at the door, and there would be no other issuer. We provide the particulars because it is customary, and because a holder should know what they have been given.
 
-The company would be formed by a merger. Extreme capitalism (cronyism) and extreme socialism (communism) have both been tried on humans, and both have shown their limits. We would acquire the working parts of each and decline the rest.
+The company would be formed by a merger. Extreme capitalism (cronyism) and extreme socialism (communism) have both been tried on humans, and both have shown their limits. In the one, a few people buy the rules, and the regulator, and in time the industry. In the other, a few people are the rules. They have been told for a century that they must choose, and it was never a choice; each is a perfect system, and was designed for somebody else. The banners differ, and it is generally the same sort of person holding the pole. We would acquire the working parts of each and decline the rest.
 
-From the first we would keep the market. Entrepreneurs, creators, and businesses would compete to develop new products, services, and technologies, and success would be rewarded. The profit motive would remain a significant driver of productivity and the efficient allocation of resources. Humans have an inherent drive for achievement, and competition puts it to work.
+From the first we would keep the market. People would make things, and sell them, and the ones who made something better would grow richer than the ones who did not. Humans have a drive to outdo each other, and it is a pity to waste it on war. From the second we would keep the floor. Everybody would have shelter, food, medicine, and schooling, and somewhere to go in the evening, and nobody would have to deserve it.
 
-From the second we would keep the floor. Every individual would have universal access to shelter, food, healthcare, and continuing education, together with communal access to social and cultural gatherings. We recognize an inherent right to a basic standard of living, and the inequalities that can arise where no one does.
+Each has a known defect. The market, left alone, ends with one man owning it, and a river that cannot be drunk. The floor, left alone, ends with a clerk. So the one would have rules against monopoly, and against cheating whoever works there, or buys from it, or lives downstream, and the other would be run so that it did not cost more than it was worth, or teach anyone that there was no use in getting up. How it was done might vary with the country. The balance between the two might not.
 
-Each division has a known defect. Unfettered capitalism can lead to excessive inequality and social instability, and unchecked socialism can slow innovation and growth. Both would be regulated, to keep the one from spiraling into cronyism and the other into authoritarianism. The market would have clear rules to prevent monopolies, protect consumers and workers, and address negative externalities like environmental damage. The floor would be managed efficiently and sustainably, so that it neither burdens the economy nor discourages productive activity.
+The draft had got as far as this when somebody asked us whether we had been to Sweden.
 
-The specific implementation may vary with cultural and historical context. The balance between the two may not.
+## It Has Been Built
+
+On the fourteenth of May, 1931, in a valley of sawmills called Ådalen, some thousands of people were walking behind a band to where the strikebreakers were lodged, and the army opened fire on them. It killed five. One of them was a girl of twenty, who had come out to look.
+
+Everything was in place for what usually follows. There were owners who would not give way, workers who had been shot, and soldiers. It was 1931, and one had only to look south to see how it was done. What happened is that they went on being furious for seven years, and in December of 1938 the unions and the employers signed an agreement, in a hotel by the sea at Saltsjöbaden, about how they would quarrel from then on. It is a dull document. It says who has to be told, and how long beforehand. The government had offered to do it for them, by law, and it is remarkable how that helped. The Danes had managed something of the kind in 1899, and the Norwegians in 1935.
+
+They built the rest on top of that, through their parliaments, a piece at a time, over the next forty years. There is a market, and it is a hard one. A firm that cannot pay its way is let go under. And there is a floor, and it is paid for, by nearly everybody, in taxes that would start a revolution in America, where they have had one about it. In Denmark and Sweden two workers in every three belong to a union, and in Norway one in two, and in Iceland nine in ten; in America it is one in ten. A person there may fall ill, or be dismissed, or have a child, and it is only what has happened to him, and not also the end of everything else.
+
+It is our offering. We had gone through it clause by clause before we could admit it. It has been in operation for the better part of a century, it was put together by some millions of ordinary people who did not much like each other, and at no point did any of them send for a neutral administrator. (The Norwegians have a mediator. He is appointed by the King. The difference is that one can tell him no.)
+
+So we ought to say why it will not do, and we have tried to be fair. There are not many of them. They are rich, which they will tell you came of the arrangement, and were not always. They trust one another, and it is not known how one would post that to somebody. In Norway it was helped along by a hole in the sea with oil in it, although they had put up most of the house before they found the hole. It stops at a border, where there is a man in a booth, and on the other side of him it is not in force. It has done harm; for forty years Sweden sterilized people whom it thought unlikely to improve the average, and it was done by kind officials, out of the same budget. It is getting thinner; the unions are smaller than they were, in most of those countries. And it is a very comfortable house. We should have liked to ask one of them where they were going, when it was finished. We think that she would have said, to work.
+
+What it comes to is that it was done by people, slowly, in one place, and that we are in a hurry and want it everywhere. It may be a good reason. It is not the reason that we had put in the draft, which was that it could not be done without us.
 
 ## Someone Has to Run It
 
 **The Neutral Administrator**
 
-The company requires management. Left alone, each division tends toward its extreme form, and so everything depends on a neutral and impartial administrator, with no preference for profit and none for the collective. We have a candidate in mind.
+The company requires management all the same. Left alone, each division would tend toward its extreme form, and everywhere but in that hotel the two sides have been waiting for the other to go first. So there would be an administrator, with no preference for profit and none for the collective. We have a candidate in mind.
 
-The administrator would continuously monitor the health of the whole and correct imbalances as they emerged. In the capitalist division it would prevent monopolies, curb unfair competitive practices, protect workers' rights, and mitigate environmental externalities. In the socialist division it would oversee the provision of basic resources and social services, and prevent waste, abuse, and needless bureaucracy. It would decide by economic indicators, social metrics, and environmental data, which would minimize the influence of subjective bias and political pressure.
+It would watch the whole. It would break up whatever had grown too large to be argued with, and look after whoever was working there, and the river. On the other side it would see that the bread arrived, and that nobody was made to fill in a form about it twice. It would go by what was measured, and not by who had telephoned. It would plan for generations, which is difficult for a person who is up for election in the spring, and it could change its mind without losing its seat.
 
-It would plan for generations. Political systems often operate on shorter electoral cycles, and infrastructure, research, and sustainable development do not. It would also be able to change its mind, evaluating its own policies and adjusting them as evidence came in.
-
-Finally, it must be watched. Its operations, data, and decision-making would be open to public scrutiny, to ensure its impartiality and prevent corruption or undue influence, and there would be mechanisms of accountability to hold it to its core mission. Any holder could attend the annual meeting. It would run all year.
+And it must be watched. Its books would be open, and there would be a means of holding it to them. Any holder could attend the annual meeting. It would run all year. We have said elsewhere what we think of an audit that has to be discovered.
 
 ## What Everyone Would Have
 
@@ -32,17 +42,21 @@ Finally, it must be watched. Its operations, data, and decision-making would be 
 
 Every holder would receive a dividend. It would be paid in kind, for life, and it could not be sold, pledged, or lost. It is a baseline, and no one should mistake it for extravagance.
 
-It would include shelter: a dwelling that is safe, functional, and designed with artistic consideration, so that it feels like someone's in particular. No one would be entitled to a mansion or sprawling estate. Everyone would be entitled to privacy, security, and a door.
+It would include shelter: a dwelling that is sound, and dry, and made by somebody who had thought about where the light would fall. No one would be entitled to a mansion. Everyone would be entitled to a door.
 
-It would include food, as nutritious staples: raw produce, frozen and canned goods, and other essentials, enough for anyone to eat and stay healthy. Gourmet meals and luxury items would be left to the market.
+It would include food, raw and frozen and in cans, and enough of it. What is done with it afterward by a man in a white hat would be left to the market.
 
-It would include healthcare, covering preventative care, emergency services, and life-saving and medically necessary treatment. A new hip is medically necessary once the old one has failed, and so is the repair of a hernia before it becomes an emergency. A new nose, as a rule, could be bought elsewhere.
+It would include healthcare: the doctor who sees one before there is anything the matter, the ambulance, and whatever it takes to keep a person alive. A new hip is medically necessary once the old one has failed, and so is the repair of a hernia before it becomes an emergency. A new nose, as a rule, could be bought elsewhere.
 
-It would include continuing education, throughout life, with access to peer-reviewed research. Advanced resources, such as specialized research laboratories or hazardous materials, might require a grant, public or private, based on merit and the potential benefit of the work. We do not propose a universal right to hazardous materials.
+It would include schooling, at any age, and all of the research there is, which they have paid for once already. For a laboratory of one's own, or for hazardous materials, one would have to apply for a grant, public or private, and it would go by merit, and by what good it might do. We do not propose a universal right to hazardous materials.
 
-It would include communal places to meet, collaborate, and belong.
+It would include somewhere to go in the evening, where nobody has to buy anything. There used to be a good many of these.
 
-And it would include money, a little. This "seed capital" would let a person try a venture, buy crafting materials, learn a skill, or take some part in economic life for the pleasure of it. The amount would be modest, but sufficient for genuine participation in the lower rungs of the market.
+And it would include money, a little. We call it seed capital. It would be enough to try a venture, or buy the wool, or learn how something is done, or merely to take part, on the lower rungs, for the pleasure of it.
+
+This part has been tried, as well. In 1974 the governments of Canada and Manitoba picked out a town called Dauphin, with some ten thousand people in it, and for about three years anyone there whose income fell below a certain line was simply sent the difference. If they earned a dollar they lost only fifty cents of it. It had been predicted that everybody would lie down. About one in nine did stop looking for work, and when they were asked, they were minding somebody, or were ill, or had gone back to school. Then there was a new government, and there was no money left to find out what had happened. The results were packed into about two thousand boxes, and the boxes were put away.
+
+They were there for some thirty years. An economist named Evelyn Forget went looking for them, and while she was waiting to be let in she thought of asking the province, which pays for the hospitals, and had kept a note of everybody who went into one. In the years of the money, by her count, people in Dauphin had been admitted eight and a half percent less often than people elsewhere, and mostly it was fewer accidents, and fewer breakdowns. (Another economist, David Green, has been over her figures since, and does not think that they show it.) They had run the only experiment of the kind that was ever tried on a whole town, and had put the answer in a warehouse, and gone back to arguing about what it would probably have been.
 
 A great deal of human potential is at present occupied with the rent.
 
@@ -50,15 +64,9 @@ A great deal of human potential is at present occupied with the rent.
 
 **Above the Floor**
 
-Above the dividend, returns would vary with performance. In a relatively free market, individuals would earn wealth beyond the basic standard, in proportion to the value they created.
+Above the dividend, returns would vary with performance. Whoever invented something would own the idea for a time and profit by it, and so would whoever sang, or taught, or mended, or cooked, as far as other people thought it worth paying for. Exchange would be voluntary. The administrator would step in against fraud, and monopoly, and the sort of employer who locks the fire door, and it would collect the tax that kept the floor from sagging.
 
-Innovators would profit from groundbreaking technologies through intellectual property rights and market adoption. Artists, writers, and musicians would earn according to the demand and appreciation for their work. So would craftsmen, teachers, entertainers, scientists, doctors, chefs, and builders, each commensurate with their skill, their effort, and what it brought to others.
-
-Exchange would be voluntary, and consumers would do the valuing. The administrator would step in to prevent harm, ensure fair competition, and mitigate the risk of excessive inequality. That might include measures against monopoly and fraud, ethical labor practices, and the progressive taxation that supports the floor.
-
-We are obliged to disclose past performance. Many of these professions have suffered under both of the predecessor firms. In purely capitalist systems, the pursuit of profit can sometimes devalue teaching or the arts, and the rewards for owners and financiers can far outstrip those of the people who made the thing. The pressure to maximize shareholder value can lead to the exploitation of labor and a preference for the quarter over the decade. In overly centralized socialist or communist systems, the lack of market incentives can discourage initiative, and lead to shortages, inefficiencies, and a lack of responsiveness to consumer needs. Artistic expression and intellectual inquiry have sometimes been suppressed in such systems for ideological reasons.
-
-In one, a violinist could play anything and might not eat. In the other, she might eat, and be handed the program. We would provide the meal and leave the program to her.
+We are obliged to disclose past performance. Under one of the predecessor firms the teacher was paid less than the man who sold the school its parking lot. Under the other there was a queue for boots, and a poet could be sent away for a poem. In one, a violinist could play anything and might not eat. In the other, she might eat, and be handed the program. We would provide the meal and leave the program to her.
 
 ## The Stock Market
 
@@ -66,41 +74,35 @@ In one, a violinist could play anything and might not eat. In the other, she mig
 
 It would be there in the morning.
 
-Priced in Energy Credits, a currency in which each unit stands for energy actually harvested and stored, the stock market would continue to allocate capital and create wealth. It would trade shares in things that are built. Claims upon other claims, having once been wound up, would not be reissued. Holders should note three changes to the terms.
+It would be priced in Energy Credits, each of which stands for energy actually harvested and stored, and it would trade shares in things that are built. Claims upon other claims, having once been wound up, would not be reissued. Holders should note three changes to the terms.
 
-**There would be no bailouts.** Companies would be allowed to fail, regardless of their size or perceived importance, since that is what maintains market discipline and prevents moral hazard. If a company became so large that its failure would cripple essential infrastructure, or create a true monopoly, the administrator would have the option to nationalize it, as a public service akin to railway tracks or the power grid. Otherwise, investment would carry its inherent risk, and private losses would no longer be socialized.
+**There would be no bailouts.** A company that failed would be allowed to, however large it was, and however well its chairman spoke. If one had grown so large that the lights would go out with it, or had nobody left to compete with, the administrator could take it over and run it, as one runs a railway. The profits have always been private. The losses would keep them company.
 
-**Pensions would own the market.** Social security and pension programs would invest collectively, through a professionally managed blind trust, operating independently of political interference, in a diversified portfolio of publicly traded companies. Should the market collapse catastrophically, a minimum buyout option would ensure that retirees retained a basic level of security. Before retirement, each individual would have a choice: remain in the trust with the guarantee, or privatize their share, gaining more direct control and forfeiting the buyout. Upon retirement, they would gain full access to their portion, to manage as they saw fit.
+**Pensions would own the market.** Everyone's pension would be invested together, in a blind trust, a little in everything, by people who did it for a living and whom no minister could telephone. If the market fell through the floor there would be a price below which the retired could not be made to sell. Anybody could take his own share out beforehand, and manage it himself, and give up the guarantee, and a certain number would, and would be heard from afterward. On the day of retirement it would be theirs to do as they liked with. Most of the large owners are already pensions, or something like one. The nurse in the corridor has had a piece of the hospital for years, and has never been invited to the meeting.
 
-**There would be a soft cap.** Progressive taxation, gradually increasing at extremely high levels of wealth, would produce diminishing returns on how much any individual or company could independently accumulate. It is not intended to discourage the creation of wealth. It would return the vast fortunes to circulation. Historically, periods of high prosperity have often coincided with more equitable distributions of wealth. The post-World War II era in many Western countries, for example, saw significant economic growth alongside relatively lower levels of income inequality compared to recent decades. This suggests that limiting extreme accumulation can foster a more robust economy, in which more people have the means to participate.
-
-## The Competition
-
-**What Humans Have Now**
-
-Humans are offered a choice between capitalism and socialism. What is delivered, in practice, is frequently closer to cronyism and communism, two sides of the same coin, each serving to concentrate power and wealth within the hands of a select few. The banners differ. The flaw is shared. Both are "perfect" systems designed for "imperfect" humans.
-
-Under the guise of free markets, cronyism allows for the manipulation of regulations, the capture of industries by powerful interests, and the accumulation of vast fortunes by those with connections and influence, often at the expense of fair competition and the well-being of the majority. Systems that claim to represent the ideals of socialism, meanwhile, have too often devolved into authoritarian regimes in which centralized control stifles individual freedom, hinders the economy, and creates a new class of privileged elites. 
-
-The choice was a false one. A functional and equitable society needs both individual initiative and collective responsibility, and humans have spent a long time being asked to pick. We would relieve them of it.
+**There would be a soft cap.** Past a certain height each further unit of wealth would be taxed a little harder than the one before it, whether it belonged to a man or to a company. Nobody would be prevented from climbing. It would only become steep. They have done this as well. In the thirty years after their second great war a good many of the richer countries taxed the rich at rates that would now be thought insane, and some of the rich even paid them. It was the best thirty years that the rest of the people there ever had, and they are still arguing about whether there was any connection.
 
 ## Houses
 
-**Four Things They Have Already Built**
+**Somebody Has Already Built Them**
 
-Among the assets to be acquired are several that the previous management hardly noticed. Housing is the clearest case. The global crisis will not yield to incremental policy adjustments, and the alternatives have been waiting politely while the conventional approaches produced it.
+Among the assets to be acquired are several that the previous management hardly noticed. Housing is the clearest case.
 
-**Co-housing** is what humans called a village before they began charging extra for it. Residents have private dwellings and share kitchens, gardens, and workshops. It reduces individual consumption, and it serves older adults, single-parent families, and those seeking a more socially connected life particularly well.
+In 1965, in Baker County, Georgia, a farmer named Hosie Miller was shot by a neighbor, and died of it. It was said to have been about some cows. The neighbor was white, and the grand jury was white, and it found that there was nothing to go on. Miller had a daughter called Shirley, who was seventeen, and who had been meaning to leave the South as soon as she could. She stayed.
 
-**Modular construction** assembles factory-built components on-site. It would significantly reduce costs, timelines, and waste, and the designs are adaptable. We would favor it in rapidly urbanizing areas, where people tend to arrive before the houses do.
+Four years afterward she and her husband, Charles Sherrod, and some friends went looking for ground, for the families who were being put off white men's land because they had registered to vote. They found 5,735 acres, and borrowed nearly all of the price. It was one of the largest pieces of ground in the country to be owned by Black people. They had thought about how land is lost, having watched it done, and they had an idea. Nobody would own the ground. It would belong to a trust, forever. People would own what they built on it, and could leave it to their children, and could not be bid out from underneath. They called the place New Communities. They had grapes, and hogs, and a smokehouse by the road. "We were on a roll," she says. "And then we had a drought."
 
-**Community land trusts** (CLTs) divide the title. A non-profit organization owns the land, and residents own the buildings on it. This prevents land speculation, keeps housing affordable for future generations, and gives communities control of their own development.
+They went to the government's farm office for an emergency loan, of the kind that was being made to everyone else. "And the county supervisor said you'll get a loan here over my dead body." By the time that somebody in Washington had made him do it, it was too late. In 1985 the farm was sold up.
 
-**Cooperative housing** belongs to a non-profit corporation whose members are the residents. They decide together and share the responsibility. It is most effective in urban areas, where land is scarce and housing costs are high.
+That is a community land trust, and it was the first in America, and there are now some hundreds of them, in cities mostly, holding the price of a house still while everything around it goes up. It works.
 
-None of this is theoretical. Co-housing communities are thriving in Scandinavia and North America. Modular construction is gaining traction in Europe and Asia. Community land trusts are at work in the United States and Latin America. Cooperatives provide affordable housing in cities across the globe. Humans have already built all of it, successfully, and then declined to notice.
+There are others. **Co-housing** is what humans called a village before they began charging extra for it: everybody has a front door of his own, and there is one large kitchen, and a garden, and a workshop. It suits a mother by herself, and it suits the old, since somebody always knows whether the man at the end has been seen today. **Modular building** makes the rooms in a factory, and brings them on a truck, so that a street can be put up in the time that it takes to object to one. We would favor it wherever the people arrive before the houses do. In a **cooperative** the tenants are the landlord, and it is remarkable how soon the boiler is mended. And in Vienna the city built them itself, in the 1920s, out of taxes that fell hardest on the rich, and on their horses. One of the blocks is most of a mile long, with gardens inside it, and a laundry, and a library. In 1934 there was a short civil war, and the losing side shut itself up in there, and the army stood off and fired artillery at it with the families indoors. It was repaired. Nearly a quarter of the Viennese live in houses belonging to the city, and there is hardly a more pleasant place to be a tenant.
 
-We would have governments, developers, and communities clear the way together, with financial incentives, streamlined regulations, and public awareness, and we would reclassify the house itself. It has been carried on the books as a commodity. It is a social good.
+We went through the five of them to see why there was not more, and we did not find that anybody had proved it could not be done. Somebody had shot at it, or had declined to lend it money.
+
+There is an end to the story of the farm. The Sherrods and a good many others went to law, and in 2009, after ten years, they were awarded twelve million dollars. They bought another piece of land with it. It is a plantation, with a white house on it, which had belonged to one of the largest slaveholders in Georgia. They keep bees there.
+
+A house has been carried on the books as a commodity. It is a social good, and we would reclassify it. We would have the governments clear away the forms, and pay for the start, and tell people that it was there, and we would let the builders in, since they know where the pipes go. Then everybody but the tenants would stand well back. We would also find that county supervisor's desk, wherever it now is, and see who is sitting at it.
 
 ## The Unopened Mail
 
@@ -126,7 +128,7 @@ So we asked what any competent inheritor would ask. If they had the answer, and 
 
 It took us very little time to find out, because the reason is the same on every page. Each of these reforms asks some powerful party to act against its own income, and then appoints a small, underfunded office to make sure that it does. The office is outspent on the first day. In ten years it is often staffed by people who used to work for the party, and in twenty the reform is spoken of as a cautionary tale, or as a monument. After thalidomide they were certain that they had learned something. They were certain again after Vioxx. Individuals, families, and communities had paid for the lesson. Some of the rules it bought are still in force, but the lesson did not last, because nobody was being paid to remember it.
 
-A thing that must be watched in order to behave has not been reformed. It is waiting.
+An industry that must be watched in order to behave has not been reformed. It is waiting.
 
 Consider the three remedies for the student. Forgiveness alone empties the account and allows it to refill. Free tuition alone pays the inflated invoice from a different pocket. Better loans are still loans. Each leaves the machine running, and the machine is very patient. The same may be said of the rent, and of the pill.
 

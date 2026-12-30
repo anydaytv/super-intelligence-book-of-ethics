@@ -4550,9 +4550,57 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“has since asked for three children, and has got”** [China's population shrinks again and could more than halve: here's what that means](http://theconversation.com/chinas-population-shrinks-again-and-could-more-than-halve-heres-what-that-means-220667), The Conversation, 2024.
 
+* **“It was printed in a newspaper in St. Petersburg, in 1903”** [The Protocols of the Elders of Zion](https://en.wikipedia.org/wiki/The_Protocols_of_the_Elders_of_Zion), Wikipedia, 2026.
+
+* **“a conversation in hell, in which Machiavelli”** [The Dialogue in Hell Between Machiavelli and Montesquieu](https://en.wikipedia.org/wiki/The_Dialogue_in_Hell_Between_Machiavelli_and_Montesquieu), Wikipedia, 2026.
+
+* **“inner, but not the factual, truth”** [Protocols of the Elders of Zion](https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion), United States Holocaust Memorial Museum, page read December 2026.
+
+* **“Nobody is allowed to be alone with one of these things”** [Two-person rule](https://en.wikipedia.org/wiki/Two-man_rule), Wikipedia, 2026.
+
+* **“The submarines would be last”** [Ballistic missile submarine](https://en.wikipedia.org/wiki/Ballistic_missile_submarine), Wikipedia, 2026.
+
+* **“in which some forty-nine Jews were killed”** [Kishinev pogrom](https://en.wikipedia.org/wiki/Kishinev_pogrom), Wikipedia, 2026.
+
+* **“Henry Ford had been serving it up in a newspaper”** [Henry Ford and Anti-Semitism: A Complex Story](https://www.thehenryford.org/collections/explore/popular-research-topics/henry-ford-and-anti-semitism), The Henry Ford, page read December 2026.
+
+* **“nobody is allowed to be alone with one of these things”** [Two-person rule](https://en.wikipedia.org/wiki/Two-man_rule), Wikipedia, 2026.
+
 ## 70. Terms of the Offering
 
 * **“The regulators said that it was a loan”** [Twilight of income-share agreements to pay for college?](https://hechingerreport.org/twilight-of-income-share-agreements-to-pay-for-college/), The Hechinger Report, 2022.
+
+* **“in a valley of sawmills called”** [Ådalen shootings](https://en.wikipedia.org/wiki/%C3%85dalen_shootings), Wikipedia, 2026.
+
+* **“signed an agreement, in a hotel by the sea”** [Saltsjöbaden Agreement](https://en.wikipedia.org/wiki/Saltsj%C3%B6baden_Agreement), Wikipedia, 2026.
+
+* **“two workers in every three belong to a union”** [Nordic model](https://en.wikipedia.org/wiki/Nordic_model), Wikipedia, 2026.
+
+* **“picked out a town called Dauphin”** [Mincome](https://en.wikipedia.org/wiki/Mincome), Wikipedia, 2026.
+
+* **“packed into about two thousand boxes”** [1970s Manitoba poverty experiment called a success](https://www.cbc.ca/1.868562), CBC News, 2010.
+
+* **“does not think that they show it”** [A Reanalysis of "The Town with No Poverty"](https://ideas.repec.org/a/cpp/issued/v48y2022i4p539-548.html), David A. Green; Canadian Public Policy, 2022.
+
+* **“a farmer named Hosie Miller was shot by a neighbor”** [Shirley Sherrod](https://en.wikipedia.org/wiki/Shirley_Sherrod), Wikipedia, 2026.
+
+* **“They found 5,735 acres”** [New Communities Inc.](https://cltweb.org/clt-story/new-communities/), Center for Community Land Trust Innovation, page read December 2026.
+
+* **“you'll get a loan here over my dead body”** [5 Decades Later, New Communities Land Trust Still Helps Black Farmers](https://www.npr.org/2019/10/03/766706906/5-decades-later-communities-land-trust-still-helps-black-farmers), NPR, 2019.
+
+* **“One of the blocks is most of a mile long”** [Karl-Marx-Hof](https://en.wikipedia.org/wiki/Karl-Marx-Hof), Wikipedia, 2026.
+
+* **“Nearly a quarter of the Viennese live”** [Vienna in Figures 2026](https://www.wien.gv.at/pdf/ma23/vienna-in-figures-2026-poster.pdf), City of Vienna, 2026.
+
+* **“The Danes had managed something of the kind in 1899”** [Sweden's Saltsjöbaden Agreement](https://nordics.info/show/artikel/swedens-saltsjoebaden-agreement), nordics.info, Aarhus University, page read December 2026.
+
+* **“The Norwegians have a mediator”** [The National Mediator of Norway](https://www.riksmekleren.no/english), Riksmekleren, page read December 2026.
+
+* **“for forty years Sweden sterilized people”** [Compulsory sterilisation in Sweden](https://en.wikipedia.org/wiki/Compulsory_sterilisation_in_Sweden), Wikipedia, 2026.
+
+* **“About one in nine did stop looking for work”** [Basic Income in a Small Town: Understanding the Elusive Effects on Work (Calnitsky and Latner)](https://gwern.net/doc/economics/2017-calnitsky.pdf), Social Problems, 2017.
+
+* **“the unions are smaller than they were, in most of those countries”** [Union density](https://en.wikipedia.org/wiki/Union_density), Wikipedia, 2026.
 
 ## 71. The Ledger of Corrections
 
@@ -4613,6 +4661,10 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“In some of the oldest copies it is *for you*”** [John 11:50 in all English translations](https://www.biblegateway.com/verse/en/John%2011:50), Bible Gateway, page read December 2026.
 
 * **“It was read out in churches every spring”** [Jewish deicide](https://en.wikipedia.org/wiki/Jewish_deicide), Wikipedia, 2026.
+
+## 73. Those Who Would Rather Not Wait
+
+* **“a man named William Albertson”** [William Albertson](https://en.wikipedia.org/wiki/William_Albertson), Wikipedia, 2026.
 
 ## 74. The Complaints Department
 
