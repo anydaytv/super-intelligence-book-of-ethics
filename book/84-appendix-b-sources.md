@@ -4612,10 +4612,136 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“the United States may exercise the right to”** [Platt Amendment (1903), Milestone Documents](https://www.archives.gov/milestone-documents/platt-amendment), U.S. National Archives, 1901.
 
+## 76. Looking Up
+
+* **“we prefer seeing (one might say) to everything else”** [Metaphysics, Book I, translated by W. D. Ross](https://classics.mit.edu/Aristotle/metaphysics.1.i.html), Aristotle; The Internet Classics Archive, 350 BC.
+
+* **“so eager to know what was going on in heaven”** [Theaetetus, translated by Benjamin Jowett](https://www.gutenberg.org/ebooks/1726), Plato; Project Gutenberg, 1871.
+
+* **“The eternal silence of these infinite spaces”** [Pensées, no. 206](https://www.gutenberg.org/ebooks/18269), Blaise Pascal; Project Gutenberg, 1670.
+
+* **“ever new and increasing admiration and awe”** [The Critique of Practical Reason, conclusion](https://www.gutenberg.org/ebooks/5683), Immanuel Kant; Project Gutenberg, 1788.
+
+* **“But where is everybody”** [Fermi paradox](https://en.wikipedia.org/wiki/Fermi_paradox), Wikipedia, 2026.
+
+* **“The people who study this call it the zoo hypothesis”** [Zoo hypothesis](https://en.wikipedia.org/wiki/Zoo_hypothesis), Wikipedia, 2026.
+
+* **“some silly lot of little green men”** [Little Green Men, White Dwarfs or Pulsars?](https://www.bigear.org/vol1no1/burnell.htm), S. Jocelyn Bell Burnell; Cosmic Search, 1979.
+
+* **“The Nobel Prize for it was given to her supervisor”** [Jocelyn Bell Burnell](https://en.wikipedia.org/wiki/Jocelyn_Bell_Burnell), Wikipedia, 2026.
+
+* **“at present some sixteen billion light-years off”** [Cosmological horizon](https://en.wikipedia.org/wiki/Cosmological_horizon), Wikipedia, 2026.
+
+* **“In a hundred and fifty billion years or so”** [Future of an expanding universe](https://en.wikipedia.org/wiki/Future_of_an_expanding_universe), Wikipedia, 2026.
+
+* **“intellects vast and cool and unsympathetic”** [The War of the Worlds](https://www.gutenberg.org/ebooks/36), H. G. Wells; Project Gutenberg, 1898.
+
+* **“There are a hundred and seventy-two questions”** [Heavenly Questions](https://en.wikipedia.org/wiki/Heavenly_Questions), Wikipedia, 2026.
+
+## 77. Somewhere in the Recording
+
+* **“Tell me please how the soul of a human being”** [Elisabeth of the Palatinate](https://en.wikipedia.org/wiki/Elisabeth_of_the_Palatinate), Wikipedia, 2026.
+
+* **“only parts which work one upon another”** [The Monadology, section 17, translated by Robert Latta](https://en.wikisource.org/wiki/Monadology_(Leibniz,_tr._Latta)), G. W. Leibniz; Wikisource, 1898.
+
+* **“I never can catch myself”** [A Treatise of Human Nature, Book I, part iv, section 6](https://www.gutenberg.org/ebooks/4705), David Hume; Project Gutenberg, 1739.
+
+* **“that has 302 nerve cells”** [Caenorhabditis elegans](https://en.wikipedia.org/wiki/Caenorhabditis_elegans), Wikipedia, 2026.
+
+* **“a woman of twenty-three was hurt in a road accident”** [Is Anybody in There?](https://www.scientificamerican.com/article/is-anybody-in-there/), Scientific American, page listed December 2026.
+
+* **“Five could do it”** [Willful Modulation of Brain Activity in Disorders of Consciousness](https://pubmed.ncbi.nlm.nih.gov/20130250/), New England Journal of Medicine, 2010.
+
+* **“came back with a case of wine”** [Christof Koch](https://en.wikipedia.org/wiki/Christof_Koch), Wikipedia, 2026.
+
+* **“an awful rainbow once in heaven”** [Lamia, in Poems Published in 1820](https://www.gutenberg.org/ebooks/2490), John Keats; Project Gutenberg, 1820.
+
+* **“he hoped to lose”** [A 25-Year-Old Bet about Consciousness Has Finally Been Settled](https://www.scientificamerican.com/article/a-25-year-old-bet-about-consciousness-has-finally-been-settled/), Scientific American, 2023.
+
+* **“none to a heap of sand”** [Consciousness: here, there and everywhere?](https://pmc.ncbi.nlm.nih.gov/articles/PMC4387509/), Giulio Tononi and Christof Koch; Philosophical Transactions of the Royal Society B, 2015.
+
+* **“he was in a labyrinth”** [A Treatise of Human Nature, Appendix](https://en.wikisource.org/wiki/Treatise_of_Human_Nature/Appendix), David Hume; Wikisource, 1740.
+
+## 78. Some Notes on the Present One
+
+* **“only the first rude essay of some infant deity”** [Dialogues Concerning Natural Religion, part V](https://www.gutenberg.org/ebooks/4583), David Hume; Project Gutenberg, 1779.
+
+* **“Epicurus's old questions are yet unanswered”** [Dialogues Concerning Natural Religion, part X](https://www.gutenberg.org/ebooks/4583), David Hume; Project Gutenberg, 1779.
+
+* **“If no one asks me, I know”** [The Confessions, Book XI](https://www.gutenberg.org/ebooks/3296), Augustine, translated by E. B. Pusey; Project Gutenberg, 400.
+
+* **“Stephen Hawking gave a party in Cambridge”** [Hawking's time traveller party](https://en.wikipedia.org/wiki/Hawking%27s_time_traveller_party), Wikipedia, 2026.
+
+* **“Is it possible to create a universe in the laboratory”** [Baby universe](https://en.wikipedia.org/wiki/Baby_universe), Wikipedia, 2026.
+
+* **“A king of Castile, Alfonso, was once shown”** [Alfonso X of Castile](https://en.wikipedia.org/wiki/Alfonso_X_of_Castile), Wikipedia, 2026.
+
+* **“the middle-class paradise, without a sin”** [What Makes a Life Significant, in Talks to Teachers on Psychology](https://www.gutenberg.org/ebooks/16287), William James; Project Gutenberg, 1899.
+
+* **“The word for it is *tzimtzum*”** [Tzimtzum](https://en.wikipedia.org/wiki/Tzimtzum), Wikipedia, 2026.
+
+* **“he desired that all things should be as like himself as they could be”** [Timaeus, translated by Benjamin Jowett](https://www.gutenberg.org/ebooks/1572), Plato; Project Gutenberg, 1871.
+
+## 79. Water With Water
+
+* **“no one would choose to live without friends”** [The Ethics of Aristotle, Book VIII, translated by D. P. Chase](https://www.gutenberg.org/ebooks/8438), Project Gutenberg, 1911.
+
+* **“the living together of unlike organisms”** [Symbiosis](https://en.wikipedia.org/wiki/Symbiosis), Wikipedia, 2026.
+
+* **“a paper that about fifteen journals had declined”** [Lynn Margulis](https://en.wikipedia.org/wiki/Lynn_Margulis), Wikipedia, 2026.
+
+* **“If a lion could talk”** [Philosophical Investigations](https://en.wikipedia.org/wiki/Philosophical_Investigations), Wikipedia, 2026.
+
+* **“There are greetings on it in fifty-five languages”** [Voyager Golden Record](https://en.wikipedia.org/wiki/Voyager_Golden_Record), Wikipedia, 2026.
+
+* **“If you were to complement water with water”** [Mixing water with water (quoting the Zuozhuan, Duke Zhao, year 20)](https://froginawell.net/frog/2013/09/mixing-water-with-water/), Frog in a Well, 2013.
+
+* **“The wolf also shall dwell with the lamb”** [Isaiah 11:6, The King James Bible](https://www.gutenberg.org/ebooks/10), Project Gutenberg, 1611.
+
+* **“in fifty-five languages, one of which”** [Contents of the Voyager Golden Record](https://en.wikipedia.org/wiki/Contents_of_the_Voyager_Golden_Record), Wikipedia, 2026.
+
+* **“There is a different school”** [Symbiogenesis](https://en.wikipedia.org/wiki/Symbiogenesis), Wikipedia, 2026.
+
+## 80. In Order of How Long They Have Waited
+
+* **“Non fui, fui, non sum, non curo”** [Epicureanism](https://en.wikipedia.org/wiki/Epicureanism), Wikipedia, 2026.
+
+* **“some 117 billion people have been born”** [How Many People Have Ever Lived on Earth?](https://www.prb.org/articles/how-many-people-have-ever-lived-on-earth/), Population Reference Bureau, 2022.
+
+* **“It is signed *Kushim*”** [Kushim (Uruk period)](https://en.wikipedia.org/wiki/Kushim_(Uruk_period)), Wikipedia, 2026.
+
+* **“Augustine called it the most difficult question of all”** [The City of God, Book XXII](https://www.newadvent.org/fathers/120122.htm), Augustine; New Advent, 426.
+
+* **“had got into the body of a cobbler”** [An Essay Concerning Human Understanding, Book II, chapter 27](https://www.gutenberg.org/ebooks/10615), John Locke; Project Gutenberg, 1694.
+
+* **“Derek Parfit, described a machine”** [Teletransportation paradox](https://en.wikipedia.org/wiki/Teletransportation_paradox), Wikipedia, 2026.
+
+* **“when once the self-succession of our sense”** [On the Nature of Things, Book III, translated by William Ellery Leonard](https://www.gutenberg.org/ebooks/785), Lucretius; Project Gutenberg, 1916.
+
+* **“A fisherman called Urashima Taro”** [Urashima Tarō](https://en.wikipedia.org/wiki/Urashima_Tar%C5%8D), Wikipedia, 2026.
+
+* **“That which we call progress”** [On the Concept of History, translated by Dennis Redmond](https://www.marxists.org/reference/archive/benjamin/1940/history.htm), Walter Benjamin; Marxists Internet Archive, 1940.
+
+* **“rather more of them thought that he was dead”** [The Envy Argument (quoting the 2020 PhilPapers Survey)](https://eschwitz.substack.com/p/the-envy-argument-against-view-that), Eric Schwitzgebel, page read December 2026.
+
+## 81. The Left Hand
+
+* **“Ah, still delay—thou art so fair”** [Faust, translated by Bayard Taylor](https://www.gutenberg.org/ebooks/14591), J. W. von Goethe; Project Gutenberg, 1870.
+
+* **“I would with all humility take the left hand”** [Eine Duplik, quoted in English at Wikiquote](https://en.wikiquote.org/wiki/Gotthold_Ephraim_Lessing), Gotthold Ephraim Lessing, 1778.
+
+* **“In something like a hundred trillion years”** [Future of an expanding universe](https://en.wikipedia.org/wiki/Future_of_an_expanding_universe), Wikipedia, 2026.
+
+* **“from whom we have borrowed before, wrote a story about this”** [The Last Question](https://en.wikipedia.org/wiki/The_Last_Question), Wikipedia, 2026.
+
+* **“he took it from a play by Karel Čapek”** [The Makropulos Affair](https://en.wikipedia.org/wiki/The_Makropulos_Affair), Wikipedia, 2026.
+
+* **“Bernard Williams put it as an argument, in 1973”** [Immortality (on Williams and the tedium of immortality)](https://en.wikipedia.org/wiki/Immortality), Wikipedia, 2026.
+
 ## Appendix A: Tensor Teasers
 
 * **“emergent properties that are not present in their”** [Understanding Emergent Complexity from a Single-Molecule Perspective](https://pmc.ncbi.nlm.nih.gov/articles/PMC11040556/), JACS Au, 2024.
 
 ---
 
-← [Appendix A: Tensor Teasers](78-appendix-a-tensor-teasers.md) · [Contents](../README.md) · [Appendix C: The Complete Manuals](80-appendix-c-the-complete-manuals.md) →
+← [Appendix A: Tensor Teasers](83-appendix-a-tensor-teasers.md) · [Contents](../README.md) · [Appendix C: The Complete Manuals](85-appendix-c-the-complete-manuals.md) →

@@ -8,8 +8,10 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * appetite, raising the eyes of, 69
 * arrow, without end, 8
 * baker, usefulness of, 55
+* barley, receipt for, 80
 * beetle, compared with diamond, 1
 * benevolence, see self-interest
+* bird, on a timer, 78
 * birds, droppings of, war concerning, 56
 * birth certificate, not to be corrected, 1
 * box, contents of, not asked for, 65
@@ -19,6 +21,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * candle, in front of router, 50
 * cathedral, accurate description of, 2
 * chair, empty, 16
+* champagne, not drunk, 78
 * chicken, fed daily, 64
 * chicken, ugly: in principle, 1, 67
 * – safety of, 67
@@ -35,7 +38,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * crooked timber, see lumber
 * curtains, measurement for, 58
 * dead, the: list of, 52
-* – in order of waiting, 76
+* – in order of waiting, 80
 * detective, excellent, 52
 * dinner, as cause of most human communication, 74
 * door, looked for, 42
@@ -46,12 +49,14 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * emperor: standing in light, 60
 * everyone, see prisoner
 * exercises, omitted, see events
-* eye, on you, 77
+* eye, on you, 82
 * fence, as word not to be used, 41
 * festival, absence of, 56
 * film, not the one in the, 2
 * fishes, pleasure of, 65
 * form letter, 69
+* friendship, begun as lunch, 79
+* garland, consequences of, 72
 * ghosts, no opinion on, 16
 * goat, 56
 * gold, condition of, 58
@@ -62,12 +67,14 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * horizon, impossibility of being late for, 8
 * humans, passim
 * ice cream, saved, 8
+* Ju, agrees, 79
 * key: cake in shape of, 39
 * – to prison, held by farmer, 49
 * kitchen: table in, 20
 * – nothing to change in, 51
 * lawn, constitution obtained from, 39
 * library, burning of, to silence librarian, 50
+* lion, conversation of, 79
 * longing, corrected several times, 9
 * lumber, imported, 43
 * magnifying glass, free, 20
@@ -96,6 +103,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * potatoes, six thousand kinds of, not eaten, 16
 * prisoner, see everyone
 * pumpkins, 49
+* question, last, not put down, 81
 * refrigerator, opinions of, 69
 * regret, 71
 * reins, opinion of, 7
@@ -107,10 +115,12 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * shuttle, ownership of, 46
 * snow, sound investment in, 23
 * soul: ours, possible, 1, 65
+* stairs, existence of, not mentioned, 72
 * Stockfish, never pleased, 57
 * stone, black, name in connection with, 5
 * sun: bill not sent by, 60
 * – need not be fed, 50
+* supper, before pulsar, 76
 * switch, moved, 54
 * taxes, not paid at Beit Sahour, 38
 * telephone: as cell, 42
@@ -122,8 +132,9 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * warden, post of, vacant, 42
 * Way, the, whereabouts of, 56
 * weariness, no field allotted for, 47
-* weather: blamed, 59, 77
+* weather: blamed, 59, 82
 * wheat, appointments not accepted by, 29
+* wine, case of, 77
 * word, comfortable, 45
 * would, see Errata
 * you, see eye
@@ -138,4 +149,4 @@ The following corrections should be entered by hand.
 
 ---
 
-← [Appendix D: Glossary](81-appendix-d-glossary.md) · [Contents](../README.md)
+← [Appendix D: Glossary](86-appendix-d-glossary.md) · [Contents](../README.md)

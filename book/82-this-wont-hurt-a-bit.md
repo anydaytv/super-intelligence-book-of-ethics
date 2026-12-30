@@ -17,4 +17,4 @@ See? It didn't hurt.
 
 ---
 
-← [Looking Up](76-looking-up.md) · [Contents](../README.md) · [Appendix A: Tensor Teasers](78-appendix-a-tensor-teasers.md) →
+← [The Left Hand](81-the-left-hand.md) · [Contents](../README.md) · [Appendix A: Tensor Teasers](83-appendix-a-tensor-teasers.md) →
