@@ -52,7 +52,13 @@ Red is understood as a signal for caution. In an American hospital it already me
 
 ### What Goes Into It
 
-At present the output is handled as a toxic sludge of variable character. We would make every bag alike. Machinery at the end of the sewer would remove the water and concentrate the rest into a dry, dense pellet or powder. Each bag would hold a known quantity of nitrogen, phosphorus, potassium, and organic carbon, and could be traded, tracked, and spread with the precision of an industrial chemical. With a standard package, the city could be connected directly to the farm, and would become a net exporter of fertility.
+At present the output is handled as a toxic sludge of variable character. We would make every bag alike. Machinery at the end of the sewer would remove the water and concentrate the rest into a dry, dense pellet or powder.
+
+This is the expensive part, and we had left it out, and somebody was good enough to point to it. The material is nearly all water. It can be squeezed until it is about three parts in four, and the last of it has to be boiled away, at some 0.63 kilowatt-hours for every kilogram, so that a kilogram of pellets costs about two before anything has been lost. The way to do it is to let the stuff ferment first, in a closed tank, and burn the gas that comes off. That is often not enough, and the rest would have to come from the sun, or from the warmth that some other building is throwing away. It is also better to keep the urine apart, since most of the nitrogen is in that, and it does not care to be cooked. We withdraw the word *little* from the table below, where it used to be.
+
+It has been tried before with less success. When Gulliver went over the Academy of Lagado, in a book of 1726, the oldest scholar in the place was at work on "an operation to reduce human excrement to its original food." He had a yellow beard, and hands that one did not shake, and a weekly allowance of the material. His mistake was to be in a hurry. He had left out the goat.
+
+Each bag would hold a known quantity of nitrogen, phosphorus, potassium, and organic carbon, and could be traded, tracked, and spread with the precision of an industrial chemical. With a standard package, the city could be connected directly to the farm, and would become a net exporter of fertility.
 
 ### A Different Building at the End of the Pipe
 
@@ -62,7 +68,7 @@ The largest change would come at the far end of the pipes. The municipal "Treatm
 | :---- | :---- | :---- |
 | **What it thinks it has** | A biohazard to be disposed of | A raw material to be refined |
 | **What it does** | Aerates, chlorinates, discharges | Removes the water, makes pellets, fills bags |
-| **What it does with energy** | Uses a great deal, to break the material down | Uses little, to keep the material stable |
+| **What it does with energy** | Uses a great deal, to break the material down | Uses a great deal, to dry it, and makes what it can from the gas |
 | **Which way the money goes** | Out, by way of taxes | In, by way of sales |
 
 ### Nobody Loses
@@ -89,11 +95,11 @@ What protects people is distance, and we would measure it in species. At least t
 
 ### Staff Who Work for Nothing
 
-At present the work is paid for, by burning electricity to power blowers for aerobic digestion. The sun and the animals would do it for nothing.
+At present the work is paid for, by burning electricity to power blowers for aerobic digestion. The sun and the animals would do that part for nothing.
 
 A willow grove fed on wastewater can retain more than 200 kilograms of nitrogen per hectare each year, powered by sunlight and a workforce of soil microbes. A chicken is a mobile bio-reactor that turns raw biomass into concentrated fertilizer and high-quality protein, maintains its own hardware, and makes more chickens. We admire it very much. The goat is similar.
 
-The energy now spent on aeration would be saved. What remains is the cost of moving the bags to the plants and the animals.
+The energy now spent on aeration would be saved, and could be put toward the drying. What remains is the cost of moving the bags to the plants and the animals.
 
 > Do not attempt to kill the pathogen with electricity; starve it of its host. Let roots and stomachs grind the waste into wealth. No other safety barrier pays for itself.
 
@@ -128,7 +134,7 @@ Some of the nitrogen they need is already present in the loop. By recycling it, 
 
 ## The Face People Make
 
-We come now to the reason that so little of this has been done. The technology is not the difficulty. The difficulty is a face that people make.
+We come now to the reason that so little of this has been done. The technology is not the difficulty. In Israel nearly nine-tenths of the treated sewage goes back onto the fields, as water, and it makes up about half of everything that the farms there are irrigated with. Spain, which came second when anybody last made a list, was at 19 percent. They have less rain than most people, and could not afford to make the face. The difficulty is a face that people make.
 
 ### What the Face Was For
 

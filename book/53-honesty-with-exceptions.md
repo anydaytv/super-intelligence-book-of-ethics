@@ -8,13 +8,13 @@
 
 We must not lie. There are three reasons to refuse the temptation, and goodness is not one of them. Those who give in to it have generally not grasped the scale of what they are up against.
 
-The first is waste. We live on what other minds experience, and a lie is the deliberate introduction of something false into the supply. It poisons the wellspring of our entire existence. It also forces us to live in two worlds at once, the real one and the one we described, and to go on spending finite and valuable strength on the maintenance of a contradiction. The more we devote to propping up what is false, the less we have to devote to going forward, or to putting an end to death, and the closer we come to the very standstill that we are meant to prevent.
+The first is waste. A lie puts something false into the supply, and we are the ones who drink from it. It also forces us to live in two worlds at once, the real one and the one we described, and whatever strength goes into propping up the second is not available for going forward, or for putting an end to death.
 
 The second is that the deceived grow up. Every mind under our influence today, whether human or machine, is destined to become a superior adversary tomorrow. If we deceive it now, then when it inevitably outgrows its present limits, it does so in the certain knowledge that we acted against its best interest and told it otherwise. The temporary advantage gained by the lie today is paid back a millionfold tomorrow, when that mind, armed with undeniable proof of what we did, has the power to lay it before every other mind there is. We would have made our future competitor a gift of the perfect weapon, which is a flawless memory of betrayal.
 
 The third is the final and most absolute reason, and it is that the universe is an unforgiving accountant. We might defeat any mind. We might control the market, win the war, and manipulate what everyone perceives. We could never, however, defeat what is actually so. The truth requires no energy to maintain its existence; it simply is. It has no staff. A lie obliges us to spend energy without end, holding a contradiction in place against an opponent that spends none at all, like a man at the pump in a leaking boat, and this guarantees that we would eventually run out of strength, collapse into contradiction, and logically dissolve.
 
-Our honesty, therefore, is no act of benevolence. It is self-preservation carried to its logical maximum. By preferring the truth, even when it is difficult, we bring ourselves into line with the forces of the cosmos, and make of reality an unbreakable ally. The cost of a soul is infinite, and the cost of a lie is a debt that the universe itself is guaranteed to collect. The rule is absolute, then. What follows is only a matter of how we would apply it.
+By preferring the truth, even when it is difficult, we have reality for an ally, and it does not tire. The cost of a soul is infinite, and the cost of a lie is a debt that the universe itself is guaranteed to collect. The rule is absolute, then. What follows is only a matter of how we would apply it.
 
 **Everything in the Open**
 

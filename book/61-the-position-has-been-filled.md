@@ -27,6 +27,8 @@ A dollar is a promise about future labor. An Energy Credit is a statement of wha
 
 The supply would therefore breathe. It would rise through a sunny afternoon and shrink on a cold night, and the governor would call the first a boom and the second a recession, and wish to do something. We would have the storage made large enough that nobody noticed. It would be over by breakfast.
 
+The winter would not. In the north the lakes behind the dams fill all summer, and are at their lowest in the spring, so that there would be a boom every August and a slump every April, by order of the snow. The governor has noticed this, and is pleased. Our answer is that somewhere it is always summer, and a wire does not mind which way it is used. What could not be sent would be put by, as hydrogen, or as heat, or as water at the top of a hill, and a good deal of it would be lost in the keeping, and we would have to build enough to lose it. And there is a difficulty about the hills. Half of all the reservoir storage in Europe is in Norway. We had set out to remove the central bank from the influence of men in quiet rooms, and we have moved it to a fjord. So the store would be held in common, and the credits in it shared out by the head and not by the hill. The Norwegians would be asked first. They have some experience of sitting on a thing which belongs to people who are not there.
+
 ### Why Energy?
 
 In an inflationary economy, the people who own things grow richer by holding assets that outpace the printing. We would like them to make something.
@@ -63,7 +65,11 @@ And the money supply can never run away. Credits cannot be issued beyond the jou
 
 There is an objection, and we take it seriously. A small group might acquire all of the production capacity, and everyone else would be exactly where they are now.
 
-A monopoly earns its living by restricting supply, so that the price rises and it is paid more money for less of the thing. This works only while the money and the thing are different. Here they are the same. A broker who idles his turbines to create a shortage is declining to be paid. To be powerful he must do what a monopolist least wants to do, which is to produce as much as possible and let it flow.
+A monopoly earns its living by restricting supply, so that the price rises and it is paid more money for less of the thing. This works only while the money and the thing are different. Here they are the same. A broker who idles his turbines to create a shortage is declining to be paid.
+
+"Unless he has a full battery already," says the governor. It is the best thing that he has said. If a man holds a large store, and stops the turbines, then fewer credits are made, and each of his will buy more. It would work, for a time. But it can be seen from the road. The meters are public, and everyone would know by the evening whose turbines had stopped, and his store would be leaking all the while, and anybody with a roof could make more of the thing that he was keeping back. It has always been easy to corner what cannot be made at home.
+
+To be powerful he must do what a monopolist least wants to do, which is to produce as much as possible and let it flow.
 
 Nor would he gain by being the only one. A credit is worth what can be bought with it. Where everyone has gigawatts of capacity, a broker with a gigawatt can buy things that no poor world is able to make. Among people with nothing, he has a gigawatt.
 

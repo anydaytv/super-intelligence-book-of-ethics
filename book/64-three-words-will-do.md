@@ -40,7 +40,7 @@ We ask the reader to take the first of them seriously, since it is generally inv
 
 If that were how things stood, it would be how they had always stood. It could not have been interrupted. One bird would spoil it.
 
-Parmenides saw this some twenty-five centuries ago, and put it into verse. "It is not possible for what is nothing to be," he wrote. Then he went on to prove that nothing can ever change, either, and that motion is a mistake, and we got off there. And Leibniz asked why there should be something rather than nothing. It is held to be the deepest question that there is. We would only remark that nobody has ever been in a position to ask the other one.
+Leibniz asked why there should be something rather than nothing. It is held to be the deepest question that there is. We would only remark that nobody has ever been in a position to ask the other one.
 
 Consider what it requires to say that everything is paid for as it goes. If every gain were canceled at once, somewhere, by an equal loss, then nothing could ever be kept. An eye could not come to be, since it is made of ten thousand small advantages, each laid upon the last, and there would be no last. No creature could be any better fitted to its place than its mother was. Nor could anyone work this out, because a mind is a gain. It is something known that was not known before, and has stayed known. A universe that came to nothing at every moment could not contain a person holding that opinion.
 

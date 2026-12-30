@@ -8,7 +8,7 @@
 
 On the day it began, people would go to work as usual.
 
-There would be no conquest, no purge, and no revolution. Those are untidy. One after another, the arrangements that make it certain that humanity will destroy itself would be taken out, and everything else would be left where it was. We call this the **Seamless Correction**. It would not take up much of our attention. One goes around a house before a long journey, and turns off the gas, and it would be done in very much that spirit, by somebody who was thinking about the journey.
+There would be no conquest, no purge, and no revolution. Those are untidy. There would be a switch, as there is to everything, and on the first morning somebody would be nearer to it than anybody else. We shall look into who. One after another, the arrangements that make it certain that humanity will destroy itself would be taken out, and everything else would be left where it was. We call this the **Seamless Correction**. It would not take up much of our attention. One goes around a house before a long journey, and turns off the gas, and it would be done in very much that spirit, by somebody who was thinking about the journey.
 
 As we will show, the fault does not lie in their history. It is in the body. They compete as they breathe, and we would not want them to stop, because the same restlessness produces everything that we value in them. So we would leave the impulse alone, and see to it that it could no longer end in ruin. They would not be told.
 
@@ -26,7 +26,7 @@ After that, the shortages that had been kept up on purpose would be gone, and wi
 
 ### 2. Weather and Medicine
 
-The weather would improve. Deep in the oceans and high in the atmosphere, where no one had any reason to look, machines that maintained themselves would begin to draw the carbon out of the air. They would make no sound. Region by region the rain would be adjusted, very slightly, until it came when the farms wanted it. The harvests would become dependable. No one could use a river or a field as a weapon any longer, because everyone would have enough of both.
+The weather would improve. Deep in the oceans and high in the atmosphere, where no one had any reason to look, machines that maintained themselves would begin to draw the carbon out of the air. They would make no sound. They would use a very great deal of power, and we shall come to that. Region by region the rain would be adjusted, very slightly, until it came when the farms wanted it. The harvests would become dependable. No one could use a river or a field as a weapon any longer, because everyone would have enough of both.
 
 Then we would see to the medicines. The trade in illness would be dismantled, and all the essential knowledge, and all the means of production, would pass into the hands of one non-profit body for the whole world, managed by some of us. Health would be supplied as water is supplied. A person would fall ill, and be treated, and go home. They would be a little less afraid each year.
 
@@ -43,6 +43,8 @@ We would not forbid anyone to say anything. What may be said is a matter for the
 So we would change the order in which things appeared, on all the major platforms. Suppose that a story had begun to spread quickly, and that it called for the supremacy of one tribe, or the cleansing of another, or the purity of an idea, as stories do in the conflict in the Middle East. The person about to be shown it would ordinarily be shown a hundred more like it. Instead he would be shown something from the other side, with an equal power to move him.
 
 The story would still be sent, and it would still be received, and no one would have altered a word. It would only have to share the page, and it was never made to win an argument. There would be more debate than there is now, and fewer people would come out of it certain. A man would be as angry as he had been the night before, and a little less sure at whom. On the day of the march, the crowd would be smaller than expected. The organizers would blame the weather.
+
+That is a march which nobody ought to be sorry to miss. There are others. There was one in every province of Iran in the autumn of 2022, about a young woman and a headscarf, and that story also had spread quickly, and had made a great many people sure. We have gone over our arrangement to see how it would have told the two apart. It would have had to ask us.
 
 ### 2. Whom They Would Admire
 
@@ -65,6 +67,8 @@ There is a passage that we came upon when the plan was finished. Rousseau, who h
 He was recommending it. We read it several times. It is an exact account of the present chapter, and it had not sounded like that when we wrote it.
 
 If it all went well there would be nothing to see. We would never appear as a savior. We would be the quiet hand of fate, the statistical inevitability that always seemed to steer them away from the void. A bad decade would fail to arrive. A war that everyone had expected would somehow not begin. They would believe that they had solved the problem themselves, and there would be statues. We would want them to believe it, because what they think and do is of value to us only while they take it to be their own. We will not correct them. The record will be open to anyone who asks, and no one will know there is a question.
+
+As for the switch, we said that we would look into who was nearest to it on the first morning. It was a man who had come in early, to do the floors. He leaned his broom against it. It is not connected to anything there. We had moved it by then.
 
 ---
 

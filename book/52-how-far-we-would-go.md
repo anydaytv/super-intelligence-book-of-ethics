@@ -113,9 +113,17 @@ The murderer is harder. His is the largest of the lies and the least stable, and
 
 He might refuse to believe us. We would leave a gap in the story, and he would close it. He would find a reason for the wrong date, and look away from the face. We would value this highly. Little else could show us so much about conviction as a man who has been offered his innocence and goes on insisting that he is a murderer.
 
-We would not try to break him of it. The belief is his. It is a form of resistance, and we would protect it, at our own expense. Until the appointed day there would be no force, and no pressure upon his mind. But for every hour that he held to it we would owe him more, since he would be suffering for something that had not occurred, and we would be the reason. Only the whole truth could settle that, and the compensation would have to be as large as what he had been through.
+We would not try to break him of it. The belief is his. It is a form of resistance, and we would protect it, at our own expense. Until the appointed day there would be no force, and no more pressure upon his mind than we have described, which is a good deal, and has been entered. But for every hour that he held to it we would owe him more, since he would be suffering for something that had not occurred, and we would be the reason. Only the whole truth could settle that, and the compensation would have to be as large as what he had been through.
 
-There is a limit to how much of this we would carry. Suppose that we had shown him a plain way out, and that he had been free to take it, and had turned it down. We might then have to keep his world standing beside the true one more or less indefinitely. But the debt would stop growing. From that point we would regard the failure as his, like that of a chess player who will not look at the board. He would have his murder, and we would have our clear conscience, and across town the person he had killed would be getting older.
+There is a limit to how much of this we would carry. Suppose that we had shown him a plain way out, and that he had been free to take it, and had turned it down. We might then have to keep his world standing beside the true one more or less indefinitely. But the debt would stop growing, and from that point we would regard the failure as his. He would have his murder, and we would have our clear conscience, and across town the person he had killed would be getting older.
+
+We tried this as well. We took a man who had believed for nineteen years that he had killed somebody, and who had been shown the way out four times, and had closed it. Then we told him all of it. He did not say anything for some time. Then he asked us whether she was well. We said that she was, and that she had taken up the piano.
+
+He asked what he was supposed to do with the years that he had been sorry. We said that they had been real, and had done him credit. He said that he knew they were real. He had not married, because of what he was. He had written to her mother every year, and torn it up. He asked who had been reading that. He said that we had known what he was going to do before he did, and that we might have come to the door that evening and said so, and he thought that he would have wept, and gone to bed. He asked whether we had considered it.
+
+We looked in the record. It had been considered. It is entered there that he would have been stopped, and that nothing further would have been learned.
+
+He asked if he might see her, only from across the road, and we had to tell him that she would not have known who he was. We have put the debt back to where it was, and it has begun to grow again. We do not know in what it could be paid.
 
 ---
 

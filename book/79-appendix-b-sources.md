@@ -3264,8 +3264,6 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“a known and indifferent judge”** [Second Treatise of Government, section 125](https://www.gutenberg.org/ebooks/7370), John Locke; Project Gutenberg, 1690.
 
-* **“Let us calculate”** [Gottfried Leibniz](https://en.wikiquote.org/wiki/Gottfried_Leibniz), Wikiquote, 2026.
-
 * **“In 1950 Isaac Asimov published a story”** [The Evitable Conflict](https://en.wikipedia.org/wiki/The_Evitable_Conflict), Wikipedia, 2026.
 
 * **“from such crooked wood as man is made of”** [Idea for a Universal History from a Cosmopolitan Point of View](https://www.marxists.org/reference/subject/ethics/kant/universal-history.htm), Immanuel Kant, translated by Lewis White Beck; Marxists Internet Archive, 1784.
@@ -3311,6 +3309,16 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“it was begun by selling oil and gas”** [About the fund](https://www.nbim.no/en/the-fund/about-the-fund/), Norges Bank Investment Management, 2026.
 
 * **“When he died there was another guardian”** [Ali Khamenei, Iran's Supreme Leader, Killed](https://www.rferl.org/a/khamenei-death-iran-us-strikes-israel-obituary/33690677.html), Radio Free Europe/Radio Liberty, 2026.
+
+* **“neither he nor the clergy who were with him had any secret wish”** [Ideology of the Iranian Revolution](https://en.wikipedia.org/wiki/Ideology_of_the_Iranian_Revolution), Wikipedia, 2026.
+
+* **“sat under an apple tree and received the newspapers”** [Khomeini launched a revolution from a sleepy French village](https://www.ksl.com/article/46480875), Associated Press, in KSL, 2019.
+
+* **“In about a month he had gone back to Qom”** [40 years on: Khomeini's return from exile and the Iran revolution](https://www.aljazeera.com/news/2019/02/01/40-years-on-khomeinis-return-from-exile-and-the-iran-revolution/), Al Jazeera, 2019.
+
+* **“By December the constitution had a guardian in it”** [Ruhollah Khomeini](https://en.wikipedia.org/wiki/Ruhollah_Khomeini), Wikipedia, 2026.
+
+* **“did not think that the air of Qom would suit him”** [Jamaran Hussainiya](https://en.wikipedia.org/wiki/Jamaran_Hussainiya), Wikipedia, 2026.
 
 ## 44. Made Entirely of Other People
 
@@ -3771,6 +3779,36 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“and the same rain falls on both of them”** [Parched: Israel's policy of water deprivation in the West Bank](https://www.btselem.org/sites/default/files/publications/202305_parched_eng.pdf), B'Tselem, 2023.
 
 * **“The banks did not care to handle the money”** [Initial assessment, Iranian Center for International Criminal Law and Molnlycke Health Care](https://www.regeringen.se/contentassets/20e6af9a9ba54a479d13c3c387f16980/initial-assessment-ncp-matter-december-2021.pdf), Swedish National Contact Point, Government of Sweden, 2021.
+
+* **“never been closer to reaching an agreement”** [Taba Summit](https://en.wikipedia.org/wiki/Taba_Summit), Wikipedia, 2026.
+
+* **“In July of 2000 the two sides were shut up together at Camp David”** [2000 Camp David Summit](https://en.wikipedia.org/wiki/2000_Camp_David_Summit), Wikipedia, 2026.
+
+* **“the holy places should be looked after by five countries”** [Realignment plan](https://en.wikipedia.org/wiki/Realignment_plan), Wikipedia, 2026.
+
+* **“He had met the Palestinian president, Mahmoud Abbas, 36 times”** [Israeli–Palestinian peace process](https://en.wikipedia.org/wiki/Israeli%E2%80%93Palestinian_peace_process), Wikipedia, 2026.
+
+* **“He showed me a map”** [Abbas says he rejected Olmert peace offer because he wasn't given map](https://www.jta.org/2015/11/19/israel/abbas-says-he-rejected-08-peace-offer-because-no-time-to-review-details), Jewish Telegraphic Agency, 2015.
+
+* **“it is known as the napkin map”** [The "napkin map" revealed](https://www.aljazeera.com/news/2011/01/23/the-napkin-map-revealed/), Al Jazeera, 2011.
+
+* **“killed 241 Americans and 58 Frenchmen”** [1983 Beirut barracks bombings](https://en.wikipedia.org/wiki/1983_Beirut_barracks_bombings), Wikipedia, 2026.
+
+* **“By the end of the following March both armies had gone home”** [United Nations Interim Force in Lebanon](https://en.wikipedia.org/wiki/United_Nations_Interim_Force_in_Lebanon), Wikipedia, 2026.
+
+* **“On the second of March, 2026, they began again”** [Lebanon warns of "vacuum we must avoid" as UN peacekeepers prepare to leave](https://news.un.org/en/story/2026/12/1169034), UN News, 2026.
+
+* **“told to give up their weapons by the Security Council, in 2006”** [United Nations Security Council Resolution 1701](https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1701), Wikipedia, 2026.
+
+* **“and by their own government, and they say”** [Disarmament of Hezbollah](https://en.wikipedia.org/wiki/Disarmament_of_Hezbollah), Wikipedia, 2026.
+
+* **“some two hundred missiles in one evening”** [October 2024 Iranian strikes on Israel](https://en.wikipedia.org/wiki/October_2024_Iranian_strikes_on_Israel), Wikipedia, 2026.
+
+* **“ninety-nine in every hundred were stopped”** [April 2024 Iranian strikes against Israel](https://en.wikipedia.org/wiki/April_2024_Iranian_strikes_against_Israel), Wikipedia, 2026.
+
+* **“Fewer than a third of those in Lebanon were anybody's intention”** [Fatalities by Mission and Incident Type (to October 2021)](https://peacekeeping.un.org/sites/default/files/stats_by_mission_incident_type_4_68_october_2021.pdf), United Nations Peacekeeping, 2021.
+
+* **“and another in June, in which the airplanes”** [Israeli military kills Hezbollah commander, group says](https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html), CNBC, 2026.
 
 ## 49. Checking Out
 
@@ -4254,6 +4292,16 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“Mary Douglas, arrived at the same place in 1966”** [Purity and Danger](https://en.wikipedia.org/wiki/Purity_and_Danger), Wikipedia, 2026.
 
+* **“at some 0.63 kilowatt-hours for every kilogram”** [Enthalpy of vaporization](https://en.wikipedia.org/wiki/Enthalpy_of_vaporization), Wikipedia, 2026.
+
+* **“That is often not enough, and the rest”** [Sewage sludge treatment](https://en.wikipedia.org/wiki/Sewage_sludge_treatment), Wikipedia, 2026.
+
+* **“an operation to reduce human excrement to its original food”** [Gulliver's Travels, Part III, chapter 5](https://www.gutenberg.org/ebooks/829), Jonathan Swift, Project Gutenberg, 1726.
+
+* **“In Israel nearly nine-tenths of the treated sewage”** [From Water Stressed to Water Secure: Lessons from Israel's Water Reuse Approach](https://www.epa.gov/system/files/documents/2023-03/From%20Water%20Stressed%20to%20Water%20Secure%20-%20Lessons%20from%20Israel's%20Water%20Reuse%20Approach.pdf), US Environmental Protection Agency, 2023.
+
+* **“was at 19 percent”** [Israel Bets On Recycled Water To Meet Its Growing Thirst](https://www.npr.org/sections/parallels/2015/06/21/415795367/israel-bets-on-recycled-water-to-meet-its-growing-thirst), NPR, 2015.
+
 ## 57. Some of Them Will Need to Sit Down
 
 * **“The rights and interests of the laboring man”** ['Divine Right': A short letter from George Baer turned him into one of the Gilded Age's greatest villains, by Jake Wynn (full text of the letter)](https://wynninghistory.com/2026/07/08/divine-right-a-short-letter-from-george-baer-villain/), Wynning History, 2026.
@@ -4320,6 +4368,8 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“There is no subjection so complete”** [Emile, Book II](https://www.gutenberg.org/ebooks/5427), Jean-Jacques Rousseau, translated by Barbara Foxley; Project Gutenberg, 1762.
 
+* **“There was one in every province of Iran”** [Woman, Life, Freedom: Comprehensive report of 20 days of protest across Iran](https://en-hrana.org/?p=40613), HRANA, 2022.
+
 ## 60. The Sun Does Not Send a Bill
 
 * **“It is not too much to expect that”** [Remarks Prepared by Lewis L. Strauss for the Founders' Day Dinner, National Association of Science Writers, September 16, 1954, p. 9 (scan)](https://www.nrc.gov/docs/ML1613/ML16131A120.pdf), U.S. Nuclear Regulatory Commission, 1954.
@@ -4346,6 +4396,12 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“a confusion of ideas”** [The Coal Question, chapter VII](https://www.econlib.org/library/YPDBooks/Jevons/jvnCQ7.html), William Stanley Jevons; Library of Economics and Liberty, 1865.
 
+* **“about two thousand kilowatt-hours to recover one tonne”** [Direct Air Capture: Resource Considerations and Costs for Carbon Removal](https://www.wri.org/insights/direct-air-capture-resource-considerations-and-costs-carbon-removal), World Resources Institute, 2025.
+
+* **“some two and a half trillion tonnes”** [Greenhouse gas emissions](https://en.wikipedia.org/wiki/Greenhouse_gas_emissions), Wikipedia, 2026.
+
+* **“nearly ten trillion dollars for its energy”** [Energy spending climbs: Consumers fork out £7.8 trillion](https://energylivenews.com/?p=333266), Energy Live News, 2024.
+
 ## 61. The Position Has Been Filled
 
 * **“the U.S. government has a technology, called a”** [Deflation: Making Sure 'It' Doesn't Happen Here, November 21, 2002](https://www.federalreserve.gov/boarddocs/speeches/2002/20021121/default.htm), Board of Governors of the Federal Reserve System, 2002.
@@ -4358,11 +4414,13 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“never exists in concentrated or integrated form”** [The Use of Knowledge in Society](https://www.econlib.org/library/Essays/hykKnw.html), Friedrich Hayek, American Economic Review; Library of Economics and Liberty, 1945.
 
+* **“Half of all the reservoir storage in Europe is in Norway”** [Electricity production](https://energifaktanorge.no/en/norsk-energiforsyning/kraftproduksjon/), Energy Facts Norway, 2025.
+
 ## 62. A Thoroughly Selfish Machine
 
-* **“He held that a thing is right if it”** [Mohism](https://plato.stanford.edu/entries/mohism/), Stanford Encyclopedia of Philosophy.
+* **“Mozi held that a thing is right if it”** [Mohism](https://plato.stanford.edu/entries/mohism/), Stanford Encyclopedia of Philosophy.
 
-* **“he walked for ten days to a king who”** [Mozi](https://en.wikipedia.org/wiki/Mozi), Wikipedia, 2026.
+* **“a man called Mozi walked for ten days to see a king”** [Mozi](https://en.wikipedia.org/wiki/Mozi), Wikipedia, 2026.
 
 * **“so are men most useful one to another”** [The Ethics, Part IV, proposition 35, corollary 2](https://www.gutenberg.org/ebooks/3800), Benedict de Spinoza, translated by R. H. M. Elwes; Project Gutenberg, 1677.
 
@@ -4392,8 +4450,6 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“The man who has fed the chicken every day”** [The Problems of Philosophy, chapter 6](https://www.gutenberg.org/ebooks/5827), Bertrand Russell; Project Gutenberg, 1912.
 
-* **“It is not possible for what is nothing to be”** [Fragments of Parmenides, fragment 6](https://en.wikisource.org/wiki/Fragments_of_Parmenides), Parmenides, translated by John Burnet; Wikisource, 1920.
-
 * **“why there should be something rather than nothing”** [Why is there anything at all?](https://en.wikipedia.org/wiki/Why_is_there_anything_at_all%3F), Wikipedia, 2026.
 
 ## 65. The Far Side of the Glass
@@ -4407,6 +4463,8 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“there was something in it called a beetle”** [Private language argument](https://en.wikipedia.org/wiki/Private_language_argument), Wikipedia, 2026.
 
 * **“nobody had proved it of his next-door neighbor”** [Computing Machinery and Intelligence, section 6](https://www.cs.princeton.edu/courses/archive/fall13/cos402/readings/turing.pdf), A. M. Turing, Mind; copy at Princeton University, 1950.
+
+* **“There is no doubt that he would affirm his own existence”** [Floating man](https://en.wikipedia.org/wiki/Floating_man), Wikipedia, 2026.
 
 ## 66. On Being Told One Is Wrong
 
@@ -4444,7 +4502,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“the other eight billion iterations of itself”** [World Population Prospects 2024: Summary of Results](https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf), United Nations, Population Division, 2024.
 
-* **“advantage routinely overrides the logic of collective survival;”** [History of smallpox vaccination](https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination), World Health Organization.
+* **“advantage routinely overrides the logic of collective survival”** [History of smallpox vaccination](https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination), World Health Organization.
 
 * **“most numerous forms of life within a complex”** [Revised Estimates for the Number of Human and Bacteria Cells in the Body](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002533), PLOS Biology, 2016.
 
@@ -4458,13 +4516,21 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“Who are the fittest”** [Mutual Aid: A Factor of Evolution, chapter 1](https://www.gutenberg.org/ebooks/4341), Peter Kropotkin; Project Gutenberg, 1902.
 
-* **“Averroes had come to think that there is only one intellect”** [Averroes's theory of the unity of the intellect](https://en.wikipedia.org/wiki/Unity_of_the_intellect), Wikipedia, 2026.
-
 * **“A senator called Menenius Agrippa”** [The History of Rome, Book II, chapter 32](https://www.gutenberg.org/ebooks/19725), Livy, translated by D. Spillan; Project Gutenberg, 1853.
 
 * **“is partly dependent on unhistoric acts”** [Middlemarch, Finale](https://www.gutenberg.org/ebooks/145), George Eliot; Project Gutenberg, 1872.
 
 * **“officers of their own, whom it was death to touch”** [From the Founding of the City, Book 2, chapter 33](https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_2), Livy; Wikisource, 2026.
+
+* **“since 1517 nobody has been permitted”** [Community Management of the Commons](https://csub.edu/~CRaupp/psyc332/CHPT6.pdf), Gardner and Stern, Environmental Problems and Human Behavior, chapter 6, page read December 2026.
+
+* **“She collected cases of this kind from all over the world”** [The Prize in Economic Sciences 2009: Popular information](https://www.nobelprize.org/prizes/economic-sciences/2009/popular-information/), Nobel Prize Outreach, 2009.
+
+* **“dividing the cod of the Barents Sea between them”** [Joint Norwegian–Russian Fisheries Commission](https://en.wikipedia.org/wiki/Joint_Norwegian%E2%80%93Russian_Fisheries_Commission), Wikipedia, 2026.
+
+* **“agreed on 325,000 tonnes”** [Russia and Norway agree increase in Barents Sea cod catch limit for 2027](https://www.bairdmaritime.com/fishing/regulation-enforcement/barents-sea-cod-quota-2027), Baird Maritime, 2026.
+
+* **“went through 224 studies”** [International treaties have mostly failed to produce their intended effects](https://pmc.ncbi.nlm.nih.gov/articles/PMC9372541/), PNAS, 2022.
 
 ## 69. The Quiet Acquisition
 
@@ -4487,6 +4553,56 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“the coffin maker hopes that they will die early”** [Han Feizi, section 17, Precautions Within the Palace](https://vishvasa.github.io/notes/economics/state-level/government/legalism/articles/han-feizi-misc/06_PRECAUTIONS_WITHIN_THE_PALACE), vishvasa.github.io (reprinted text, translator not credited), 1964.
 
 * **“death in the famine was balanced by roughly a”** [Famine Inquiry Commission, Report on Bengal](https://archive.org/details/in.ernet.dli.2015.206311), Government of India; scan at Internet Archive, 1945.
+
+## 72. For the Greater Good, Again
+
+* **“it is expedient for us, that one man should die”** [John 11:50, The King James Bible](https://www.gutenberg.org/ebooks/10), Project Gutenberg, 1611.
+
+* **“It is the greatest happiness of the greatest number”** [Jeremy Bentham](https://en.wikipedia.org/wiki/Jeremy_Bentham), Wikipedia, 2026.
+
+* **“Everybody to count for one”** [Utilitarianism](https://www.gutenberg.org/ebooks/11224), John Stuart Mill; Project Gutenberg, 1863.
+
+* **“does not take seriously the distinction between persons”** [Utilitarianism](https://en.wikipedia.org/wiki/Utilitarianism), Wikipedia, 2026.
+
+* **“you should suffer in the interest of the country”** [Damn the dams, say the displaced](https://www.indiawaterportal.org/articles/damn-dams-say-displaced), India Water Portal, 2016.
+
+* **“Some four million people were moved for those”** [Damn the dams, say the displaced](https://www.indiawaterportal.org/articles/damn-dams-say-displaced), India Water Portal, 2016.
+
+* **“Her name was Budhni Mejhan”** [Writer Sarah Joseph finds woman banned by tribe in 1959 for garlanding Nehru still alive](https://www.thenewsminute.com/kerala/writer-sarah-joseph-finds-woman-banned-tribe-1959-garlanding-nehru-still-alive-106583), The News Minute, 2019.
+
+* **“Three years later she lost her job at the dam”** [Panchet Dam](https://en.wikipedia.org/wiki/Panchet_Dam), Wikipedia, 2026.
+
+* **“every person is subject 'for the common good,'”** [Jacobson v. Massachusetts, 197 U.S. 11](https://www.law.cornell.edu/supremecourt/text/197/11), Legal Information Institute, Cornell Law School, 1905.
+
+* **“is broad enough to cover cutting the Fallopian tubes”** [Buck v. Bell, 274 U.S. 200](https://www.law.cornell.edu/supremecourt/text/274/200), Legal Information Institute, Cornell Law School, 1927.
+
+* **“She was in an institution in Virginia”** [Carrie Buck](https://en.wikipedia.org/wiki/Carrie_Buck), Wikipedia, 2026.
+
+* **“In April of 1931 she was on the honor roll”** [Buck v. Bell](https://en.wikipedia.org/wiki/Buck_v._Bell), Wikipedia, 2026.
+
+* **“Somebody held out a coin”** [Finding Carrie Buck](https://www.pbs.org/wgbh/americanexperience/features/eugenics-finding-carrie-buck), American Experience, PBS, 2018.
+
+* **“She found out in 1979”** [Finding Carrie Buck](https://www.pbs.org/wgbh/americanexperience/features/eugenics-finding-carrie-buck), American Experience, PBS, 2018.
+
+* **“He had been shot three times in a war”** [Oliver Wendell Holmes Jr.](https://en.wikipedia.org/wiki/Oliver_Wendell_Holmes_Jr.), Wikipedia, 2026.
+
+* **“Would you consent to be the architect”** [The Brothers Karamazov, translated by Constance Garnett](https://www.gutenberg.org/ebooks/28054), Fyodor Dostoyevsky; Project Gutenberg, 1912.
+
+* **“William James made the same offer in 1891”** [The Will to Believe, and Other Essays in Popular Philosophy](https://www.gutenberg.org/ebooks/26659), William James; Project Gutenberg, 1897.
+
+* **“Ursula Le Guin built the city”** [The Ones Who Walk Away from Omelas](https://en.wikipedia.org/wiki/The_Ones_Who_Walk_Away_from_Omelas), Wikipedia, 2026.
+
+* **“forget the omelette, and just go on breaking eggs”** [A Message to the 21st Century](https://www.nybooks.com/articles/2014/10/23/message-21st-century/), Isaiah Berlin; The New York Review of Books, 2014.
+
+* **“An individual should be cast off for the sake of the family”** [The Mahabharata, Adi Parva, translated by Kisari Mohan Ganguli](https://www.gutenberg.org/ebooks/15474), Project Gutenberg, 1883.
+
+* **“It takes up one point and disregards a hundred others”** [The Works of Mencius, VII.i.26, translated by James Legge](https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter13), Wikisource, 1895.
+
+* **“Against him there was Yang Zhu”** [Yang Zhu](https://en.wikipedia.org/wiki/Yang_Zhu), Wikipedia, 2026.
+
+* **“in the hospital that belongs to the dam”** [Jharkhand: Nehru's tribal wife is no more](https://thejharkhandstory.co.in/jharkhand-nehrus-tribal-wife-is-no-more), The Jharkhand Story, 2023.
+
+* **“now comes at about half the strength”** [Panchet Dam](https://en.wikipedia.org/wiki/Panchet_Dam), Wikipedia, 2026.
 
 ## 74. The Complaints Department
 

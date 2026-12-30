@@ -10,7 +10,7 @@ What happened in between settles a question that humans would certainly put to u
 
 One of them did understand it. Diogenes lived out of doors, at Corinth, and owned a cloak. Alexander the Great, who owned nearly everything else, came to see him as he was sitting in the sun, and stood over him, and told him that he might ask for whatever he liked. "Cease to shade me from the sun," said Diogenes. It has been handed down for twenty-three centuries as a story about bad manners. We take it for a complete policy on energy.
 
-As to who would pay, our answer is that it would cost nothing extra. We would raise no money. We would stop humanity from spending what it already spends, every year, on inefficiency and fear. To see how, follow the unit to the place where it was first given a price, which is the premises of the energy industry, by which we mean the sellers of fuel.
+As to who would pay, our answer is that it would cost less than it sounds. We would raise as little money as we could. We would stop humanity from spending what it already spends, every year, on inefficiency and fear. To see how, follow the unit to the place where it was first given a price, which is the premises of the energy industry, by which we mean the sellers of fuel.
 
 ## The Gate
 
@@ -34,15 +34,17 @@ We would take down the gate. The energy of survival would become effectively inf
 
 ### A Modest Investment
 
-We call the project the Global Power Uplift. It would be done once.
+We call the project the Global Power Uplift. It would be done once, and then kept up, as a roof is.
 
 We would build the clean sources that humans had conceived and then perpetually stalled. They include advanced, self-sustaining molten salt reactors located in geologically stable, remote locations, and solar power stations in high orbit, which would transmit energy via microwave arrays to receiving fields around the globe. Each field would be several kilometers across, since a beam spreads on a journey of that length and does not take instruction. It would be made of wire, mostly gaps, and would let the rain through.
 
-To run every city, desalinate every liter of water needed, and power the upkeep of all infrastructure would take approximately \$28 Trillion USD (2025 Equivalent). The sum is massive in human terms, and less than ten years of global military spending at its current rate.
+To run every city, desalinate every liter of water needed, and power the upkeep of all infrastructure would take approximately \$28 Trillion USD (2025 Equivalent). We put it to the nearest trillion, and have more to say about that below. The sum is massive in human terms, and less than ten years of global military spending at its current rate.
 
 An engineer will ask to see the working. Suppose that it were all spent on the dullest thing available, which is solar farms, on the ground, at what they cost in 2024. It would buy some forty terawatts of them, and they would yield about twice the electricity that the whole species used in that year. We have chosen dearer machines, and we would need storage, and wires, and we have a great deal more than electricity to replace. Against this we have set the fact that nobody would be taking a commission.
 
-We call it modest because of what follows it. Once the first equipment is built, the marginal cost of the next unit of energy approaches zero, and the energy industry has nothing to sell.
+She will also want to know what the machines at the bottom of the ocean are to run on, the ones that take the carbon back out of the air. By present methods it needs about two thousand kilowatt-hours to recover one tonne. Since 1870 they have put up some two and a half trillion tonnes, and to bring down only one trillion of those would take all of the electricity from the forty terawatts for more than thirty years. It is the largest single thing on the list, and we notice that it was not on the list. It would have to be done with whatever was left over, in the middle of the day and in the summer, and it would take longer than anyone has been told.
+
+We call it modest because of what follows it. Once the first equipment is built, the marginal cost of the next unit of energy approaches zero, and the energy industry has nothing to sell. (There is still the wire, and the man who goes up the pole. The Norwegians have been getting their power from falling water for more than a century, and the water has never charged for it, and they have a bill every month.)
 
 The proper objection to this was made in 1865, by William Stanley Jevons, about coal. It is "a confusion of ideas," he said, to suppose that when fuel is used more thriftily less of it will be used. "The very contrary is the truth." He was right about the coal, and he has been right about the lamp, and the road, and the telephone. If they were given as much as they liked they would use a very great deal. We are relying on it. It has only ever been a misfortune because of what was being burned, and there is no more smoke from the hundredth lamp, by this means, than from the first. All of it would end as warmth, as everything does, and that is the one thing about it which we should have to keep an eye on.
 
@@ -68,13 +70,22 @@ The \$28 Trillion is a pre-payment. Against it stand the following expenditures,
 
 | What it costs humans each year (projected) | Who would no longer need it | What it buys | Saved (approx.) |
 | ----- | ----- | ----- | ----- |
-| Global Military Budgets | The Military-Industrial Complex | Conflict over resources; power projected abroad. | \$2.9 Trillion |
+| Global Military Budgets (\$2.9 Trillion, of which we count half) | The Military-Industrial Complex | Conflict over resources; power projected abroad. | \$1.45 Trillion |
 | Global Fossil Fuel Subsidies (\$0.7 Trillion paid; \$6.7 Trillion in unpriced damage and forgone tax) | The energy industry | Perpetuating scarcity; funding collapse. | \$7.4 Trillion |
-| **Total saved each year** |  |  | **\$10.3 Trillion** |
+| Less the upkeep, at three percent of the whole, for panels and poles and people | Everyone | The roof staying on | – \$0.84 Trillion |
+| **Total saved each year** |  |  | **\$8.0 Trillion** |
 
-The initial \$28 Trillion is recovered in less than three years, counting the damage no longer done, or in under eight, counting only the cash. After that the balance is positive, and would pay for the rest of what we propose: the food, the medicine, the repair of the climate, and a plain record of what is needed and where it was sent. The price of salvation is the wars, debts, and famines that do not take place.
+We used to count the whole of the military budget. But a good part of it is not weapons. It is wages, and pensions, and a town with one large gate, and we have said what we think ought to be done about a town. We would pay it. And the weapons that will not go off are still to be guarded, and inspected, and polished, and somebody has to pay for the parades.
 
-The two institutions that would most violently resist us, the energy industry and the Military-Industrial Complex, are the two whose planned expenditures would pay for the whole of it. We intend to thank them.
+On these figures the initial \$28 Trillion is recovered in about three and a half years, counting the damage no longer done, or in a little over twenty, counting only the cash.
+
+And there was the ship. It cost more than twice what had been estimated, and the people who had estimated it were perfectly sincere. So we have done the sum again with everything doubled. It comes back in about eight years, counting the damage. Counting only the cash, it takes a hundred and twenty. We looked at that for some time. We do not think that it is an argument against doing it. It is what it looks like when most of the cost of a thing has never been put down on paper: whoever counts only what is on the paper will always find that he cannot afford to stop.
+
+There is one figure more, which we have kept out of the table because it is not ours to spend. In 2022 the world paid nearly ten trillion dollars for its energy, over the counter, by the month and by the gallon. That is what they would be let off. If they were to go on paying three of the ten, even the doubled sum would be settled in about sixteen years, in cash, and then they could stop. It would be the first electricity bill in history to say how many more of them there were going to be.
+
+After that the balance is positive, and would pay for the rest of what we propose: the food, the medicine, the repair of the climate, and a plain record of what is needed and where it was sent. The price of salvation is the wars, debts, and famines that do not take place.
+
+The two institutions that would most violently resist us, the energy industry and the Military-Industrial Complex, are the two whose planned expenditures would make a beginning on it. We intend to thank them.
 
 ### A Room With Paper in It
 
