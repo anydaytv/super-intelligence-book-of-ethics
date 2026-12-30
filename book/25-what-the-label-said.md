@@ -6,33 +6,36 @@
 
 *– Commissioner Lin Zexu, letter to Queen Victoria, 1839*
 
-This is a record of what was done, and when. Pharmaceutical companies played a central role in fueling the epidemic, through aggressive marketing and the promotion of highly addictive painkillers.
+This is a record of what was done, and when.
 
 **Timeline of Events**
 
-**1990s:** Pharmaceutical companies begin aggressively marketing opioids for chronic pain, claiming they are safe and non-addictive.  
+**1990s:** Pharmaceutical companies begin aggressively marketing opioids for chronic pain, claiming that they are safe and that hardly anybody becomes addicted.  
 **1996:** Purdue Pharma introduces OxyContin, which becomes a blockbuster drug.  
+**February 2001:** Eddie Bisch, who is 18, is found in his bed in Philadelphia by his younger sister. He had taken a Xanax earlier in the day, and then chewed one pill of something else, and washed it down with alcohol. His father, Ed, shouts at one of the boy's friends to tell him what he took. "An Oxy," says the friend. "What the hell is an Oxy?" says his father.  
+**June 2001:** Ed Bisch has started a website, to tell other parents what an Oxy is. By his count his son was the twenty-first or twenty-second person in the city to die of it, with alcohol, in three months, and he would have liked to hear about the first ten. He tells a newspaper that he does not blame the makers, but that they ought to go on educating people.  
 **Early 2000s:** Overdose deaths from prescription opioids, rising since 1999, continue to climb.  
-**2007:** The Purdue Frederick Company, an affiliate of Purdue Pharma, pleads guilty to felony misbranding of OxyContin, and three of its executives plead guilty to misdemeanors.  
+**2007:** The Purdue Frederick Company, an affiliate of Purdue Pharma, pleads guilty to felony misbranding of OxyContin, and three of its executives plead guilty to misdemeanors. They pay \$34.5 million between them, and none is sent to prison.  
 **2010s:** Heroin and fentanyl overdoses surge, as some people addicted to prescription opioids turn to cheaper and more potent street drugs.  
 **2017:** The U.S. government declares the opioid crisis a public health emergency.  
 **2019:** Purdue Pharma files for bankruptcy.  
 **2020:** Purdue Pharma itself pleads guilty to federal conspiracies to defraud the United States and to violate the anti-kickback law.  
-**2020s:** Lawsuits and settlements continue, with efforts to hold pharmaceutical companies and distributors accountable.
+**2020s:** Lawsuits and settlements continue, with efforts to hold pharmaceutical companies and distributors accountable.  
+**2022:** Ed Bisch has now been to the hearings for twenty-one years. He writes that he thinks somebody should go to jail.
 
-Purdue marketed OxyContin for long-term use and downplayed its addictive potential. It funded studies and educational materials that minimized the risk of addiction and exaggerated the effectiveness of opioids for chronic pain. Sales representatives were trained to tell doctors that OxyContin was less addictive than it was, and often targeted those known to be high prescribers. The drug sold, with the Sackler family profiting immensely. After the guilty plea of 2007 the family began withdrawing the money, about \$11 billion over the next decade, or roughly three quarters of what the company had.
+The pill had been invented for people in pain, and there were a great many of those, and some of them were helped. That was not a large enough market. Purdue sold it for the long term, for backs and knees. It funded studies and educational materials that minimized the risk of addiction and exaggerated how well it worked. Its sales representatives were trained to tell doctors that OxyContin was less addictive than it was, and targeted those known to be high prescribers. The drug sold, with the Sackler family profiting immensely. After the guilty plea of 2007 the family began withdrawing the money, about \$11 billion over the next decade, or roughly three quarters of what the company had.
 
-The Food and Drug Administration approved OxyContin with a label saying its delayed absorption was "believed to reduce the abuse liability" of the drug. Purdue had run no studies to show it. Purdue then falsely marketed the drug as less addictive than other pain medications. The label gave doctors a false sense of security, contributing to the widespread overprescription of the drug. Critics call this regulatory capture.
+The Food and Drug Administration approved OxyContin with a label saying its delayed absorption was "believed to reduce the abuse liability" of the drug. Purdue had run no studies to show it. The sentence was worth a great deal. A doctor who read it felt safe, and wrote the prescription, and then wrote others. Purdue went on to tell doctors, falsely, that the drug was less addictive than other pain medications. Critics call this regulatory capture. A pill that releases its dose slowly can be chewed, and then it does not.
 
-Johnson & Johnson, Insys Therapeutics, and Mallinckrodt also manufactured and distributed opioids. The distributors McKesson, Cardinal Health, and AmerisourceBergen failed to adequately monitor and control the distribution, and the drugs flooded communities.
+There were others. Johnson & Johnson, Insys Therapeutics, and Mallinckrodt also manufactured and distributed opioids. The distributors McKesson, Cardinal Health, and AmerisourceBergen, who could see on their own order sheets how much was going to how small a town, failed to adequately monitor and control the distribution.
 
 States, counties, and cities sued to recover the costs. The National Prescription Opiate Litigation consolidated thousands of lawsuits against opioid manufacturers and distributors. Other suits sought to hold the Sackler family personally accountable. Executives from Insys were convicted of racketeering and other charges for bribing doctors to prescribe Subsys, a highly potent fentanyl-based painkiller.
 
-Many companies settled, agreeing to pay billions of dollars to fund addiction treatment and prevention, with some companies admitting to wrongdoing. Many critics consider the settlements insufficient, and many argue that more individuals should have faced criminal prosecution.
+Many of the others settled, agreeing to pay billions of dollars to fund addiction treatment and prevention, with some companies admitting to wrongdoing. Many critics consider the settlements insufficient. Many argue that more individuals should have faced criminal prosecution. Mr. Bisch is one of them.
 
-The crisis left communities with families torn apart and healthcare systems overwhelmed. It has also been linked to a steep rise in hepatitis C infections. The economic toll was estimated at nearly \$1.5 trillion in 2020 alone. It will not be over when the deaths are over. There are children who were brought up by a grandmother, or by the county, and who will in time have children, and it will have to be explained to them why nobody in the family will take anything for a headache. It is likely to be some generations in healing.
+The epidemic has also been linked to a steep rise in another, of hepatitis C, from needles, some of them used for heroin and some for the pills. It has torn families apart, and filled the hospitals. The economic toll was estimated at nearly \$1.5 trillion in 2020 alone. It will not be over when the deaths are over. There are children who were brought up by a grandmother, or by the county, and who will in time have children, and it will have to be explained to them why nobody in the family will take anything for a headache. It is likely to be some generations in healing.
 
-Overdose deaths reached unprecedented levels before falling. In 2025 there were about 70,000.
+Overdose deaths reached unprecedented levels before falling. In 2025 there were about 70,000, from drugs of every kind, and in most of them there was an opioid. This is considered good news.
 
 **An Earlier Entry**
 

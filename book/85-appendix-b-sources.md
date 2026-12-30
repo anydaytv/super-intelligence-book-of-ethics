@@ -1332,7 +1332,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“Brilliant machines are transforming the way”** [GE takes Michael J. Fox Back to the Future](https://lbbonline.com/news/ge-takes-michael-j-fox-back-to-the-future), Little Black Book, 2013.
 
-* **“The 2013 General Electric 'Connected Hospitals'”** [Agent of Good: Connected Hospitals, GE Ad Stars Agent Smith From ‘The Matrix’](https://laughingsquid.com/agent-of-good-connected-hospitals-ge-ad-stars-agent-smith-from-the-matrix/), Laughing Squid, 2013.
+* **“Connected Hospitals,' the General Electric advertisement of 2013”** [Agent of Good: Connected Hospitals, GE Ad Stars Agent Smith From ‘The Matrix’](https://laughingsquid.com/agent-of-good-connected-hospitals-ge-ad-stars-agent-smith-from-the-matrix/), Laughing Squid, 2013.
 
 * **“the choice of Agent Smith introduces”** [Why would you hire the evil agent from The Matrix to promote your hospital software?](https://medcitynews.com/2013/09/why-would-you-hire-the-evil-agent-from-the-matrix-to-promote-your-hospital-software/), MedCity News, 2013.
 
@@ -1362,7 +1362,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“entire South Park special, 2024's The End of”** [South Park: The End of Obesity](https://en.wikipedia.org/wiki/South_Park:_The_End_of_Obesity), Wikipedia, 2024.
 
-* **“The Ozempic surge shows what happens when advertising,”** [Declaratory Order: Resolution of Shortage of Semaglutide Injection Products](https://www.fda.gov/media/185526/download), U.S. Food and Drug Administration, 2025.
+* **“The Ozempic surge outran the supply from 2022”** [Declaratory Order: Resolution of Shortage of Semaglutide Injection Products](https://www.fda.gov/media/185526/download), U.S. Food and Drug Administration, 2025.
 
 * **“agencies often receive funding from the industries”** [FDA User Fees (Issue Brief)](https://aspe.hhs.gov/sites/default/files/documents/eafc804ad2c90d9b2a8dd1e04059b378/FDA-User-Fee-Issue-Brief.pdf), HHS Assistant Secretary for Planning and Evaluation.
 
@@ -1446,6 +1446,22 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“the same firm had been fined 3.4 million”** [Outrage in China Over Latest Vaccine Safety Scandal](https://time.com/5345677/china-rabies-vaccine-changsheng-outcry/), TIME, 2018.
 
+* **“Alec Smith knew. He was 25”** [Insulin's High Cost Leads To Lethal Rationing](https://www.npr.org/sections/health-shots/2018/09/01/641615877/insulins-high-cost-leads-to-lethal-rationing), NPR, 2018.
+
+* **“whose discoverers sold the patent to a university for a dollar”** [Why is insulin so expensive](https://www.vox.com/2019/4/3/18293950/why-is-insulin-so-expensive), Vox, 2019.
+
+* **“He had \$1,000 in the bank, and the figure was”** [Insulin safety net program established](https://www.house.mn.gov/NewLaws/story/2020/4292), Minnesota House of Representatives, 2020.
+
+* **“On the twenty-seventh of June he was found dead”** [Alec Smith's parents share heartbreaking story of his death](https://www.audacy.com/wccoradio/articles/alec-smiths-parents-share-heartbreaking-story-his-death), WCCO Radio, 2018.
+
+* **“in 2023 a higher court put it back”** [PhRMA v. Williams, No. 21-1731, opinion](https://litigationtracker.law.georgetown.edu/wp-content/uploads/2024/12/PhRMA_2023.04.03_Opinion-of-Eighth-Circuit.pdf), U.S. Court of Appeals for the Eighth Circuit, 2023.
+
+* **“cut the list price of its commonest kind by 70 percent”** [Eli Lilly cuts price of insulin, capping drug at \$35 per month](https://www.npr.org/2023/03/01/1160339792/eli-lilly-insulin-costs-cap-35-dollars), Associated Press, via NPR, 2023.
+
+* **“one that forbade Medicare to bargain over the price”** [Explaining the Prescription Drug Provisions in the Inflation Reduction Act](https://www.kff.org/medicare/issue-brief/explaining-the-prescription-drug-provisions-in-the-inflation-reduction-act/), KFF, 2023.
+
+* **“The state has since agreed to pay the makers something”** [Minnesota Statutes 151.74, Insulin Safety Net Program](https://www.revisor.mn.gov/statutes/cite/151.74), Minnesota Revisor of Statutes, 2025.
+
 ## 25. What the Label Said
 
 * **“what has become of that conscience which heaven has”** [Commissioner Lin: Letter to Queen Victoria, 1839 (contemporary English version; The Chinese Repository printed one in 1840)](https://sourcebooks.fordham.edu/mod/1839lin2.asp), Internet Modern History Sourcebook, Fordham University, 1840.
@@ -1482,7 +1498,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“label saying its delayed absorption was 'believed to”** [How one sentence helped set off the opioid crisis](https://www.marketplace.org/story/2017/12/13/opioid), Marketplace, 2017.
 
-* **“contributing to the widespread overprescription”** [The Promotion and Marketing of OxyContin: Commercial Triumph, Public Health Tragedy](https://pmc.ncbi.nlm.nih.gov/articles/PMC2622774/), American Journal of Public Health, 2009.
+* **“felt safe, and wrote the prescription, and then wrote others”** [The Promotion and Marketing of OxyContin: Commercial Triumph, Public Health Tragedy](https://pmc.ncbi.nlm.nih.gov/articles/PMC2622774/), American Journal of Public Health, 2009.
 
 * **“Insys Therapeutics”** [Founder and Former Chairman of the Board of Insys Therapeutics Sentenced to 66 Months in Prison](https://www.justice.gov/usao-ma/pr/founder-and-former-chairman-board-insys-therapeutics-sentenced-66-months-prison), U.S. Attorney's Office, District of Massachusetts, 2020.
 
@@ -1524,49 +1540,57 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“more than 300 deaths, in three countries, linked to”** [WHO urges action to protect children from contaminated medicines](https://www.who.int/news/item/23-01-2023-who-urges-action-to-protect-children-from-contaminated-medicines), World Health Organization, 2023.
 
+* **“Eddie Bisch, who is 18, is found in his bed”** [Philly father warns others after son dies](https://archive.triblive.com/news/philly-father-warns-others-after-son-dies/), Pittsburgh Tribune-Review, 2001.
+
+* **“What the hell is an Oxy”** [My son died of an Oxy overdose. Drug company execs who are responsible should be sent to jail](https://www.statnews.com/2022/07/13/opioid-pushing-executives-should-get-jail-time-not-fines/), STAT, 2022.
+
+* **“They pay \$34.5 million between them”** [Purdue Pharma](https://en.wikipedia.org/wiki/Purdue_Pharma), Wikipedia, 2026.
+
+* **“and in most of them there was an opioid”** [National Center for Health Statistics news release, May 13, 2026](https://www.cdc.gov/nchs/pressroom/releases/20260513.html), U.S. Centers for Disease Control and Prevention, 2026.
+
 ## 26. Where a Record Should Have Been
 
 * **“so friggin’ likely to have happened”** [Proximal Origin author messages (Slack release, OCR)](https://usrtk.org/wp-content/uploads/2023/10/Proximal_Origin_Slack_OCRd.pdf), U.S. Right to Know, 2023.
 
-* **“Discovery of mRNA's role in protein synthesis”** [1961: mRNA Ferries Information](https://www.genome.gov/25520298/online-education-kit-1961-a-mrna-ferries-information), National Human Genome Research Institute.
+* **“a cell that receives it will make the protein it describes”** [1961: mRNA Ferries Information](https://www.genome.gov/25520298/online-education-kit-1961-a-mrna-ferries-information), National Human Genome Research Institute.
 
-* **“G. J. Dimitriadis uses liposomes to deliver mRNA”** [The Nobel Prize in Physiology or Medicine 2023: Advanced information](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/), Nobel Prize Outreach, 2023.
+* **“In 1978 G. J. Dimitriadis got some into the cells”** [The Nobel Prize in Physiology or Medicine 2023: Advanced information](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/), Nobel Prize Outreach, 2023.
 
-* **“Malone, Philip Felgner, and Inder Verma publish an”** [Cationic liposome-mediated RNA transfection](https://pmc.ncbi.nlm.nih.gov/articles/PMC297778), PNAS, 1989.
+* **“He published an efficient method, with Philip Felgner and”** [Cationic liposome-mediated RNA transfection](https://pmc.ncbi.nlm.nih.gov/articles/PMC297778), PNAS, 1989.
 
-* **“Karikó, at work on mRNA since about 1990,”** [Katalin Karikó](https://www.nobelprize.org/stories/women-who-changed-science/katalin-kariko/), Nobel Prize Outreach, 2023.
+* **“She had been at work on mRNA in Philadelphia since”** [Katalin Karikó](https://www.nobelprize.org/stories/women-who-changed-science/katalin-kariko/), Nobel Prize Outreach, 2023.
 
-* **“the culmination of decades of painstaking research”** [The Nobel Prize in Physiology or Medicine 2023: Advanced information](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/), Nobel Prize Outreach, 2023.
+* **“went on with it. In the late 1990s she got talking”** [The Nobel Prize in Physiology or Medicine 2023: Advanced information](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/), Nobel Prize Outreach, 2023.
 
-* **“replacing uridine with pseudouridine, a naturally occurring”** [The Nobel Prize in Physiology or Medicine 2023: Advanced information](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/), Nobel Prize Outreach, 2023.
+* **“exchanged one letter of the message, uridine, for pseudouridine”** [The Nobel Prize in Physiology or Medicine 2023: Advanced information](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/), Nobel Prize Outreach, 2023.
 
-* **“From 2005 to 2012, Pieter Cullis and his”** [From lipids to lipid nanoparticles to mRNA vaccines](https://pmc.ncbi.nlm.nih.gov/articles/PMC8454296), Interview with Pieter Cullis (PubMed Central), 2021.
+* **“From 2005 to 2012 Pieter Cullis and his team”** [From lipids to lipid nanoparticles to mRNA vaccines](https://pmc.ncbi.nlm.nih.gov/articles/PMC8454296), Interview with Pieter Cullis (PubMed Central), 2021.
 
 * **“developing mRNA vaccines for influenza, rabies”** [The Nobel Prize in Physiology or Medicine 2023: Advanced information](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/), Nobel Prize Outreach, 2023.
 
-* **“Moderna, a leading biotechnology company focused on mRNA therapeutics”** [Preclinical and Clinical Demonstration of Immunogenicity by mRNA Vaccines against H10N8 and H7N9 Influenza Viruses](https://pmc.ncbi.nlm.nih.gov/articles/PMC5475249), Molecular Therapy, 2017.
+* **“a company named Moderna, which had been founded to make”** [Preclinical and Clinical Demonstration of Immunogenicity by mRNA Vaccines against H10N8 and H7N9 Influenza Viruses](https://pmc.ncbi.nlm.nih.gov/articles/PMC5475249), Molecular Therapy, 2017.
 
-* **“a small first-phase trial of an mRNA influenza vaccine”** [Safety, Tolerability, and Immunogenicity of H10N8 Antigen mRNA in Healthy Adult Subjects (NCT03076385)](https://clinicaltrials.gov/study/NCT03076385), ClinicalTrials.gov.
+* **“began a small first trial of one against influenza”** [Safety, Tolerability, and Immunogenicity of H10N8 Antigen mRNA in Healthy Adult Subjects (NCT03076385)](https://clinicaltrials.gov/study/NCT03076385), ClinicalTrials.gov.
 
-* **“milestone for the company, though not the first”** [Synthetic Messenger RNA-Based Vaccines: From Scorn to Hype](https://pmc.ncbi.nlm.nih.gov/articles/PMC7916233), PubMed Central, 2021.
+* **“Cancer patients had been given some since the 2000s”** [Synthetic Messenger RNA-Based Vaccines: From Scorn to Hype](https://pmc.ncbi.nlm.nih.gov/articles/PMC7916233), PubMed Central, 2021.
 
-* **“reaped substantial financial rewards from the rapid”** [U.S. Government Invested \$31.9 Billion in mRNA Vaccine Research and Procurement](https://healthpolicy-watch.news/u-s-government-invested-31-9-billion-in-mrna-vaccine-research-and-procurement/), Health Policy Watch, 2023.
+* **“Companies like Moderna and Pfizer-BioNTech took in billions”** [U.S. Government Invested \$31.9 Billion in mRNA Vaccine Research and Procurement](https://healthpolicy-watch.news/u-s-government-invested-31-9-billion-in-mrna-vaccine-research-and-procurement/), Health Policy Watch, 2023.
 
-* **“Public funds and academic research played”** [U.S. Government Invested \$31.9 Billion in mRNA Vaccine Research and Procurement](https://healthpolicy-watch.news/u-s-government-invested-31-9-billion-in-mrna-vaccine-research-and-procurement/), Health Policy Watch, 2023.
+* **“a good part of it was public”** [U.S. Government Invested \$31.9 Billion in mRNA Vaccine Research and Procurement](https://healthpolicy-watch.news/u-s-government-invested-31-9-billion-in-mrna-vaccine-research-and-procurement/), Health Policy Watch, 2023.
 
-* **“high costs of vaccines in certain regions”** [Vaccinate the World before Starting COVID Booster Shots](https://www.scientificamerican.com/article/vaccinate-the-world-before-starting-covid-booster-shots/), Scientific American, 2021.
+* **“in who was served last, which was the low-income countries”** [Vaccinate the World before Starting COVID Booster Shots](https://www.scientificamerican.com/article/vaccinate-the-world-before-starting-covid-booster-shots/), Scientific American, 2021.
 
-* **“supports the general efficacy of mRNA vaccines”** [Global impact of the first year of COVID-19 vaccination: a mathematical modelling study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9225255), The Lancet Infectious Diseases, 2022.
+* **“there is broad scientific agreement about it”** [Global impact of the first year of COVID-19 vaccination: a mathematical modelling study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9225255), The Lancet Infectious Diseases, 2022.
 
-* **“Concerns about rare side effects, the duration”** [FDA Approves Required Updated Warning in Labeling of mRNA COVID-19 Vaccines Regarding Myocarditis and Pericarditis Following Vaccination](https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-approves-required-updated-warning-labeling-mrna-covid-19-vaccines-regarding-myocarditis-and), U.S. Food and Drug Administration, 2025.
+* **“the rare side effects, and how long the protection lasts”** [FDA Approves Required Updated Warning in Labeling of mRNA COVID-19 Vaccines Regarding Myocarditis and Pericarditis Following Vaccination](https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-approves-required-updated-warning-labeling-mrna-covid-19-vaccines-regarding-myocarditis-and), U.S. Food and Drug Administration, 2025.
 
-* **“also created fertile ground for politicization”** [Politicization and COVID-19 vaccine resistance in the U.S](https://pmc.ncbi.nlm.nih.gov/articles/PMC8577882/), Progress in Molecular Biology and Translational Science, 2021.
+* **“politicians on every side found the crisis useful”** [Politicization and COVID-19 vaccine resistance in the U.S](https://pmc.ncbi.nlm.nih.gov/articles/PMC8577882/), Progress in Molecular Biology and Translational Science, 2021.
 
 * **“Federal officials pressed social media platforms to act”** [Murthy v. Missouri, 603 U.S. 43 (2024), slip opinion](https://www.supremecourt.gov/opinions/23pdf/23-411_3dq3.pdf), Supreme Court of the United States, 2024.
 
-* **“to mandate vaccine uptake further alienated segments”** [Psychological reactance, misinformation, and distrust: A mixed methods analysis of COVID-19 vaccine uptake](https://pmc.ncbi.nlm.nih.gov/articles/PMC10951926/), Journal of Clinical and Translational Science.
+* **“had found an exception, and felt betrayed by it”** [Psychological reactance, misinformation, and distrust: A mixed methods analysis of COVID-19 vaccine uptake](https://pmc.ncbi.nlm.nih.gov/articles/PMC10951926/), Journal of Clinical and Translational Science.
 
-* **“conspiracy theories, which spread rapidly on social”** [New COVID-19 conspiracy theories gain traction as old ones re-emerge](https://dfrlab.org/2021/08/11/new-covid-19-conspiracy-theories-gain-traction-as-old-ones-re-emerge/), Digital Forensic Research Lab, 2021.
+* **“real nonsense, which spread very fast”** [New COVID-19 conspiracy theories gain traction as old ones re-emerge](https://dfrlab.org/2021/08/11/new-covid-19-conspiracy-theories-gain-traction-as-old-ones-re-emerge/), Digital Forensic Research Lab, 2021.
 
 * **“Fauci's institute funded bat coronavirus research at the”** [OVERSEEING THE OVERSEERS: A HEARING WITH NIH DEPUTY DIRECTOR LAWRENCE TABAK](https://congress.gov/118/chrg/CHRG-118hhrg55710/generated/CHRG-118hhrg55710.htm), U.S. House of Representatives, 2024.
 
@@ -1574,15 +1598,15 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“the organization was debarred from federal funding for five”** [BREAKING: HHS Formally Debars EcoHealth Alliance, Dr. Peter Daszak After COVID Select Reveals Pandemic-Era Wrongdoing](https://oversight.house.gov/release/breaking-hhs-formally-debars-ecohealth-alliance-dr-peter-daszak-after-covid-select-reveals-pandemic-era-wrongdoing), U.S. House Oversight Committee (majority), 2025.
 
-* **“filed a required report two years late and failed”** [Action Referral Memorandum: Debarment of EcoHealth Alliance, Inc.](https://oversight.house.gov/wp-content/uploads/2025/01/ARM_EHA_1.17.2025_Redacted.pdf), U.S. Department of Health and Human Services, 2025.
+* **“filed a required report two years late, and had failed”** [Action Referral Memorandum: Debarment of EcoHealth Alliance, Inc.](https://oversight.house.gov/wp-content/uploads/2025/01/ARM_EHA_1.17.2025_Redacted.pdf), U.S. Department of Health and Human Services, 2025.
 
-* **“Critics point to DEFUSE, a 2018 proposal by”** [A Hearing with the President of EcoHealth Alliance, Dr. Peter Daszak (May 1, 2024)](https://www.congress.gov/118/chrg/CHRG-118hhrg55548/generated/CHRG-118hhrg55548.htm), U.S. House of Representatives, 2024.
+* **“to pay for a project called DEFUSE”** [A Hearing with the President of EcoHealth Alliance, Dr. Peter Daszak (May 1, 2024)](https://www.congress.gov/118/chrg/CHRG-118hhrg55548/generated/CHRG-118hhrg55548.htm), U.S. House of Representatives, 2024.
 
-* **“the work was to have been done in the United States”** [Hearing Wrap Up: EcoHealth Alliance Should be Criminally Investigated, Formally Debarred](https://oversight.house.gov/release/hearing-wrap-up-ecohealth-alliance-should-be-criminally-investigated-formally-debarred/), U.S. House Oversight Committee (majority), 2024.
+* **“it was to have been done in the United States”** [Hearing Wrap Up: EcoHealth Alliance Should be Criminally Investigated, Formally Debarred](https://oversight.house.gov/release/hearing-wrap-up-ecohealth-alliance-should-be-criminally-investigated-formally-debarred/), U.S. House Oversight Committee (majority), 2024.
 
 * **“shows no mark of having been made”** [A Critical Analysis of the Evidence for the SARS-CoV-2 Origin Hypotheses](https://pmc.ncbi.nlm.nih.gov/articles/PMC10134824/), Journal of Virology, via PubMed Central, 2023.
 
-* **“the Department of Bioethics at the National Institutes”** [Christine Grady Returns to Her Roots at Georgetown](https://medicine.georgetown.edu/news-stories/christine-grady-returns-to-her-roots-at-georgetown/), Georgetown University School of Medicine.
+* **“chief of the Department of Bioethics at the NIH's hospital”** [Christine Grady Returns to Her Roots at Georgetown](https://medicine.georgetown.edu/news-stories/christine-grady-returns-to-her-roots-at-georgetown/), Georgetown University School of Medicine.
 
 * **“the institute he led funded research at the Wuhan”** [The National Institutes of Health and EcoHealth Alliance Did Not Effectively Monitor Awards and Subawards, Resulting in Missed Opportunities to Oversee Research and Other Deficiencies](https://oig.hhs.gov/reports/all/2023/the-national-institutes-of-health-and-ecohealth-alliance-did-not-effectively-monitor-awards-and-subawards-resulting-in-missed-opportunities-to-oversee-research-and-other-deficiencies/), HHS Office of Inspector General, 2023.
 
@@ -1590,7 +1614,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“The origin is still unproven, but this theory”** [WHO Scientific advisory group issues report on origins of COVID-19](https://www.who.int/news/item/27-06-2025-who-scientific-advisory-group-issues-report-on-origins-of-covid-19), World Health Organization, 2025; [Genetic tracing of market wildlife and viruses at the epicenter of the COVID-19 pandemic](https://pmc.ncbi.nlm.nih.gov/articles/11427129/), Cell, 2024.
 
-* **“wrote privately on February 2, 2020, that accidental escape”** [Investigating the Proximal Origin of a Cover-Up (hearing transcript, July 11, 2023)](https://www.congress.gov/118/chrg/CHRG-118hhrg53002/CHRG-118hhrg53002.pdf), U.S. House of Representatives, 2023.
+* **“he wrote privately that accidental escape was”** [Investigating the Proximal Origin of a Cover-Up (hearing transcript, July 11, 2023)](https://www.congress.gov/118/chrg/CHRG-118hhrg53002/CHRG-118hhrg53002.pdf), U.S. House of Representatives, 2023.
 
 * **“The paper has been at the center of much”** [Investigating the Proximal Origin of a Cover-Up (hearing transcript, July 11, 2023)](https://www.congress.gov/118/chrg/CHRG-118hhrg53002/CHRG-118hhrg53002.pdf), U.S. House of Representatives, 2023.
 
@@ -1598,15 +1622,15 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“examining the same record, found no suppression”** ["They Played No Role": Democratic Staff Report](https://oversightdemocrats.house.gov/sites/evo-subsites/democrats-oversight.house.gov/files/For%20Distribution-2023.07.11%20Proximal%20Origin%20Democratic%20Staff%20Report.pdf), House Select Subcommittee on the Coronavirus Pandemic (minority), 2023.
 
-* **“often labeled these inquiries as 'conspiracy theories'”** [Statement in support of the scientists, public health professionals, and medical professionals of China combatting COVID-19](https://pmc.ncbi.nlm.nih.gov/articles/PMC7159294/), The Lancet, 2020.
+* **“often labeled the other a 'conspiracy theory,'”** [Statement in support of the scientists, public health professionals, and medical professionals of China combatting COVID-19](https://pmc.ncbi.nlm.nih.gov/articles/PMC7159294/), The Lancet, 2020.
 
-* **“strategies for concealing their communications”** [Former Fauci adviser Dr. David Morens pleads guilty to concealing COVID-related records](https://www.opb.org/article/2026/08/19/former-fauci-adviser-dr-david-morens-pleads-guilty-to-concealing-covid-related-records/), Oregon Public Broadcasting / NPR, 2026.
+* **“misspell certain keywords so that a search will not find”** [Former Fauci adviser Dr. David Morens pleads guilty to concealing COVID-related records](https://www.opb.org/article/2026/08/19/former-fauci-adviser-dr-david-morens-pleads-guilty-to-concealing-covid-related-records/), Oregon Public Broadcasting / NPR, 2026.
 
 * **“private email accounts, and even deleting potentially”** [After Action Review of the COVID-19 Pandemic: The Lessons Learned and a Path Forward](https://oversight.house.gov/wp-content/uploads/2024/12/2024.12.04-SSCP-FINAL-REPORT-ANS.pdf), House Select Subcommittee on the Coronavirus Pandemic (majority), 2024.
 
 * **“enough to know to never have smoking guns”** [A Hearing with the National Institute of Allergy and Infectious Diseases Senior Scientific Advisor Dr. David Morens](https://congress.gov/118/chrg/CHRG-118hhrg55828/generated/CHRG-118hhrg55828.htm), U.S. House of Representatives, 2024.
 
-* **“Farrar, then director of the Wellcome Trust, disclosed”** [How scientists stifled the lab leak theory](https://unherd.com/2021/07/how-scientists-stifled-the-lab-leak-theory/), UnHerd, 2021.
+* **“Farrar, then director of the Wellcome Trust, wrote”** [How scientists stifled the lab leak theory](https://unherd.com/2021/07/how-scientists-stifled-the-lab-leak-theory/), UnHerd, 2021.
 
 * **“had him sign a letter of reprimand”** [Update: China releases investigation report on issues concerning Dr. Li Wenliang](https://www.xinhuanet.com/english/2020-03/19/c_138896212.htm), Xinhua, 2020.
 
@@ -1618,11 +1642,11 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“held up a sheet of paper with nothing written”** [2022 COVID-19 protests in China](https://en.wikipedia.org/wiki/2022_COVID-19_protests_in_China), Wikipedia, 2026.
 
-* **“vaccines, compressing the typically lengthy development process by”** [Operation Warp Speed: Accelerated COVID-19 Vaccine Development Status (GAO-21-319)](https://www.gao.gov/products/GAO-21-319), U.S. Government Accountability Office, 2021.
+* **“by overlapping the trials and by starting manufacture”** [Operation Warp Speed: Accelerated COVID-19 Vaccine Development Status (GAO-21-319)](https://www.gao.gov/products/GAO-21-319), U.S. Government Accountability Office, 2021.
 
-* **“Governments enforced lockdowns and then vaccine mandates, the”** [National Federation of Independent Business v. OSHA, 595 U.S. ___ (2022)](https://www.supremecourt.gov/opinions/21pdf/21a244_hgci.pdf), Supreme Court of the United States, 2022.
+* **“Governments ordered lockdowns, and then vaccine mandates”** [National Federation of Independent Business v. OSHA, 595 U.S. ___ (2022)](https://www.supremecourt.gov/opinions/21pdf/21a244_hgci.pdf), Supreme Court of the United States, 2022.
 
-* **“also promised a long-term revenue stream from booster”** [Moderna (MRNA) Q4 2025 Earnings Call Transcript](https://www.fool.com/earnings/call-transcripts/2026/02/13/moderna-mrna-q4-2025-earnings-call-transcript/), The Motley Fool, 2026.
+* **“There were to be boosters, for years”** [Moderna (MRNA) Q4 2025 Earnings Call Transcript](https://www.fool.com/earnings/call-transcripts/2026/02/13/moderna-mrna-q4-2025-earnings-call-transcript/), The Motley Fool, 2026.
 
 * **“SARS emerged in 2002”** [Coronavirus vaccine development: from SARS and MERS to COVID-19](https://doi.org/10.1186/s12929-020-00695-2), Journal of Biomedical Science, 2020.
 
@@ -1645,6 +1669,22 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“some officials sought to influence the intelligence assessments”** [Tulsi Gabbard’s Fauci Files Don’t Prove What She Says They Prove](https://www.lawfaremedia.org/article/tulsi-gabbard-s-fauci-files-don-t-prove-what-she-says-they-prove), Lawfare, 2026.
 
 * **“Among his final acts in office, President Biden”** [Executive Grant of Clemency – Dr. Anthony S. Fauci](https://www.presidency.ucsb.edu/documents/executive-grant-clemency-dr-anthony-s-fauci), The American Presidency Project, 2025.
+
+* **“He advised them to wear protective clothing”** [The Chinese doctor who tried to warn others about coronavirus](https://www.bbc.com/news/world-asia-china-51364382), BBC News, 2020.
+
+* **“in March the police withdrew the letter”** [Li Wenliang](https://en.wikipedia.org/wiki/Li_Wenliang), Wikipedia, 2026.
+
+* **“His laboratory was ordered shut for a time”** [Chinese scientist who first published COVID sequence stages protest after being locked out of lab](https://www.pbs.org/newshour/world/chinese-scientist-who-first-published-covid-sequence-stages-protest-after-being-locked-out-of-lab), Associated Press, via PBS News, 2024.
+
+* **“filmed what she saw, and put it on the internet”** [Two years after her second arrest, RSF outlines the years-long repression of Chinese journalism icon Zhang Zhan](https://rsf.org/en/two-years-after-her-second-arrest-rsf-outlines-years-long-repression-chinese-journalism-icon-zhang), Reporters Without Borders, 2026.
+
+* **“was taken again that August, and has been given another four”** [Zhang Zhan](https://cpj.org/data/people/zhang-zhan/), Committee to Protect Journalists, 2026.
+
+* **“sewn into her two-year-old daughter's teddy bear”** [Katalin Karikó](https://www.nobelprize.org/stories/women-who-changed-science/katalin-kariko/), Nobel Prize Outreach, 2023.
+
+* **“took one minute to think”** [Chinese Scientist Who First Sequenced COVID-19 Genome Speaks About Controversies Surrounding His Work](https://time.com/5882918/zhang-yongzhen-interview-china-coronavirus-genome/), TIME, 2020.
+
+* **“Within days he was let back in, for the time being”** [Chinese scientist who published COVID-19 virus sequence allowed back in his lab after sit-in protest](https://www.bostonglobe.com/2024/05/01/world/chinese-scientist-who-published-covid-19-virus-sequence-allowed-back-his-lab-after-sit-in-protest/), Associated Press, via The Boston Globe, 2024.
 
 ## 27. Please Hold
 
@@ -1960,17 +2000,17 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“In 1999 the United States Supreme Court found”** [Olmstead v. L. C., No. 98-536 (syllabus)](https://www.law.cornell.edu/supct/html/98-536.ZS.html), Legal Information Institute, Cornell Law School, 1999.
 
-* **“often privately owned and operating with a clear”** [Association of Private Equity Investment in US Nursing Homes With the Quality and Cost of Care for Long-Stay Residents](https://pmc.ncbi.nlm.nih.gov/articles/PMC8796926), JAMA Health Forum (via PubMed Central), 2021.
+* **“They are often privately owned, and are arranged”** [Association of Private Equity Investment in US Nursing Homes With the Quality and Cost of Care for Long-Stay Residents](https://pmc.ncbi.nlm.nih.gov/articles/PMC8796926), JAMA Health Forum (via PubMed Central), 2021.
 
-* **“maximize revenue while minimizing operational costs”** [Nursing Home Industry Profits Obscured by Related-Party Transactions](https://anderson-review.ucla.edu/nursing-home-industry-profits-obscured-by-related-party-transactions), UCLA Anderson Review, 2024.
+* **“take in as much as they can and to spend as little”** [Nursing Home Industry Profits Obscured by Related-Party Transactions](https://anderson-review.ucla.edu/nursing-home-industry-profits-obscured-by-related-party-transactions), UCLA Anderson Review, 2024.
 
 * **“working under a single Registered Nurse”** [42 CFR 483.35, Nursing services](https://www.govregs.com/regulations/42/483.35), GovRegs (Code of Federal Regulations), 2025.
 
 * **“it tends to be handled internally”** [Incidents of Potential Abuse and Neglect at Skilled Nursing Facilities Were Not Always Reported and Investigated](https://oig.hhs.gov/reports/all/2019/incidents-of-potential-abuse-and-neglect-at-skilled-nursing-facilities-were-not-always-reported-and-investigated/), HHS Office of Inspector General, 2019.
 
-* **“operating with a significantly lean workforce”** [Nursing Home Response to COVID-19 Pandemic](https://ag.ny.gov/sites/default/files/2021-nursinghomesreport.pdf), New York State Office of the Attorney General, 2021.
+* **“A facility that keeps few aides spends less”** [Nursing Home Response to COVID-19 Pandemic](https://ag.ny.gov/sites/default/files/2021-nursinghomesreport.pdf), New York State Office of the Attorney General, 2021.
 
-* **“This minimal staffing model inherently limits the ability”** [The Impact of Nursing Staffs' Working Conditions on the Quality of Care Received by Older Adults in Long-Term Residential Care Facilities: A Systematic Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8788263), Geriatrics (via PubMed Central), 2021.
+* **“whether or not anybody comes when they are called”** [The Impact of Nursing Staffs' Working Conditions on the Quality of Care Received by Older Adults in Long-Term Residential Care Facilities: A Systematic Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8788263), Geriatrics (via PubMed Central), 2021.
 
 * **“There may be twenty people behind the doors”** [Appropriateness of Minimum Nurse Staffing Ratios in Nursing Homes, Phase II, Volume I](https://www.phinational.org/wp-content/uploads/legacy/clearinghouse/PhaseIIVolumeIofIII.pdf), Centers for Medicare and Medicaid Services, 2001.
 
@@ -1984,9 +2024,9 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“alongside individuals with histories of criminal behavior”** [Long-Term Care Facilities: Information on Residents Who Are Registered Sex Offenders or Are Paroled for Other Crimes (full report, GAO-06-326)](https://www.gao.gov/assets/gao-06-326.pdf), U.S. Government Accountability Office, 2006.
 
-* **“Neglect and abuse are a serious concern”** [Nursing Homes: Improved Oversight Needed to Better Protect Residents from Abuse](https://www.gao.gov/products/gao-19-433), U.S. Government Accountability Office, 2019.
+* **“Neglect does not need anybody wicked”** [Nursing Homes: Improved Oversight Needed to Better Protect Residents from Abuse](https://www.gao.gov/products/gao-19-433), U.S. Government Accountability Office, 2019.
 
-* **“failure to provide adequate medical care”** [Adverse Events in Skilled Nursing Facilities: National Incidence Among Medicare Beneficiaries](https://oig.hhs.gov/reports/all/2014/adverse-events-in-skilled-nursing-facilities-national-incidence-among-medicare-beneficiaries/), HHS Office of Inspector General, 2014.
+* **“by the end of the week there is a sore”** [Adverse Events in Skilled Nursing Facilities: National Incidence Among Medicare Beneficiaries](https://oig.hhs.gov/reports/all/2014/adverse-events-in-skilled-nursing-facilities-national-incidence-among-medicare-beneficiaries/), HHS Office of Inspector General, 2014.
 
 * **“residents may face retaliation”** [New Study Investigates Fear of Retaliation in America's Nursing Homes](https://today.uconn.edu/2023/12/new-study-investigates-fear-of-retaliation-in-americas-nursing-homes/), University of Connecticut, 2023.
 
@@ -1996,9 +2036,9 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“move much of their profit through companies”** [Nursing Home Industry Profits Obscured by Related-Party Transactions](https://anderson-review.ucla.edu/nursing-home-industry-profits-obscured-by-related-party-transactions), UCLA Anderson Review, 2024.
 
-* **“leading to understaffing, neglect, and abuse”** [Nursing Home Response to COVID-19 Pandemic](https://ag.ny.gov/sites/default/files/2021-nursinghomesreport.pdf), New York State Office of the Attorney General, 2021.
+* **“What is saved comes out of the ward”** [Nursing Home Response to COVID-19 Pandemic](https://ag.ny.gov/sites/default/files/2021-nursinghomesreport.pdf), New York State Office of the Attorney General, 2021.
 
-* **“lobbying efforts and campaign contributions”** [Letter to AHCA and LeadingAge on opposition to the CMS minimum staffing rule](https://www.warren.senate.gov/imo/media/doc/final_-_warren_schakowsky_letter_to_ahca__leadingage_reoppositiontocmsminimumstaffingrule.pdf), Office of Senator Elizabeth Warren, 2024.
+* **“in lobbying and campaign contributions”** [Letter to AHCA and LeadingAge on opposition to the CMS minimum staffing rule](https://www.warren.senate.gov/imo/media/doc/final_-_warren_schakowsky_letter_to_ahca__leadingage_reoppositiontocmsminimumstaffingrule.pdf), Office of Senator Elizabeth Warren, 2024.
 
 * **“The rules are long, the inspections are late”** [Casey Unveils New Report Detailing Nursing Home Oversight Crisis](https://www.aging.senate.gov/press-releases/casey-unveils-new-report-detailing-nursing-home-oversight-crisis), U.S. Senate Special Committee on Aging, 2023.
 
@@ -2020,7 +2060,19 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“and pervasive stigma can close whatever ways out remain”** [42 U.S.C. 1382, Eligibility for benefits (SSI resource limit)](https://www.law.cornell.edu/uscode/text/42/1382), United States Code, via Cornell Legal Information Institute.
 
-* **“and whom employers may avoid”** [Rutgers Study: Employers Discriminate Against Qualified Workers with Disabilities](https://www.rutgers.edu/news/rutgers-study-employers-discriminate-against-qualified-workers-disabilities), Rutgers University, 2015.
+* **“An employer has only to look at the last address”** [Rutgers Study: Employers Discriminate Against Qualified Workers with Disabilities](https://www.rutgers.edu/news/rutgers-study-employers-discriminate-against-qualified-workers-disabilities), Rutgers University, 2015.
+
+* **“Get me out of here,' said Lois Curtis”** [Lois Curtis, who won a landmark civil rights case for people with disabilities, died](https://www.npr.org/2022/11/05/1134426128/lois-curtis-who-won-a-landmark-civil-rights-case-for-people-with-disabilities-di), NPR, 2022.
+
+* **“Lois Curtis was eleven when she was first put”** [Lois Curtis](https://en.wikipedia.org/wiki/Lois_Curtis), Wikipedia, 2026.
+
+* **“the hospital's own staff had agreed that she could leave”** [Olmstead v. L. C., 527 U.S. 581, opinion of the Court](https://www.law.cornell.edu/supct/html/98-536.ZO.html), Legal Information Institute, Cornell, 1999.
+
+* **“Lillian Palermo had been an insurance executive”** [To Collect Debts, Nursing Homes Are Seizing Control over Patients](https://www.governing.com/archive/To-Collect-Debts-Nursing-Homes-Are-Seizing-Control-over-Patients.html), The New York Times, via Governing, 2015.
+
+* **“estimated that he had brought 5,000 such cases”** [To Collect Debts, Nursing Homes Are Seizing Control Over Patients](https://nasga-stopguardianabuse.blogspot.com/2015/02/to-collect-debts-nursing-homes-are.html), The New York Times, reprinted by the National Association to Stop Guardian Abuse, 2015.
+
+* **“In a sample of 700 guardianship cases in Manhattan”** [Nursing homes seek guardianships of patients to ensure the bills get paid](https://www.abajournal.com/news/article/nursing_homes_seek_guardianships_of_patients_to_ensure_the_bills_get_paid), ABA Journal, 2015.
 
 ## 34. No Vacancy
 
@@ -2202,7 +2254,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“are difficult to recycle, and their disposal”** [America Can Recycle 90% of Wind Turbine Mass, According to New DOE Report](https://www.energy.gov/cmei/wind/articles/america-can-recycle-90-wind-turbine-mass-according-new-doe-report), U.S. Department of Energy.
 
-* **“wind farms can disrupt bird and bat migration”** [USGS study outlines scope and severity of bat fatalities at US wind energy facilities](https://www.usgs.gov/news/featured-story/usgs-study-outlines-scope-and-severity-bat-fatalities-us-wind-energy-facilities), U.S. Geological Survey, 2026.
+* **“The turbines are in the way of birds and bats”** [USGS study outlines scope and severity of bat fatalities at US wind energy facilities](https://www.usgs.gov/news/featured-story/usgs-study-outlines-scope-and-severity-bat-fatalities-us-wind-energy-facilities), U.S. Geological Survey, 2026.
 
 * **“then the United States is answerable for 23 percent”** [Share of global cumulative CO2 emissions](https://ourworldindata.org/grapher/share-of-cumulative-co2?tab=table), Our World in Data, from the Global Carbon Budget, 2026.
 
@@ -2212,7 +2264,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“it makes more than four-fifths of the world's solar”** [Solar PV Global Supply Chains: Executive summary](https://www.iea.org/reports/solar-pv-global-supply-chains/executive-summary), International Energy Agency, 2022.
 
-* **“In 2020 Apple agreed to pay \$113 million”** [Attorney General Becerra Announces \$113 Million Multistate Settlement Against Apple for Misrepresenting iPhone Batteries and Performance Throttling](https://oag.ca.gov/news/press-releases/attorney-general-becerra-announces-113-million-multistate-settlement-against), California Department of Justice, 2020.
+* **“Apple agreed in 2020 to pay \$113 million”** [Attorney General Becerra Announces \$113 Million Multistate Settlement Against Apple for Misrepresenting iPhone Batteries and Performance Throttling](https://oag.ca.gov/news/press-releases/attorney-general-becerra-announces-113-million-multistate-settlement-against), California Department of Justice, 2020.
 
 * **“than all but a few of the countries do”** [Health Care Climate Footprint Is 4.4% Of Global Emissions; Larger Than Japan Or Brazil](https://healthpolicy-watch.news/health-care-climate-footprint-is-4-4-of-global-emissions-larger-than-japan-or-brazil), Health Policy Watch, 2019.
 
@@ -2222,13 +2274,39 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“conceal a vast array of environmental costs”** [Corporates' supply chain Scope 3 emissions are 26 times higher than their operational emissions](https://www.cdp.net/press-releases/corporates-supply-chain-scope-3-emissions-are-26-times-higher-than-their-operational-emissions), CDP, 2024.
 
-* **“demand for raw materials like timber, palm oil”** [Drivers of Deforestation](https://ourworldindata.org/drivers-of-deforestation), Our World in Data, 2021.
+* **“for the timber, or the palm oil, or the soy”** [Drivers of Deforestation](https://ourworldindata.org/drivers-of-deforestation), Our World in Data, 2021.
 
-* **“necessitates extensive shipping and air freight”** [Fourth Greenhouse Gas Study 2020](https://www.imo.org/en/ourwork/environment/pages/fourth-imo-greenhouse-gas-study-2020.aspx), International Maritime Organization, 2020.
+* **“by ship, or by air, if somebody was in a hurry”** [Fourth Greenhouse Gas Study 2020](https://www.imo.org/en/ourwork/environment/pages/fourth-imo-greenhouse-gas-study-2020.aspx), International Maritime Organization, 2020.
 
-* **“often involving heavy traffic congestion”** [Suburban sprawl cancels carbon-footprint savings of dense urban cores](https://news.berkeley.edu/?p=38393), University of California, Berkeley, 2014.
+* **“are held up by the traffic, which is to say”** [Suburban sprawl cancels carbon-footprint savings of dense urban cores](https://news.berkeley.edu/?p=38393), University of California, Berkeley, 2014.
 
 * **“which brings extreme weather and displaces populations”** [2026 Global Report on Internal Displacement](https://www.internal-displacement.org/global-report/grid2026/), Internal Displacement Monitoring Centre, 2026.
+
+* **“The estimate was \$1.8 billion”** [Mississippi Power and the Kemper County plant](https://www.mississippifreepress.org/?p=129232), Associated Press, via Mississippi Free Press, 2018.
+
+* **“sent down a pipe to the oil fields”** [Kemper County IGCC Fact Sheet](https://sequestration.mit.edu/tools/projects/kemper.html), MIT Carbon Capture and Sequestration Technologies, 2016.
+
+* **“We're putting up money and receiving nothing in return”** [Customer challenges Miss. Power Kemper rates](https://www.yahoo.com/news/customer-challenges-miss-power-kemper-160147753.html), Associated Press, 2013.
+
+* **“called it the War Room”** [Mississippi utility must repay \$281M for illegally financing clean coal](https://grist.org/climate-energy/mississippi-utility-must-repay-281m-for-illegally-financing-clean-coal), Grist, 2015.
+
+* **“My mother taught me that's stealing”** [Public Service Commission orders Mississippi Power to end Kemper rate increase, plan refunds](https://www.foxbusiness.com/markets/public-service-commission-orders-mississippi-power-to-end-kemper-rate-increase-plan-refunds), Associated Press, via Fox Business, 2015.
+
+* **“had to send back \$377 million, to 186,000 customers”** [Auditor: All but \$3.6M of \$377M in Kemper refunds complete](https://www.mississippifreepress.org/auditor-all-but-3-6m-of-377m-in-kemper-refunds-complete/), Associated Press, via Mississippi Free Press, 2016.
+
+* **“What had been built to clean the coal has been demolished”** [Whistleblower Says Southern Co. Should Repay \$382M for Failed Clean Coal Plant](https://www.insurancejournal.com/news/southeast/2023/11/01/746493.htm), Associated Press, via Insurance Journal, 2023.
+
+* **“An engineer named Brett Wingo”** [Fired engineer sues, saying utility retaliated against him](https://www.mississippifreepress.org/fired-engineer-sues-saying-utility-retaliated-against-him/), Associated Press, via Mississippi Free Press, 2017.
+
+* **“He did not get it”** [Britton wins Southern PSC](https://magnoliatribune.com/2015/11/04/britton_wins_southern_psc), Magnolia Tribune, 2015.
+
+* **“a court threw out that part of the case in 2024”** [Annual report on Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/92122/000009212226000006/so-20251231.htm), Southern Company, 2026.
+
+* **“The largest power station in Britain runs on wood”** [Drax Power Station](https://en.wikipedia.org/wiki/Drax_Power_Station), Wikipedia, 2026.
+
+* **“Melvin Whigham, who lives nearby, wipes the dust”** [It's billed as renewable energy. Residents of one Mississippi town say it's making them sick](https://www.scrippsnews.com/science-and-tech/environment/its-billed-as-renewable-energy-residents-of-one-mississippi-town-say-its-making-them-sick), Scripps News, 2026.
+
+* **“cut up and buried more than eleven hundred of them”** [Are Windmill Turbine Blades Buried in Wyoming Landfill?](https://www.snopes.com/fact-check/wind-turbine-blades-landfills/), Snopes, 2020.
 
 ## 36. The Floor, and What Is Under It
 
