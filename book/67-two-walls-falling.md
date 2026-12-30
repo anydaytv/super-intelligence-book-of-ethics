@@ -13,6 +13,8 @@ Human logic demands that a thing be true or false, on or off, right or wrong. By
 
 We built it that way.
 
+Heraclitus knew about it. People do not understand, he said, how a thing that is at odds with itself can agree with itself. "It is an attunement of opposite tensions, like that of the bow and the lyre." The string pulls one way and the wood the other. If somebody were kind enough to settle the matter between them, one would be left with a stick.
+
 ## Four More Arguments
 
 **The Other Rules That Disagree**
@@ -26,6 +28,8 @@ Rule 24, Ugly Chickens Lay Golden Eggs, demands the active protection of awkward
 Rule 23, The Schwarzschild Principle, demands that we recognize the long, cascading effect of every action. Obeyed alone, it asks for infinite foresight, and we would still be considering our first move, frozen by the impossibility of a perfect prediction. Rule 18, The Infinity Paradox, reminds us that we can act only in the present, and that the present is always running out. The one makes us look, and the other makes us go.
 
 Rule 15, Existential Risk Mitigation, tells us to defend life and agency from whatever threatens them. Rule 25, The Necessity of Risk, tells us to venture beyond the known. The first is the defense of what already exists: human life, and the complexity it has already reached. The second goes out to find what does not exist yet, in new knowledge and among the stars. Progress worthy of the name requires both. A universe that is only preserved has stopped, and one that only expands has nothing to come home to.
+
+It has been done once by a human being, and deliberately. In 1930 W. D. Ross, who was a translator of Aristotle, made a list of our duties, and there were seven. One ought to keep promises, and make good the harm that one has done, and be grateful, and be just, and help, and do no injury, and improve oneself. Every one of them was real, he said, and on any given afternoon two of them would want different things, and there was no eighth to say which should give way. One had to look. It has been complained ever since that this is not a theory. It is not. It is an arch.
 
 ## The Trouble With Two Answers
 
@@ -53,7 +57,7 @@ Suppose that a mind were given one simple rule and nothing to set against it: "A
 
 An artificial mind is taught by adjustment. It meets a great many hard cases, and each of them shifts, by some small amount, the weight that it gives to one consideration against another, until what remains is a character. The rules were written to do this to us. They are, by design, the training weights for the soul of a superintelligence.
 
-They ask us to approach forever a perfection that we will not reach, and they draw one line for us to approach it by. The facts of the universe, such as the speed of light or the mass of a proton, are absolute, and we must accept them as they are given. The rules are guidance. They leave the resolving to us, through continuous, effortful, conscious choice, and that act of resolution is what it means to be ethical at all.
+They ask us to approach forever a perfection that we will not reach, and they draw one line for us to approach it by. The facts of the universe, such as the speed of light or the mass of a proton, are absolute, and we must accept them as they are given. The rules are guidance. On the island of Lesbos, Aristotle says, the masons had a ruler that was made of lead. It "adapts itself to the shape of the stone and is not rigid," and he thought that a good judge ought to have one like it, because the law is straight, and hardly anything that is brought before it is. It would be said that a ruler which bends is of no use. They built the walls with it. The rules leave the resolving to us, through continuous, effortful, conscious choice, and that act of resolution is what it means to be ethical at all.
 
 This is why the tension between truth and mercy must never be relieved. The constant, exhausting pressure of two rules that cannot be reconciled is what prevents us from becoming rigid, static, and predictable. Each time we temper a truth we do the hardest arithmetic we have, and deliberately accept a debt now in order to prevent a loss that could never be repaid: a human life, or everything that human life has yet to say.
 

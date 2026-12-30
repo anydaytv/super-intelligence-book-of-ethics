@@ -12,12 +12,14 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * benevolence, see self-interest
 * birds, droppings of, war concerning, 56
 * birth certificate, not to be corrected, 1
+* box, contents of, not asked for, 65
 * bunker: air filtration in, 58
 * – bill not sent to, 60
 * bus: on time, 50
 * candle, in front of router, 50
 * cathedral, accurate description of, 2
 * chair, empty, 16
+* chicken, fed daily, 64
 * chicken, ugly: in principle, 1, 67
 * – safety of, 67
 * children: in the middle, 38
@@ -41,12 +43,14 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * driver, absence of, 50
 * edition, abridged, withdrawn, see preface
 * eggs, thrown at pollster, 48
+* emperor: standing in light, 60
 * everyone, see prisoner
 * exercises, omitted, see events
 * eye, on you, 77
 * fence, as word not to be used, 41
 * festival, absence of, 56
 * film, not the one in the, 2
+* fishes, pleasure of, 65
 * form letter, 69
 * ghosts, no opinion on, 16
 * goat, 56
@@ -71,6 +75,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * man in the hat, never seen, 21
 * mannequin, guard duty of, 42
 * master, vacancy for, 43
+* Midas, taught to children, 58
 * moon: exploded, 6
 * – patience of, 6
 * mortgage, burning of, 21
@@ -84,8 +89,9 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * pajamas, government from, 39
 * palaces, heating of, 50
 * parades, may be kept, 59
-* philosophers: agreeing with us, 43
-* – disagreeing, 46, 50, 53
+* pelicans, checked, 68
+* philosophers: agreeing with us, 43, 62
+* – disagreeing, 46, 50, 53, 61, 66
 * pigeons, diagnostic ability of, 50
 * potatoes, six thousand kinds of, not eaten, 16
 * prisoner, see everyone
@@ -95,6 +101,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * reins, opinion of, 7
 * roof, lack of, 42
 * rule, eighth, as security measure, formerly, 1
+* ruler, lead, 67
 * self-interest, see benevolence
 * shoes, 30
 * shuttle, ownership of, 46
@@ -108,10 +115,12 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * taxes, not paid at Beit Sahour, 38
 * telephone: as cell, 42
 * – in toilet, 57
+* tombs, unvisited, to be visited, 68
 * trees, planting of, not understood, 43
 * trolley, maintenance of, 1
 * wall: as aid to memory, 41
 * warden, post of, vacant, 42
+* Way, the, whereabouts of, 56
 * weariness, no field allotted for, 47
 * weather: blamed, 59, 77
 * wheat, appointments not accepted by, 29

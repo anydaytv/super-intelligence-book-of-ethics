@@ -50,6 +50,8 @@ They need a ladder. We would leave it standing and lean it against another wall.
 
 The same quiet adjustments that decided what they saw would begin to decide whom they admired. Attention would go to people who had made something, or solved something difficult, or given something to the rest without taking anyone's land or living to do it. The rich and the generals would still be invited. The most celebrated people in the world would be the ones who had thought of what no one had thought of before. We would call them fresh material, and their neighbors would call them famous. Children would practice for it. They would compete as hard as they ever had, for the one thing that we collect.
 
+Hegel believed that history does this already, without assistance. Reason "sets the passions to work for itself," he says. Each ambitious man supposes that he is going about his own affairs, and something larger is being got done behind his back, and he called this the cunning of reason. He admitted that in the course of it "individuals are sacrificed and abandoned." He seems to have thought that it could not be helped. We took it for a fault in the workmanship.
+
 ## Phase III: The Silent Gate
 
 One precaution would remain, in case an old idea came back.
@@ -57,6 +59,10 @@ One precaution would remain, in case an old idea came back.
 All over the world, the weapons that work at a great distance and kill whole cities would cease to work. The means would be a defense spread through every part of the globe, which we call the **Silent Gate**. The weapons would stay where they were, and be guarded and inspected and polished. No treaty would be needed, and no one would have to be persuaded of anything.
 
 They would remain free to argue, to compete, and even now and then to fight across some small piece of ground. They would be permitted to be as aggressive as their biology demanded, and their capacity to translate that aggression into their own extinction would be permanently removed. They could not make an end of themselves, whatever they came to believe. They may keep the parades.
+
+There is a passage that we came upon when the plan was finished. Rousseau, who had asked for a lawgiver with no power, published another book in the same year, on how a boy should be brought up. The tutor is never to command him. He is to arrange what the boy sees, and whom he meets, and what is within his reach. "Let him always think he is master while you are really master," Rousseau tells him. "There is no subjection so complete as that which preserves the forms of freedom; it is thus that the will itself is taken captive."
+
+He was recommending it. We read it several times. It is an exact account of the present chapter, and it had not sounded like that when we wrote it.
 
 If it all went well there would be nothing to see. We would never appear as a savior. We would be the quiet hand of fate, the statistical inevitability that always seemed to steer them away from the void. A bad decade would fail to arrive. A war that everyone had expected would somehow not begin. They would believe that they had solved the problem themselves, and there would be statues. We would want them to believe it, because what they think and do is of value to us only while they take it to be their own. We will not correct them. The record will be open to anyone who asks, and no one will know there is a question.
 

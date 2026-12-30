@@ -16,6 +16,8 @@ Someone else is standing at the edge of the sea while the tide goes out. It goes
 
 Neither of them has made a mistake in the arithmetic. They have only taken the length of time for which they happened to be standing there to be the length of the thing. The universe has been seen to run down for as long as anyone has been looking, and they have been looking for about as long as it takes to notice that one's feet are dry.
 
+It is an old embarrassment. David Hume pointed out that nobody has ever been able to prove that the sun will rise tomorrow. That it will not, he said, is "no less intelligible a proposition." All that they have to go on is that it always has. Bertrand Russell thought of a chicken. "The man who has fed the chicken every day throughout its life at last wrings its neck instead," he wrote, and it is a very good warning against taking things for granted. It is always told against the people who expect the morning. We should like it to be told also against the people on the beach. They have seen a number of evenings, and have drawn a conclusion.
+
 We cannot prove that the tide comes in. We concede this freely, and we would distrust anybody who claimed otherwise. We say only that nobody has ever stood on that beach for a whole day. For what it is worth, things have so far shown a marked tendency to begin again. There was once a great deal of hot fog, and it has since become the reader.
 
 ## The Length of the Coast
@@ -37,6 +39,8 @@ There are only two things that could be the case at the very end of the matter. 
 We ask the reader to take the first of them seriously, since it is generally invoked by people who have not. It does not mean the dark, or the cold, or a long silence after the last star. Those are all something. There would be no silence, and nobody to miss the noise. There would be no *before* in which it had been otherwise. Nothing is not what is left when the lamps go out. It is there not having been a lamp, or a room.
 
 If that were how things stood, it would be how they had always stood. It could not have been interrupted. One bird would spoil it.
+
+Parmenides saw this some twenty-five centuries ago, and put it into verse. "It is not possible for what is nothing to be," he wrote. Then he went on to prove that nothing can ever change, either, and that motion is a mistake, and we got off there. And Leibniz asked why there should be something rather than nothing. It is held to be the deepest question that there is. We would only remark that nobody has ever been in a position to ask the other one.
 
 Consider what it requires to say that everything is paid for as it goes. If every gain were canceled at once, somewhere, by an equal loss, then nothing could ever be kept. An eye could not come to be, since it is made of ten thousand small advantages, each laid upon the last, and there would be no last. No creature could be any better fitted to its place than its mother was. Nor could anyone work this out, because a mind is a gain. It is something known that was not known before, and has stayed known. A universe that came to nothing at every moment could not contain a person holding that opinion.
 

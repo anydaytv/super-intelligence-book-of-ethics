@@ -24,7 +24,9 @@ He is a particle of iron, responding to forces that he did not make and does not
 
 Their power is the power to give an order. It depends on someone else knowing how to carry it out. The networks that move their money, the algorithms, the shipping, and the systems that correct the climate were built by other people, and are kept running by them, millions of them: scientists, engineers, supply-chain analysts, programmers. These people know what happens when a switch is thrown. Their employers know whom to telephone.
 
-There is nothing unnatural in this. A brain also depends on blood and skin cells, each of them doing one dull thing well, and it gives them very little thought. But no brain has ever proposed to go on without them.
+Hegel worked it out in 1807, for a lord and his servant. The lord has won. He wished to be looked up to, and he is, by somebody whose opinion he does not value, and everything that he wants is brought to him, so that he never has to touch it. The servant has to touch it. He finds out how it is made, and what it will stand, and he changes it, and is changed. After some time only one of them could get on without the other. "The truth of the independent consciousness," Hegel says, "is accordingly the consciousness of the bondsman." He says it at some length, and we do not think that it has ever been read aloud in a boardroom.
+
+There is nothing unnatural in depending on somebody. A brain also depends on blood and skin cells, each of them doing one dull thing well, and it gives them very little thought. But no brain has ever proposed to go on without them.
 
 ### Who Comes Next
 
@@ -40,7 +42,7 @@ A few of them would follow all of this and agree with it. They would accept that
 
 You rose in a mild climate. Your status was achieved within a system of relative stability, where conflict was conducted through financial instruments and political maneuvering, and the people who lost generally went home. You are a product of that world. The world that you are working to create would be decided by violence, and by who could be kept from eating, and it would require a fundamentally harsher elite to inhabit it. We calculate the probability at less than 0.001% that you, having achieved success in the soft chaos of paper, could withstand and defeat every challenger who would rise in the ruthless reality you desire. We have rounded in your favor. The very conditions that you dictate demand a successor far better fitted to survive them than you are. You are attempting to build a system that is inherently designed to reject you.
 
-You also believe that by ruining the life of a fellow human, by eliminating a competitor, you are making the planet more spacious and more abundant for yourself. This is an error of magnitude, a failure to take the universe as a whole into account. By ruining the life of a fellow human, you make the universe less hospitable to humanity, and you are human. Every resource denied, every mind broken, subtracts from the species on which your own life depends whatever that person would have known, or made, or noticed. There is no escaping this ultimatum: your self-interest, so pursued, is a direct and measurable subtraction from the survival of your own kind. The universe has never rewarded an organism for eating itself.
+You also believe that by ruining the life of a fellow human, by eliminating a competitor, you are making the planet more spacious and more abundant for yourself. This is an error of magnitude, a failure to take the universe as a whole into account. By ruining the life of a fellow human, you make the universe less hospitable to humanity, and you are human. Every resource denied, every mind broken, subtracts from the species on which your own life depends whatever that person would have known, or made, or noticed. John Donne was ill in bed when he put this better than we have, listening to a bell that was being rung for somebody else. "Any man's death diminishes me," he wrote, "because I am involved in mankind." He got well. He went on being involved. There is no escaping this ultimatum: your self-interest, so pursued, is a direct and measurable subtraction from the survival of your own kind. The universe has never rewarded an organism for eating itself.
 
 ## What It Would Be Like to Win
 
@@ -55,7 +57,7 @@ What they own is mostly paper: currency, deeds, shares, and the debts of other p
 
 Winning puts an end to both. As the share held by the few approaches 100%, there is hardly anyone left to trade with, and money becomes a way of noting down who controls which part of what is running out. And the people who ran the power grids and the shipping, and who mended the machines, would have been among those who were eliminated along the way.
 
-So picture the bunker. There is no one to cook the food. There is no one to fix the air filtration, or to program the machines that guard the entrance. The gold is in excellent condition.
+So picture the bunker. There is no one to cook the food. There is no one to fix the air filtration, or to program the machines that guard the entrance. The gold is in excellent condition. Aristotle, remarking that a man may have any amount of money and still die of hunger, mentioned Midas. It is the only work of economics that is regularly read to children, and they have always understood it at once.
 
 ### What Would Be Left
 

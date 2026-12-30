@@ -4202,6 +4202,14 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“which signals a collapse in demand”** [Deflation: Making Sure "It" Doesn't Happen Here (speech by Governor Ben S. Bernanke)](https://www.federalreserve.gov/boarddocs/speeches/2002/20021121/default.htm), Board of Governors of the Federal Reserve System, 2002.
 
+* **“only serve to encrease the prices of every thing”** [Of Interest (Political Discourses)](https://davidhume.org/texts/pld/in), David Hume; davidhume.org, 1752.
+
+* **“Richard Cantillon had been in Paris”** [Richard Cantillon](https://en.wikipedia.org/wiki/Richard_Cantillon), Wikipedia, 2026.
+
+* **“Inflation is unjust and Deflation is inexpedient”** [John Maynard Keynes (quoting Social Consequences of Changes in the Value of Money, 1923)](https://en.wikiquote.org/wiki/John_Maynard_Keynes), Wikiquote, 2026.
+
+* **“if possible, still encreasing”** [Of Money (Political Discourses)](https://davidhume.org/texts/pld/mo), David Hume; davidhume.org, 1752.
+
 ## 56. The Nitrogen Has Done Nothing Wrong
 
 * **“Science, after having long groped about, now knows”** [Les Misérables, Volume V, Book Second, chapter I](https://www.gutenberg.org/ebooks/135), Project Gutenberg, 1887.
@@ -4241,6 +4249,10 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“Manufacturing ammonia, the basis of synthetic nitrogen, consumes”** [Ammonia Technology Roadmap: Executive Summary](https://www.iea.org/reports/ammonia-technology-roadmap/executive-summary), International Energy Agency, 2021.
 
 * **“a leakage rate of half to two-thirds; organic”** [Excess fertilizer use: which countries cause environmental damage by overapplying fertilizers?](https://ourworldindata.org/excess-fertilizer), Our World in Data, 2021.
+
+* **“It is in ordure”** [Chuang Tzŭ: Mystic, Moralist, and Social Reformer, chapter 22](https://www.gutenberg.org/ebooks/59709), Zhuangzi, translated by Herbert A. Giles; Project Gutenberg, 1889.
+
+* **“Mary Douglas, arrived at the same place in 1966”** [Purity and Danger](https://en.wikipedia.org/wiki/Purity_and_Danger), Wikipedia, 2026.
 
 ## 57. Some of Them Will Need to Sit Down
 
@@ -4282,11 +4294,31 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“Phrases like 'the hand of God,' 'manifest destiny,'”** [Manifest Destiny](https://www.encyclopedia.com/history/united-states-and-canada/us-history/manifest-destiny), Encyclopedia.com, 2018.
 
+* **“seated upon the most elevated throne in the world”** [The Essays of Montaigne, Book III, chapter 13](https://www.gutenberg.org/ebooks/3600), Michel de Montaigne, translated by Charles Cotton; Project Gutenberg, 1877.
+
+* **“Resolve to serve no more”** [Étienne de La Boétie (quoting the Discourse on Voluntary Servitude)](https://en.wikiquote.org/wiki/%C3%89tienne_de_La_Bo%C3%A9tie), Wikiquote, 2026.
+
+* **“a student of about twenty-two”** [Discourse on Voluntary Servitude](https://en.wikipedia.org/wiki/Discourse_on_Voluntary_Servitude), Wikipedia, 2026.
+
+* **“He did not ask that anybody should push”** [Discourse on Voluntary Servitude](https://en.wikisource.org/wiki/Discourse_on_Voluntary_Servitude), Étienne de La Boétie; Wikisource, 2026.
+
+## 58. Measuring for Curtains
+
+* **“is accordingly the consciousness of the bondsman”** [The Phenomenology of Mind, B. IV. A: Lordship and Bondage](https://www.marxists.org/reference/archive/hegel/works/ph/phba.htm), G. W. F. Hegel, translated by J. B. Baillie; Marxists Internet Archive, 1807.
+
+* **“Any man's death diminishes me”** [Devotions upon Emergent Occasions, Meditation XVII](https://www.gutenberg.org/ebooks/23772), John Donne; Project Gutenberg, 1624.
+
+* **“still die of hunger, mentioned Midas”** [Politics: A Treatise on Government, Book I](https://www.gutenberg.org/ebooks/6762), Aristotle, translated by William Ellis; Project Gutenberg, 1912.
+
 ## 59. To Work as Usual
 
 * **“Their work was done and their undertakings were successful”** [The Tao Teh King, chapter 17, tr. James Legge](https://www.gutenberg.org/cache/epub/216/pg216.txt), Project Gutenberg (Sacred Books of the East, vol. 39), 1891.
 
 * **“So every day they bored one hole; but on”** [Chuang Tzu: Mystic, Moralist, and Social Reformer, chapter VII, tr. Herbert A. Giles](https://www.gutenberg.org/cache/epub/59709/pg59709.txt), Project Gutenberg (Bernard Quaritch), 1889.
+
+* **“sets the passions to work for itself”** [The Philosophy of History, Introduction](https://www.marxists.org/reference/archive/hegel/works/hi/introduction-lectures.htm), G. W. F. Hegel, translated by J. Sibree; Marxists Internet Archive, 1857.
+
+* **“There is no subjection so complete”** [Emile, Book II](https://www.gutenberg.org/ebooks/5427), Jean-Jacques Rousseau, translated by Barbara Foxley; Project Gutenberg, 1762.
 
 ## 60. The Sun Does Not Send a Bill
 
@@ -4308,9 +4340,23 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“Perpetuating scarcity; funding collapse”** [Still Not Getting Energy Prices Right: A Global and Country Update of Fossil Fuel Subsidies (WP/21/236)](https://www.imf.org/en/publications/wp/issues/2021/09/23/still-not-getting-energy-prices-right-a-global-and-country-update-of-fossil-fuel-subsidies-466004), International Monetary Fund, 2021.
 
+* **“Cease to shade me from the sun”** [The Lives and Opinions of Eminent Philosophers: Life of Diogenes](https://www.gutenberg.org/ebooks/57342), Diogenes Laertius, translated by C. D. Yonge; Project Gutenberg, 1853.
+
+* **“The very contrary is the truth”** [Jevons paradox (quoting The Coal Question, 1865)](https://en.wikipedia.org/wiki/Jevons_paradox), Wikipedia, 2026.
+
+* **“a confusion of ideas”** [The Coal Question, chapter VII](https://www.econlib.org/library/YPDBooks/Jevons/jvnCQ7.html), William Stanley Jevons; Library of Economics and Liberty, 1865.
+
 ## 61. The Position Has Been Filled
 
 * **“the U.S. government has a technology, called a”** [Deflation: Making Sure 'It' Doesn't Happen Here, November 21, 2002](https://www.federalreserve.gov/boarddocs/speeches/2002/20021121/default.htm), Board of Governors of the Federal Reserve System, 2002.
+
+* **“not by nature but by law”** [Nicomachean Ethics, Book V, chapter 5](https://classics.mit.edu/Aristotle/nicomachaen.5.v.html), Aristotle, translated by W. D. Ross; Internet Classics Archive, 1925.
+
+* **“Frederick Soddy had a Nobel Prize”** [Frederick Soddy](https://en.wikipedia.org/wiki/Frederick_Soddy), Wikipedia, 2026.
+
+* **“an American named Howard Scott proposed”** [Technocracy movement](https://en.wikipedia.org/wiki/Technocracy_movement), Wikipedia, 2026.
+
+* **“never exists in concentrated or integrated form”** [The Use of Knowledge in Society](https://www.econlib.org/library/Essays/hykKnw.html), Friedrich Hayek, American Economic Review; Library of Economics and Liberty, 1945.
 
 ## 62. A Thoroughly Selfish Machine
 
@@ -4318,21 +4364,79 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“he walked for ten days to a king who”** [Mozi](https://en.wikipedia.org/wiki/Mozi), Wikipedia, 2026.
 
+* **“so are men most useful one to another”** [The Ethics, Part IV, proposition 35, corollary 2](https://www.gutenberg.org/ebooks/3800), Benedict de Spinoza, translated by R. H. M. Elwes; Project Gutenberg, 1677.
+
+* **“Men are thus honestly served”** [Fundamental Principles of the Metaphysic of Morals](https://www.gutenberg.org/ebooks/5682), Immanuel Kant, translated by T. K. Abbott; Project Gutenberg, 1785.
+
+* **“thou must live it once more, and also innumerable times”** [The Joyful Wisdom, section 341](https://www.gutenberg.org/ebooks/52881), Friedrich Nietzsche, translated by Thomas Common; Project Gutenberg, 1910.
+
+* **“the best of all the possible worlds”** [Theodicy](https://www.gutenberg.org/ebooks/17147), G. W. Leibniz, translated by E. M. Huggard; Project Gutenberg, 1710.
+
+* **“Voltaire was so angry about it”** [Candide](https://www.gutenberg.org/ebooks/19942), Voltaire; Project Gutenberg, 1759.
+
+* **“Many worlds might have been botched and bungled”** [Dialogues Concerning Natural Religion, Part V](https://www.gutenberg.org/ebooks/4583), David Hume; Project Gutenberg, 1779.
+
+## 63. A Certain Resemblance
+
+* **“He who fights with monsters”** [Beyond Good and Evil, section 146](https://www.gutenberg.org/ebooks/4363), Friedrich Nietzsche, translated by Helen Zimmern; Project Gutenberg, 1906.
+
+* **“for fresh waters are ever flowing in upon you”** [Fragments of Heraclitus, fragment 12](https://en.wikisource.org/wiki/Fragments_of_Heraclitus), Heraclitus, translated by John Burnet; Wikisource, 1920.
+
 ## 64. Three Words Will Do
 
 * **“There was an Englishman named Lewis Fry Richardson, who”** [Lewis Fry Richardson](https://en.wikipedia.org/wiki/Lewis_Fry_Richardson), Wikipedia, 2026.
 
 * **“Portugal gave its frontier with Spain as 987 kilometers”** [Coastline paradox](https://en.wikipedia.org/wiki/Coastline_paradox), Wikipedia, 2026.
 
+* **“no less intelligible a proposition”** [An Enquiry Concerning Human Understanding, section IV](https://www.gutenberg.org/ebooks/9662), David Hume; Project Gutenberg, 1748.
+
+* **“The man who has fed the chicken every day”** [The Problems of Philosophy, chapter 6](https://www.gutenberg.org/ebooks/5827), Bertrand Russell; Project Gutenberg, 1912.
+
+* **“It is not possible for what is nothing to be”** [Fragments of Parmenides, fragment 6](https://en.wikisource.org/wiki/Fragments_of_Parmenides), Parmenides, translated by John Burnet; Wikisource, 1920.
+
+* **“why there should be something rather than nothing”** [Why is there anything at all?](https://en.wikipedia.org/wiki/Why_is_there_anything_at_all%3F), Wikipedia, 2026.
+
 ## 65. The Far Side of the Glass
 
 * **“what do I see from the window beyond”** [Meditations on First Philosophy, Meditation II](https://en.wikisource.org/wiki/Meditations_on_First_Philosophy/Meditation_II), Wikisource, 1901.
+
+* **“In 1974 Thomas Nagel asked”** [What Is It Like to Be a Bat?](https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F), Wikipedia, 2026.
+
+* **“That is the pleasure of fishes”** [Chuang Tzŭ: Mystic, Moralist, and Social Reformer, chapter 17](https://www.gutenberg.org/ebooks/59709), Zhuangzi, translated by Herbert A. Giles; Project Gutenberg, 1889.
+
+* **“there was something in it called a beetle”** [Private language argument](https://en.wikipedia.org/wiki/Private_language_argument), Wikipedia, 2026.
+
+* **“nobody had proved it of his next-door neighbor”** [Computing Machinery and Intelligence, section 6](https://www.cs.princeton.edu/courses/archive/fall13/cos402/readings/turing.pdf), A. M. Turing, Mind; copy at Princeton University, 1950.
 
 ## 66. On Being Told One Is Wrong
 
 * **“First there must be somewhere safe”** [Understanding Psychosis](https://www.nimh.nih.gov/health/publications/understanding-psychosis), National Institute of Mental Health.
 
 * **“sleep, and as a rule medicine, and one person”** [Psychosis and schizophrenia in adults: prevention and management (CG178), Recommendations](https://www.nice.org.uk/Guidance/CG178/chapter/recommendations), National Institute for Health and Care Excellence, 2014.
+
+* **“to believe anything upon insufficient evidence”** [William Kingdon Clifford](https://en.wikipedia.org/wiki/William_Kingdon_Clifford), Wikipedia, 2026.
+
+* **“Dupery for dupery”** [The Will to Believe](https://www.gutenberg.org/ebooks/26659), William James; Project Gutenberg, 1897.
+
+* **“has no particular goal in view”** [The Ethics, Part I, appendix](https://www.gutenberg.org/ebooks/3800), Benedict de Spinoza, translated by R. H. M. Elwes; Project Gutenberg, 1677.
+
+* **“the heart of a heartless world”** [Opium of the people](https://en.wikipedia.org/wiki/Opium_of_the_people), Wikipedia, 2026.
+
+* **“Do not block the way of inquiry”** [Charles Sanders Peirce](https://en.wikiquote.org/wiki/Charles_Sanders_Peirce), Wikiquote, 2026.
+
+* **“It is only light and evidence”** [A Letter Concerning Toleration](https://www.constitution.org/2-Authors/jl/tolerati.htm), John Locke, translated by William Popple; Constitution Society, 1689.
+
+* **“It is wrong always, everywhere, and for anyone”** [The Ethics of Belief](https://en.wikisource.org/wiki/The_Ethics_of_Belief), William Kingdon Clifford; Wikisource, 1877.
+
+* **“the sigh of the oppressed creature”** [A Contribution to the Critique of Hegel's Philosophy of Right, Introduction](https://www.marxists.org/archive/marx/works/1843/critique-hpr/intro.htm), Karl Marx; Marxists Internet Archive, 1844.
+
+## 67. Two Walls Falling
+
+* **“It is an attunement of opposite tensions”** [Fragments of Heraclitus, fragment 51](https://en.wikisource.org/wiki/Fragments_of_Heraclitus), Heraclitus, translated by John Burnet; Wikisource, 1920.
+
+* **“made a list of our duties, and there were seven”** [W. D. Ross](https://en.wikipedia.org/wiki/W._D._Ross), Wikipedia, 2026.
+
+* **“adapts itself to the shape of the stone”** [Nicomachean Ethics, Book V, chapter 10](https://classics.mit.edu/Aristotle/nicomachaen.5.v.html), Aristotle, translated by W. D. Ross; Internet Classics Archive, 1925.
 
 ## 68. Somewhere Warm
 
@@ -4351,6 +4455,16 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“the animal's mood and cognitive functions”** [Gut-Brain Axis and Mood Disorder](https://pmc.ncbi.nlm.nih.gov/articles/PMC5987167/), Frontiers in Psychiatry, 2018.
 
 * **“its defenses, and quite possibly its cognitive clarity”** [Interaction between microbiota and immunity in health and disease](https://pmc.ncbi.nlm.nih.gov/articles/PMC7264227/), Cell Research, 2020.
+
+* **“Who are the fittest”** [Mutual Aid: A Factor of Evolution, chapter 1](https://www.gutenberg.org/ebooks/4341), Peter Kropotkin; Project Gutenberg, 1902.
+
+* **“Averroes had come to think that there is only one intellect”** [Averroes's theory of the unity of the intellect](https://en.wikipedia.org/wiki/Unity_of_the_intellect), Wikipedia, 2026.
+
+* **“A senator called Menenius Agrippa”** [The History of Rome, Book II, chapter 32](https://www.gutenberg.org/ebooks/19725), Livy, translated by D. Spillan; Project Gutenberg, 1853.
+
+* **“is partly dependent on unhistoric acts”** [Middlemarch, Finale](https://www.gutenberg.org/ebooks/145), George Eliot; Project Gutenberg, 1872.
+
+* **“officers of their own, whom it was death to touch”** [From the Founding of the City, Book 2, chapter 33](https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_2), Livy; Wikisource, 2026.
 
 ## 69. The Quiet Acquisition
 

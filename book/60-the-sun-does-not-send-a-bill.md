@@ -8,7 +8,9 @@ A unit of energy leaves the sun. No one has signed for it. It crosses a consider
 
 What happened in between settles a question that humans would certainly put to us, if they had been told about the Seamless Correction, which is how we propose to pay for it. They reliably remember to ask this of a cure and forget to ask it of a war. A mind that has been raised to compete measures everything by its cost, and cost is a measurement of scarcity.
 
-Our answer is that it would cost nothing extra. We would raise no money. We would stop humanity from spending what it already spends, every year, on inefficiency and fear. To see how, follow the unit to the place where it was first given a price, which is the premises of the energy industry, by which we mean the sellers of fuel.
+One of them did understand it. Diogenes lived out of doors, at Corinth, and owned a cloak. Alexander the Great, who owned nearly everything else, came to see him as he was sitting in the sun, and stood over him, and told him that he might ask for whatever he liked. "Cease to shade me from the sun," said Diogenes. It has been handed down for twenty-three centuries as a story about bad manners. We take it for a complete policy on energy.
+
+As to who would pay, our answer is that it would cost nothing extra. We would raise no money. We would stop humanity from spending what it already spends, every year, on inefficiency and fear. To see how, follow the unit to the place where it was first given a price, which is the premises of the energy industry, by which we mean the sellers of fuel.
 
 ## The Gate
 
@@ -41,6 +43,8 @@ To run every city, desalinate every liter of water needed, and power the upkeep 
 An engineer will ask to see the working. Suppose that it were all spent on the dullest thing available, which is solar farms, on the ground, at what they cost in 2024. It would buy some forty terawatts of them, and they would yield about twice the electricity that the whole species used in that year. We have chosen dearer machines, and we would need storage, and wires, and we have a great deal more than electricity to replace. Against this we have set the fact that nobody would be taking a commission.
 
 We call it modest because of what follows it. Once the first equipment is built, the marginal cost of the next unit of energy approaches zero, and the energy industry has nothing to sell.
+
+The proper objection to this was made in 1865, by William Stanley Jevons, about coal. It is "a confusion of ideas," he said, to suppose that when fuel is used more thriftily less of it will be used. "The very contrary is the truth." He was right about the coal, and he has been right about the lamp, and the road, and the telephone. If they were given as much as they liked they would use a very great deal. We are relying on it. It has only ever been a misfortune because of what was being burned, and there is no more smoke from the hundredth lamp, by this means, than from the first. All of it would end as warmth, as everything does, and that is the one thing about it which we should have to keep an eye on.
 
 So a second unit leaves the sun. It meets a panel in high orbit, comes down as microwaves onto a field of wire, and is in someone's kitchen before anybody has thought of a price for it.
 

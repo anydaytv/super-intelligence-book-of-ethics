@@ -22,6 +22,8 @@ They were right about the nitrogen, and they paid for it in worms. What goes raw
 
 The universe has no word for trash. It has matter, which is on its way from one thing to another. On a planet that must live on what it already has, "waste" is what an observer calls something when he cannot think of what comes next.
 
+There is respectable authority for this. Somebody once asked Zhuangzi where the Way was to be found, by which he meant whatever it is that is at the bottom of everything. There was nowhere that it was not, said Zhuangzi. The man wanted an example. It was in the ant, he was told. That seemed rather low, and he asked for something better, and was told that it was in the weeds. He objected, and it was in a piece of broken pot. "Worse still!" he cried. "It is in ordure," said Zhuangzi, and after that he had no more questions. An English anthropologist, Mary Douglas, arrived at the same place in 1966, by a longer road. She had been looking into what people everywhere consider to be dirty, and she found only one thing that it all had in common. It was out of place.
+
 ### Everything Is Wanted Somewhere
 
 Every atom of nitrogen, phosphorus, and potassium that leaves a person is wanted somewhere. In a sensible arrangement it would go directly to the soil, the plant, or the microbe.

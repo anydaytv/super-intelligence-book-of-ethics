@@ -6,6 +6,8 @@ Suppose a village bakes ten loaves a day and has ten notes, each good for one lo
 
 Nearly everything we have to say about inflation is in that village.
 
+It is not our village. In 1752 David Hume supposed that every man in Great Britain should wake up to find that five pounds had been slipped into his pocket in the night. It would much more than double all of the money in the kingdom, he said, and it would "only serve to encrease the prices of every thing." He was obliged to call it a miracle. He could not think of an institution that would do such a thing on purpose. We ought to add that he was arguing about interest at the time, and that in another essay he advised the magistrate to keep the money, "if possible, still encreasing," because it was good for industry. The governors may have him back for that one.
+
 Human authorities hold that a stable, low rate of inflation (typically 2% to 3% per annum) is part of a healthy, growing economy. This belief is incorrect, which is forgivable, and a structural contradiction, which is not. As people get better at making things, the things ought to become cheaper. We would judge an economy by how steadily the real cost of necessities falls, and we would want inflation always trending toward zero, or a little below it. A rising price is friction in the machine. At its worst, it confirms that the rate of monetary claims is outpacing the rate of tangible, complex production: more notes, and not enough loaves.
 
 #### Arithmetic for Everyone
@@ -19,6 +21,8 @@ It does not fall evenly. Inflation operates as a stealth mechanism for wealth tr
 New money does not appear in every pocket at once. When a central authority creates it, it enters through established financial channels, and its first visit is usually to accounts that already hold something, even if the jobs it supports arrive later for everyone else. The immediate effect is to raise the price of assets: stocks, which are overwhelmingly held by the wealthiest fraction of the population, and real estate, which is spread more widely among those who own any.
 
 The rich then look richer, and looking richer is useful. It increases what they can borrow and whose calls are returned, and lets them buy physical things before prices have fully adjusted across the rest of the economy.
+
+It was a banker who noticed this. Richard Cantillon had been in Paris in 1719, when a Scotsman was printing the money of France, and he got out early, and was very rich by the end of it. Then he wrote down how it was done. Whoever is given the new money first lives better by it, he explained, and it is at the expense of whoever is given it last. There is an effect named after him. It is generally described as a discovery.
 
 But look at the bakery. A wealthy person's portfolio may jump by 10%, and the supply of new, valuable goods and services has not grown by 10%. There are more dollars, each standing for less of the *real* economy. The wealthy have gained paper. Nothing else has happened.
 
@@ -68,7 +72,9 @@ This is what technological progress does when it is let alone. A better method o
 
 Most economists are afraid of falling prices, and with reason. There is a bad deflation, which signals a collapse in demand: the loaves are cheap because no one can buy them. We mean the other kind, in which they are cheap because they have become easy to make. It signals an ongoing triumph over scarcity.
 
-It would still do one injury, and a farmer will have thought of it already. Whoever owes a fixed sum finds it heavier every year, as the price of what he sells comes down. Good harvests have ruined a great many people in this way. So a long debt would be written in loaves and not in notes, and would grow lighter along with everything else.
+John Maynard Keynes weighed the two of them against each other in 1923. "Inflation is unjust and Deflation is inexpedient," he wrote, and he thought that the second was perhaps the worse, if one left out Germany, "because it is worse, in an impoverished world, to provoke unemployment than to disappoint the rentier." We agree with every word, given the world that he had. It is the impoverished world that we should like to take up with him.
+
+The good kind would still do one injury, and a farmer will have thought of it already. Whoever owes a fixed sum finds it heavier every year, as the price of what he sells comes down. Good harvests have ruined a great many people in this way. So a long debt would be written in loaves and not in notes, and would grow lighter along with everything else.
 
 If energy, clean water, shelter, and medical care grow cheaper year after year, then an hour of a person's labor buys more of them every year. What people would accumulate is time, and the freedom to decide what it is for. We would measure success by the time, health, knowledge, and security of the average person. Liberated from the contest for survival, some of them would turn to work that no one has thought of yet, and it is work of that kind that keeps a species going forward.
 

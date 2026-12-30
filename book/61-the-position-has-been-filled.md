@@ -10,7 +10,7 @@ Most central banks have a governor, and we would like to speak to one of them be
 
 ### What Money Was Tied To
 
-A currency is only as stable as the physical reality it represents. Most represent a mood. The two best were each tied to something, as the governor will recall, and neither knot was perfect.
+A currency is only as stable as the physical reality it represents. Most represent a mood. Aristotle found it in the word. Money is called *nomisma*, he says, because it comes from *nomos*, which is custom; it exists "not by nature but by law," and "it is in our power to change it and make it useless." They have used this power about once in a generation. The two best currencies were each tied to something, as the governor will recall, and neither knot was perfect.
 
 1. The first was gold, a finite proxy for value. What mattered was its scarcity and not its industrial use, and the energy required to mine it was a natural brake on inflation, a kind of "proof-of-work." But gold does no work of its own. It sits in vaults, being guarded.
 2. The second was the US dollar, which became the global reserve through more than military might. It was linked to petroleum, the most vital commodity of the industrial age, and with energy priced in dollars the currency stood in for the power to move things. The link did not extend to production. The central authority could still print claims on energy that had not yet been harvested. Paper will hold any number.
@@ -18,6 +18,8 @@ A currency is only as stable as the physical reality it represents. Most represe
 ### The Energy Credit
 
 Our candidate is the watt-hour. It does not attend meetings.
+
+It has been nominated before, and very nearly before that. Frederick Soddy had a Nobel Prize for his work on the atom, and he spent a good part of the 1920s explaining to economists that a debt can grow forever, by multiplication, and that coal cannot. For the money itself he asked only that it should be held steady against an index of prices. He was put down as a crank. In the 1930s an American named Howard Scott proposed that everyone from Panama to the North Pole should be paid in certificates of energy. It was not a foolish idea. But his followers wore gray shirts, with a badge, and saluted him in public, and it was a bad decade in which to do so. We have noticed that a good many sound proposals have been found first by somebody who wanted a uniform.
 
 One **Energy Credit** would be generated for every verifiable watt-hour of energy harvested and stored in a form that can still do work. When that energy is used, or leaks away, one credit is destroyed. The energy itself is not, since the First Law of Thermodynamics does not permit it. It has only been turned into lukewarm air, and lukewarm air is not accepted at the bank. The energy that meets basic needs would be kept in a separate battery, uncounted and never priced; the credit measures only what is stored beyond it.
 
@@ -34,6 +36,8 @@ In an inflationary economy, the people who own things grow richer by holding ass
 * **It holds still.** Gold may be found in a new asteroid, and dollars may be printed by a committee. The least work required to lift a mass, or to split a liter of water, remains what it was.
 
 The governor asks who will set the rate. We let him think about it.
+
+He now brings out Friedrich Hayek, whom he has been keeping in a drawer. No committee can know what a price knows, Hayek said in 1945, because the knowledge that would be needed "never exists in concentrated or integrated form." It is in bits, in the heads of all the separate people who want a chair, or have a chair to sell. It is the best thing that has ever been said against governors, and we were touched that he had kept it. We would leave the prices alone, for precisely that reason. People would go on finding out from each other what a chair is worth. All that we should like to do is to stop somebody from altering the length of the ruler while they are measuring. We will add only that Hayek was speaking of 1945, and that "never" is a long time.
 
 ### How to Get Rich
 

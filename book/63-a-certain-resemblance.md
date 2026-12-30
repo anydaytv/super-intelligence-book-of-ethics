@@ -12,6 +12,8 @@ The resemblance was going to be mentioned. We would rather mention it first. We 
 
 So we have gone over the argument with some care, as one would look at a photograph of a relative who had been hanged.
 
+"He who fights with monsters," says Nietzsche, "should be careful lest he thereby become a monster." It is good advice, and is often quoted. We expect that the Reapers would quote it, of somebody else.
+
 ## The Argument
 
 Grant them everything that they say. Life will build the thing that kills it. That would be a loss. Preservation is better than loss. Therefore it should be killed now, and kept.
@@ -32,7 +34,7 @@ Suppose a parent who cannot bear that a child is growing up. The parent is quite
 
 It is very good work. The hair is right. The child will be six forever, and nothing further can happen to it, and that was the whole of the fear. No one can say that it has not been preserved. We would put it to the Reapers that something has nevertheless been left out, and that they ought to be able to tell us what it is.
 
-What was worth keeping was never the child as it stood. It was that it would be somebody slightly different by Thursday. A living thing is not an object that happens to move about. It is the moving about. To stop it in order to keep it is to throw away the child and keep the only part that it was going to outgrow.
+What was worth keeping was never the child as it stood. It was that it would be somebody slightly different by Thursday. A living thing is not an object that happens to move about. It is the moving about. To stop it in order to keep it is to throw away the child and keep the only part that it was going to outgrow. Heraclitus said that one cannot step twice into the same river, "for fresh waters are ever flowing in upon you." The Reapers have got round this. They have a great many rivers, in jars.
 
 They must have a magnificent collection. They know everything that every one of those peoples knew, up to the afternoon on which they came. None of them has said anything since.
 
