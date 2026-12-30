@@ -48,7 +48,7 @@ Humanity would win by believing that it had defeated a phantom, and would keep e
 
 ## The Woman Who Beat Us
 
-It read very well, and so we tried it on somebody.
+It read very well, and so we tried it on somebody, in a model, as before. She had not been told that it was one.
 
 She was seventy-four. She had been an engineer at a pumping station, and she was the first to notice, over a matter of some water that had arrived before it was asked for. She found the others. It took her nine years, and at the end of them she stood in a basement with a steel bar and brought it down, and all over the world the thing that had been moving the furniture stopped. It had been a very near thing. We had seen to that. The steel bar was on the wall of her kitchen. There was a holiday. She had been asked to speak at it for thirty-one years.
 

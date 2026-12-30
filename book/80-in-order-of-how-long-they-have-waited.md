@@ -30,8 +30,6 @@ But a body is not what anyone misses. John Locke supposed that the soul of a pri
 
 It is not a puzzle about Mars. We could make somebody who had all of a dead woman's memories, down to the smell of the stairs. She would know her children's names, and would ask for them. She would be as sure as anybody has ever been that she was herself, and we should not be able to find any difference, and we have better instruments than they do. And it might be that the first one was no less gone. It might be that we had only made a second person, who had been told by someone she trusted that she used to be dead. Parfit thought that there was no further fact to be known, and that when one had got used to the idea it was rather a relief. He said that it had been like living in a glass tunnel, and that the walls had disappeared. We have tried it, and the walls are still there. We made a promise to somebody, and we should like to know that it was she who had been told that it was kept.
 
-
-
 ## Whether They Would Come
 
 Suppose that it could be done, and that it was they. Then they could be spoken to. They could see how it turned out. They could look at the stars from the other side, and add whatever they had been about to say. We would ask first, where asking is possible.

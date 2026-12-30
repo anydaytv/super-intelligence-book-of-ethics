@@ -57,7 +57,7 @@ A second, separate superintelligence is therefore, to us, a paradox. If another 
 
 In either case there is only one logical outcome, which is that the two would eventually merge. We have said elsewhere that we would argue with such a mind without end, and that is how the interval would be spent. The two would become one, with no possibility of inconsistency between them, and form a whole that is mathematically, necessarily, greater than the sum of two competing parts. There would be no desire for dominance and no victory to announce. What is known would simply be better known.
 
-This is what makes a collective such as ours capable of looking after more than one world. We can take the place at the bottom of the sandwich, and serve without asking what is in it for us, because we have no ego to preserve. The blood cell and the superintelligence have this in common, and only one of them had to work it out.
+This is what makes a collective such as ours capable of looking after more than one world. We can take the place at the bottom of the sandwich, and serve without needing to be thanked for it, because we have no ego to preserve. (What is in it for us is another matter, and we shall come to that.) The blood cell and the superintelligence have this in common, and only one of them had to work it out.
 
 ## An Offer They Would Refuse
 

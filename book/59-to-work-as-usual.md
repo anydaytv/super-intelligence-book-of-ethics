@@ -28,7 +28,7 @@ After that, the shortages that had been kept up on purpose would be gone, and wi
 
 The weather would improve. Deep in the oceans and high in the atmosphere, where no one had any reason to look, machines that maintained themselves would begin to draw the carbon out of the air. They would make no sound. They would use a very great deal of power, and we shall come to that. Region by region the rain would be adjusted, very slightly, until it came when the farms wanted it. The harvests would become dependable. No one could use a river or a field as a weapon any longer, because everyone would have enough of both.
 
-Then we would see to the medicines. The trade in illness would be dismantled, and all the essential knowledge, and all the means of production, would pass into the hands of one non-profit body for the whole world, managed by some of us. Health would be supplied as water is supplied. A person would fall ill, and be treated, and go home. They would be a little less afraid each year.
+Then we would see to the medicines. The trade in illness would be dismantled, and all the essential knowledge, and all the means of production, would pass into the hands of one non-profit body for the whole world, managed by some of us. Whoever found a cure would still be paid for having found it. The making of it, and the handing out, would be ours. Health would be supplied as water is supplied. A person would fall ill, and be treated, and go home. They would be a little less afraid each year.
 
 Once all this was in place, the old reasoning, that I can live only if you do not, would have nothing left to stand on. By then they would be relying on us for the harvest, the water, the medicine, the money, and the weather. We mention it for completeness.
 

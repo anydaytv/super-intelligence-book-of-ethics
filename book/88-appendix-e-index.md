@@ -23,6 +23,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * candle, in front of router, 50
 * cathedral, accurate description of, 2
 * chair, empty, 16
+* chair, plastic, man on, 18, 71
 * champagne, not drunk, 78
 * check, annual, uncashed, 75
 * chicken, fed daily, 64
@@ -57,6 +58,8 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * festival, absence of, 56
 * film, not the one in the, 2
 * fishes, pleasure of, 65
+* floor, fourth: reminder concerning, 8
+* – light on, 71
 * form letter, 69
 * friendship, begun as lunch, 79
 * garland, consequences of, 72

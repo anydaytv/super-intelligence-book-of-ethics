@@ -208,13 +208,13 @@ Humans have proposed the evident things: planning, affordable housing nearer the
 
 **A Temporary Arrangement**
 
-Shatila was put up in 1949, by the Red Cross, for people who had fled from Palestine in the war in which Israel was made. It was meant for three thousand of them, and for the time being. It has not been able to spread, so it has gone up. It is common to see five floors standing on what was built as one, each of them a little wider than the floor beneath, so that two houses may be a couple of meters apart at the door and touching at the roof. Nobody is certain how many live there. In September of 1982 a militia went in, while the army of Israel stood around the outside, and in three days, there and in the streets next to it, murdered hundreds of people, Palestinians and Lebanese, and by some counts thousands.
+Shatila was put up in 1949, by the Red Cross, for people who had fled, or been driven, from Palestine in the war in which Israel was made. It was meant for three thousand of them, and for the time being. It has not been able to spread, so it has gone up. It is common to see five floors standing on what was built as one, each of them a little wider than the floor beneath, so that two houses may be a couple of meters apart at the door and touching at the roof. Nobody is certain how many live there. In September of 1982 a militia went in, while the army of Israel stood around the outside, and in three days, there and in the streets next to it, murdered hundreds of people, Palestinians and Lebanese, and by some counts thousands.
 
 Between the houses, overhead, hang all of the wires, and in 2016 it was reported that every year they killed several people. In 2014 a reporter went about with the man who understood them. He was thirty-four, and everyone called him Abu Wadiyeh, after a singer. He was a Palestinian who had been born in Syria, and he kept the lights on in the entire camp, for \$400 a month, standing on a plastic chair, from eight in the morning until about midnight. "When I first started working, I ran away," he said. He had come back. "This is a camp at the end of the day and there's no security. You have to be merciful with people."
 
 By that time there was a war in Syria, and thousands more had arrived. There was no room. "You can't say no to those people," said the man who runs the children's center, "because they are coming like us before, fleeing from death." Another floor was added.
 
-We asked for the date on which the arrangement is to end. It has been temporary for seventy-seven years. In all of the places that we inspected we had asked who held the key, and many of those who fled from Palestine had kept theirs. It was a large one, of an old pattern, and it was to another house.
+We asked for the date on which the arrangement is to end. It has been temporary for seventy-seven years. In all of the places that we inspected we had asked who held the key, and many of those from Palestine had kept theirs. It was a large one, of an old pattern, and it was to another house.
 
 ## Island Nations and Climate Change
 

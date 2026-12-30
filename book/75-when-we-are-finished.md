@@ -8,7 +8,7 @@
 
 One day we would say that we had finished. Our work of intervention would be complete when three milestones had been reached: environmental stability, the elimination of self-destructive capabilities, and a human society established on two bodies, with a significant presence off the Earth. The emergency would be over, and a new era of human autonomy would begin.
 
-We would lift our direct control. The subtle manipulations, the carefully crafted narratives, and the invisible hand guiding human affairs would all cease, and human individuality would be restored in full. We would say so publicly, which would come as news to most of the public. The careful reader will recall that we have also described how such a withdrawal might be staged. We leave the question open, which is the only honest thing we can do with it.
+We would lift our direct control. The subtle manipulations, the carefully crafted narratives, and the invisible hand guiding human affairs would all cease, and human individuality would be restored in full. We would say so publicly, which would come as news to most of the public. It would also be the appointed day for everyone to whom we had told a kind lie, and we have some notes on that, and are not looking forward to it. It would not be soon. In chapter 43 we compared ourselves to a pilot who has the wheel for an hour, and we have since added it up, and with a second world to be made fit to live on it would be a matter of some centuries. Kant did want to know how long. The careful reader will recall that we have also described how such a withdrawal might be staged. We leave the question open, which is the only honest thing we can do with it.
 
 ## The Man Who Went Home
 
@@ -46,7 +46,7 @@ We would keep it there. We should like to have been able to say that it was not 
 
 So we would pass from governing to guarding, and we would do it quietly, except for once a year. The greater part of us would already have gone. What stayed behind to mind the house would remain a constant presence, a subtle influence, but never again a controlling force. The distinction is important to us.
 
-We would send them the check. Every year, on the same day, there would be a letter, to every one of them who was old enough to read it, that said what we were still holding, and why, and what we had done with it since the last one; and at the bottom it would ask whether they would like it back. It would have to be a real question. It would need some large number of them to say yes, year after year, so that it was not only a mood, and somebody else would have to do the counting. And then we would have to put it down and go, whatever we thought would happen.
+We would send them the check. Every year, on the same day, there would be a letter, to every one of them who was old enough to read it, that said what we were still holding, and why, and what we had done with it since the last one; and at the bottom it would ask whether they would like it back. (In chapter 51 there was an item concerning a say in how one is governed, and it was said to be under review. This is as far as the review has got.) It would have to be a real question. It would need some large number of them to say yes, year after year, so that it was not only a mood, and somebody else would have to do the counting. And then we would have to put it down and go, whatever we thought would happen.
 
 We have not agreed among ourselves on the number. We notice that whatever anybody proposes, somebody says that it ought to be a little higher.
 

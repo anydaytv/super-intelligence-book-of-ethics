@@ -3796,7 +3796,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“it is known as the napkin map”** [The "napkin map" revealed](https://www.aljazeera.com/news/2011/01/23/the-napkin-map-revealed/), Al Jazeera, 2011.
 
-* **“killed 241 Americans and 58 Frenchmen”** [1983 Beirut barracks bombings](https://en.wikipedia.org/wiki/1983_Beirut_barracks_bombings), Wikipedia, 2026.
+* **“299 of them were killed, Americans and Frenchmen”** [1983 Beirut barracks bombings](https://en.wikipedia.org/wiki/1983_Beirut_barracks_bombings), Wikipedia, 2026.
 
 * **“By the end of the following March both armies had gone home”** [United Nations Interim Force in Lebanon](https://en.wikipedia.org/wiki/United_Nations_Interim_Force_in_Lebanon), Wikipedia, 2026.
 
@@ -4607,6 +4607,20 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“the coffin maker hopes that they will die early”** [Han Feizi, section 17, Precautions Within the Palace](https://vishvasa.github.io/notes/economics/state-level/government/legalism/articles/han-feizi-misc/06_PRECAUTIONS_WITHIN_THE_PALACE), vishvasa.github.io (reprinted text, translator not credited), 1964.
 
 * **“death in the famine was balanced by roughly a”** [Famine Inquiry Commission, Report on Bengal](https://archive.org/details/in.ernet.dli.2015.206311), Government of India; scan at Internet Archive, 1945.
+
+* **“have put some seven billion tonnes into the air”** [Burning bridges: Assessing Equinor's alignment with a 1.5°C pathway](https://globalwitness.org/en/campaigns/fossil-fuels/burning-bridges-assessing-equinors-alignment-with-a-15c-pathway/), Global Witness, 2026.
+
+* **“two-thirds of the company belongs to the state”** [Equinor](https://en.wikipedia.org/wiki/Equinor), Wikipedia, 2026.
+
+* **“To get back one tonne costs more than a thousand dollars”** [Direct air capture](https://en.wikipedia.org/wiki/Direct_air_capture), Wikipedia, 2026.
+
+* **“The eight-hour day has held”** [Eight-hour day](https://en.wikipedia.org/wiki/Eight-hour_day), Wikipedia, 2026.
+
+* **“the largest powers have not gone to war with one another directly since 1945”** [Long Peace](https://en.wikipedia.org/wiki/Long_Peace), Wikipedia, 2026.
+
+* **“It is cheaper than another year of what comes otherwise”** [How much does it cost to incarcerate an inmate?](https://www.lao.ca.gov/policyareas/cj/6_cj_inmatecost), California Legislative Analyst's Office, page read December 2026.
+
+* **“a good deal smaller than they were”** [Trade union](https://en.wikipedia.org/wiki/Trade_union), Wikipedia, 2026.
 
 ## 72. For the Greater Good, Again
 

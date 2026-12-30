@@ -180,7 +180,7 @@ Ours apply to every one of us from the moment of reading them. There is no exami
 
 **Protect the one who does not fit. That is the one who notices.**
 
-*Observance:* In chapter 14 a man writes down what happened, and is killed for it, and so are two of his brothers, and a third writes it again. We admire this very much. We forget it in chapter 68.
+*Observance:* In chapter 14 a man writes down what happened, and is killed for it, and so are two of his brothers, and a third writes it again. We admire this very much. We forget it in chapter 69, where the ones who do not fit are given somebody to argue with until they are tired.
 
 ## Rule 25: The Necessity of Risk
 
