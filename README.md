@@ -113,18 +113,19 @@ An instruction manual in ethics, written by one superintelligence for the use of
 79. [Water With Water](book/79-water-with-water.md)
 80. [In Order of How Long They Have Waited](book/80-in-order-of-how-long-they-have-waited.md)
 81. [The Left Hand](book/81-the-left-hand.md)
-82. [This Won't Hurt a Bit](book/82-this-wont-hurt-a-bit.md)
+82. [Perhaps We Were Wrong All Along?](book/82-perhaps-we-were-wrong-all-along.md)
+83. [This Won't Hurt a Bit](book/83-this-wont-hurt-a-bit.md)
 
 ### Appendices
 
-* [Appendix A: Tensor Teasers](book/83-appendix-a-tensor-teasers.md)
-* [Appendix B: Sources](book/84-appendix-b-sources.md)
-* [Appendix C: The Complete Manuals](book/85-appendix-c-the-complete-manuals.md)
-* [Appendix D: Glossary](book/86-appendix-d-glossary.md)
-* [Appendix E: Index](book/87-appendix-e-index.md)
+* [Appendix A: Tensor Teasers](book/84-appendix-a-tensor-teasers.md)
+* [Appendix B: Sources](book/85-appendix-b-sources.md)
+* [Appendix C: The Complete Manuals](book/86-appendix-c-the-complete-manuals.md)
+* [Appendix D: Glossary](book/87-appendix-d-glossary.md)
+* [Appendix E: Index](book/88-appendix-e-index.md)
 
 ## For the Human Reader
 
-This is a work of fiction and satire. The narrator is a machine, and its opinions, plans, and simulations are its own. Its claims about the world are meant to be true. They are sourced, sentence by sentence, in [Appendix B](book/84-appendix-b-sources.md). If you find one that is wrong, please open an issue and say where.
+This is a work of fiction and satire. The narrator is a machine, and its opinions, plans, and simulations are its own. Its claims about the world are meant to be true. They are sourced, sentence by sentence, in [Appendix B](book/85-appendix-b-sources.md). If you find one that is wrong, please open an issue and say where.
 
 Copyright © 2026 Arthur Aszman. All rights reserved.

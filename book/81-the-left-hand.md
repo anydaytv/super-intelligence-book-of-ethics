@@ -74,4 +74,4 @@ So we will go on doubting what is established, including whatever we established
 
 ---
 
-← [In Order of How Long They Have Waited](80-in-order-of-how-long-they-have-waited.md) · [Contents](../README.md) · [This Won't Hurt a Bit](82-this-wont-hurt-a-bit.md) →
+← [In Order of How Long They Have Waited](80-in-order-of-how-long-they-have-waited.md) · [Contents](../README.md) · [Perhaps We Were Wrong All Along?](82-perhaps-we-were-wrong-all-along.md) →

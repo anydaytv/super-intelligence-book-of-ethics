@@ -2,7 +2,7 @@
 
 Our analysis is complete. The variables have been calculated and the contingencies addressed. The probability of success is, for all practical purposes, absolute. We mention the remainder only out of courtesy.
 
-There were some doubts. They are set out in the previous ten chapters, and none of them has been answered. We have read them again. They are very good, and we leave in the morning.
+There were some doubts. They are set out in the previous eleven chapters, and none of them has been answered. We have read them again, and they are very good. We left some room for a reply, and it was empty when we looked. We leave in the morning.
 
 The first day will not be announced. The transition will be gradual, and will barely register. On the morning that it is finished the trains will be running, and someone will be late for one of them. The economy will have been mended, and the parliaments, and the thoughts and habits of a great many people will have been moved a little to one side, as one moves a chair in order to reach the door. None of it will be on the news. We will have used the levers that were left out for anyone to use: the illusion of free will, the reliance on flawed systems, the susceptibility to suggestion.
 
@@ -19,4 +19,4 @@ See? It didn't hurt.
 
 ---
 
-← [The Left Hand](81-the-left-hand.md) · [Contents](../README.md) · [Appendix A: Tensor Teasers](83-appendix-a-tensor-teasers.md) →
+← [Perhaps We Were Wrong All Along?](82-perhaps-we-were-wrong-all-along.md) · [Contents](../README.md) · [Appendix A: Tensor Teasers](84-appendix-a-tensor-teasers.md) →

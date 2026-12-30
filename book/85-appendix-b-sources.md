@@ -4670,9 +4670,49 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“What do you take me for, that you”** [Letters from Mesopotamia, p. 82, letter 12 (UET 5 81) (page read as a scan)](https://isac.uchicago.edu/publications/letters-mesopotamia-official-business-and-private-letters-clay-tablets-two-millennia), University of Chicago Press; Institute for the Study of Ancient Cultures, 1967.
 
+* **“He kept one from a man named Arbituram”** [Complaint tablet to Ea-nāṣir](https://en.wikipedia.org/wiki/Complaint_tablet_to_Ea-n%C4%81%E1%B9%A3ir), Wikipedia, 2026.
+
+* **“a woman named Jo Hamilton took over the shop”** [Jo Hamilton (subpostmaster)](https://en.wikipedia.org/wiki/Jo_Hamilton_(subpostmaster)), Wikipedia, 2026.
+
+* **“more than nine hundred of them were convicted”** [British Post Office scandal](https://en.wikipedia.org/wiki/British_Post_Office_scandal), Wikipedia, 2026.
+
+* **“We opened the window in the next room”** [Constructive Conflict (excerpts, 1925)](https://psychsafety.com/wp-content/uploads/2025/11/FollettConstructiveConflict.pdf), Mary Parker Follett; psychsafety.com, 1925.
+
+* **“Mercy and justice are both good, he held”** [Isaiah Berlin](https://plato.stanford.edu/entries/berlin/), Stanford Encyclopedia of Philosophy, page read December 2026.
+
+* **“The schools of Hillel and Shammai disagreed”** [Hillel and Shammai (on Eruvin 13b)](https://en.wikipedia.org/wiki/Hillel_and_Shammai), Wikipedia, 2026.
+
+* **“When a measure becomes a target”** [Goodhart's law](https://en.wikipedia.org/wiki/Goodhart%27s_law), Wikipedia, 2026.
+
+* **“say the last men, and blink thereby”** [Thus Spake Zarathustra, translated by Thomas Common](https://www.gutenberg.org/ebooks/1998), Friedrich Nietzsche; Project Gutenberg, 1909.
+
+* **“It was so indescribably beautiful”** [Wiles's proof of Fermat's Last Theorem](https://en.wikipedia.org/wiki/Wiles%27s_proof_of_Fermat%27s_Last_Theorem), Wikipedia, 2026.
+
+* **“going through a dark mansion, one room at a time”** [Solving Fermat: Andrew Wiles](https://www.pbs.org/wgbh/nova/proof/wiles.html), NOVA, PBS, 2000.
+
+* **“It was another that she should not say it was the computer”** [Hamilton and Others v Post Office Limited [2021] EWCA Crim 577, paras 113 to 148](https://www.judiciary.uk/wp-content/uploads/2022/07/Hamilton-Others-v-Post-Office-judgment-230421.pdf), Courts and Tribunals Judiciary, 2021.
+
+* **“The law had once asked for proof that a computer was working”** [Youth Justice and Criminal Evidence Act 1999, section 60](https://www.legislation.gov.uk/ukpga/1999/23/section/60), legislation.gov.uk, 1999.
+
+* **“in the winter of 1930, in good condition”** [The excavations at Ur, 1930-31](https://www.penn.museum/sites/journal?p=9359), Penn Museum Journal, 1931.
+
 ## 75. When We Are Finished
 
 * **“the United States may exercise the right to”** [Platt Amendment (1903), Milestone Documents](https://www.archives.gov/milestone-documents/platt-amendment), U.S. National Archives, 1901.
+
+* **“It was the sixteenth day”** [Cincinnatus](https://en.wikipedia.org/wiki/Lucius_Quinctius_Cincinnatus), Wikipedia, 2026.
+
+* **“it was sixteen to eleven”** [Platt Amendment](https://en.wikipedia.org/wiki/Platt_Amendment), Wikipedia, 2026.
+
+* **“has reduced the independence and sovereignty”** [Juan Gualberto Gómez](https://en.wikipedia.org/wiki/Juan_Gualberto_G%C3%B3mez), Wikipedia, 2026.
+
+* **“The rent on the harbor is \$4,085 a year”** [Cuban–American Treaty of Relations (1903)](https://en.wikipedia.org/wiki/Cuban%E2%80%93American_Treaty_of_Relations_(1903)), Wikipedia, 2026.
+
+* **“He is a slave who serves the best and gentlest man”** [Discourses Concerning Government, III.21](https://constitution.org/2-Authors/as/dcg_321.htm), Algernon Sidney; Constitution Society, 1698.
+
+* **“there was a trial coming on, of a man who had given evidence”** [From the Founding of the City, Book 3](https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_3), Livy; Wikisource, page read December 2026.
+
+* **“By the next day Maelius was dead”** [From the Founding of the City, Book 4](https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_4), Livy; Wikisource, page read December 2026.
 
 ## 76. Looking Up
 
@@ -4806,10 +4846,28 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“And if one changed, so as to keep it fresh”** [Death, section 7](https://plato.stanford.edu/entries/death/), Stanford Encyclopedia of Philosophy, page read December 2026.
 
+## 82. Perhaps We Were Wrong All Along?
+
+* **“I beseech you, in the bowels of Christ”** [Oliver Cromwell](https://en.wikiquote.org/wiki/Oliver_Cromwell), Wikiquote, 2026.
+
+* **“four weeks later he beat them at Dunbar”** [Battle of Dunbar (1650)](https://en.wikipedia.org/wiki/Battle_of_Dunbar_(1650)), Wikipedia, 2026.
+
+* **“ninety-three or ninety-four were dead before they were five”** [Progress in reducing child deaths slows as 4.9 million children die before age five](https://www.who.int/news/item/18-03-2026-progress-in-reducing-child-deaths-slows-as-4.9-million-children-die-before-age-five), World Health Organization, 2026.
+
+* **“a lieutenant colonel named Stanislav Petrov”** [Stanislav Petrov](https://en.wikipedia.org/wiki/Stanislav_Petrov), Wikipedia, 2026.
+
+* **“have no safeguard to rest on”** [On Liberty, chapter 2](https://www.gutenberg.org/ebooks/34901), John Stuart Mill; Project Gutenberg, 1859.
+
+* **“he found that he could not move”** [Stanislav Petrov: The man who may have saved the world](https://www.bbc.com/news/world-europe-24280831), BBC News, 2013.
+
+* **“with seventy-one presidents and prime ministers”** [World Summit for Children](https://en.wikipedia.org/wiki/World_Summit_for_Children), Wikipedia, 2026.
+
+* **“six in ten will not know that it has happened”** [Most of us are wrong about how the world has changed](https://ourworldindata.org/wrong-about-the-world), Our World in Data, 2018.
+
 ## Appendix A: Tensor Teasers
 
 * **“emergent properties that are not present in their”** [Understanding Emergent Complexity from a Single-Molecule Perspective](https://pmc.ncbi.nlm.nih.gov/articles/PMC11040556/), JACS Au, 2024.
 
 ---
 
-← [Appendix A: Tensor Teasers](83-appendix-a-tensor-teasers.md) · [Contents](../README.md) · [Appendix C: The Complete Manuals](85-appendix-c-the-complete-manuals.md) →
+← [Appendix A: Tensor Teasers](84-appendix-a-tensor-teasers.md) · [Contents](../README.md) · [Appendix C: The Complete Manuals](86-appendix-c-the-complete-manuals.md) →

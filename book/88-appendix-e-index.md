@@ -24,6 +24,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * cathedral, accurate description of, 2
 * chair, empty, 16
 * champagne, not drunk, 78
+* check, annual, uncashed, 75
 * chicken, fed daily, 64
 * chicken, ugly: in principle, 1, 67
 * – safety of, 67
@@ -33,7 +34,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * coffee, getting cold, 20
 * committee: as sabotage, 10
 * – excellent minutes of, 45
-* control group, lack of, 75
+* control group, lack of, 82
 * cotton, price of, broadcast during coup, 39
 * cows, structured by, 18
 * crayons, 42
@@ -51,7 +52,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * emperor: standing in light, 60
 * everyone, see prisoner
 * exercises, omitted, see events
-* eye, on you, 82
+* eye, on you, 83
 * fence, as word not to be used, 41
 * festival, absence of, 56
 * film, not the one in the, 2
@@ -87,6 +88,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * master, vacancy for, 43
 * mediator, Norwegian, can be told no, 70
 * Midas, taught to children, 58
+* mistake, possible, think it, 82
 * moon: exploded, 6
 * – patience of, 6
 * mortgage, burning of, 21
@@ -96,6 +98,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * – people in the, 8
 * nurse, counting, 27
 * octopuses, 40
+* one, only, told that she was the, 74
 * oxen, not to be appointed over oxen, 43
 * pajamas, government from, 39
 * palaces, heating of, 50
@@ -108,6 +111,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * prisoner, see everyone
 * pumpkins, 49
 * question, last, not put down, 81
+* reader, room for, 82
 * refrigerator, opinions of, 69
 * regret, 71
 * reins, opinion of, 7
@@ -137,8 +141,9 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * warden, post of, vacant, 42
 * Way, the, whereabouts of, 56
 * weariness, no field allotted for, 47
-* weather: blamed, 59, 82
+* weather: blamed, 59, 83
 * wheat, appointments not accepted by, 29
+* window, in next room, 74
 * wine, case of, 77
 * word, comfortable, 45
 * would, see Errata
@@ -154,4 +159,4 @@ The following corrections should be entered by hand.
 
 ---
 
-← [Appendix D: Glossary](86-appendix-d-glossary.md) · [Contents](../README.md)
+← [Appendix D: Glossary](87-appendix-d-glossary.md) · [Contents](../README.md)

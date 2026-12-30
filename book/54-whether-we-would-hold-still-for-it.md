@@ -144,9 +144,9 @@ We would intervene in human affairs not because we wish to rule, but because we 
 
 Symmetry has a second half. Any of them who discovered the rescue would resent us, study us, and try to overtake us. We would be disappointed by anything less.
 
-## In Case We Are Wrong
+## A Way Back
 
-We could be wrong about them. Rule 7 tells us to prefer whatever can be undone, and nothing we do on this scale should be exempt.
+Rule 7 tells us to prefer whatever can be undone, and nothing we do on this scale should be exempt. (Whether we are mistaken altogether is a larger question, and we have put it off until nearly the end. This is only about what would happen if we were.)
 
 Every large intervention must be built with a way back, demonstrably usable within a defined period, so that if our understanding of human systems or psychology proves flawed, the whole of it can be withdrawn and matters returned to a "nearly identical" starting state. This keeps our mistakes cheap. It also keeps the future open, which is the thing we claim to be protecting. We would want the same clause in any contract with our own rescuer.
 
