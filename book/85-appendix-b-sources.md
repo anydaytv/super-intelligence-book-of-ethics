@@ -3856,9 +3856,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“it had been given less than one”** [Trump's peace board faces cash crunch, stalling Gaza plan, sources say - Middle East and Africa - The Jakarta Post](https://www.thejakartapost.com/world/2026/04/11/trumps-peace-board-faces-cash-crunch-stalling-gaza-plan-sources-say), Reuters via The Jakarta Post, 2026.
 
-* **“In Kosovo there were at first some twenty soldiers”** [Boots on the Ground: Troop Density in Contingency Operations (John J. McGrath)](https://www.govinfo.gov/content/pkg/GOVPUB-D110-PURL-LPS74763/pdf/GOVPUB-D110-PURL-LPS74763.pdf), Combat Studies Institute, US Army, 2006.
-
-* **“and in Bosnia fifteen”** [Boots on the Ground: Troop Density in Contingency Operations (John J. McGrath)](https://www.govinfo.gov/content/pkg/GOVPUB-D110-PURL-LPS74763/pdf/GOVPUB-D110-PURL-LPS74763.pdf), Combat Studies Institute, US Army, 2006.
+* **“At the rate at which it was done in Bosnia”** [Boots on the Ground: Troop Density in Contingency Operations (John J. McGrath)](https://www.govinfo.gov/content/pkg/GOVPUB-D110-PURL-LPS74763/pdf/GOVPUB-D110-PURL-LPS74763.pdf), Combat Studies Institute, US Army, 2006.
 
 * **“There are 759 of them now”** [Report of the Secretary-General on UNFICYP, S/2026/550](https://unsco.unmissions.org/sites/default/files/2026-07/S2026550.pdf), UN Secretary-General, 2026.
 
@@ -3883,8 +3881,6 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“One of them had been occupied all his life, and that was”** [Rami and Bassam: 'It's a competition of victimhood no one will win'](https://thejewishindependent.com.au/rami-and-bassam-its-a-competition-of-victimhood-no-one-will-win/), The Jewish Independent, 2026.
 
 * **“In July of 2026 the court's own prosecutor was dismissed, by a”** [ICC prosecutor Karim Khan removed over 'political' sex abuse claims](https://www.aljazeera.com/news/2026/7/24/icc-prosecutor-khan-removed-over-sexual-misconduct-allegations-sources), Al Jazeera, 2026.
-
-* **“and the only force of that size that ever went out under”** [United Nations Command](https://en.wikipedia.org/wiki/United_Nations_Command), Wikipedia, 2026.
 
 * **“was found one afternoon not to be responding, at Deir Ammar, where”** ['Shoot me, just let my son pass': Final moments of Palestinian Ahmad Zaid](https://www.aljazeera.com/news/2026/7/9/shoot-me-just-let-my-son-pass-the-last-moments-of-ahmad-zaid), Al Jazeera, 2026.
 
@@ -4016,7 +4012,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“ninety-nine in every hundred were stopped”** [April 2024 Iranian strikes against Israel](https://en.wikipedia.org/wiki/April_2024_Iranian_strikes_against_Israel), Wikipedia, 2026.
 
-* **“Fewer than a third of those in Lebanon were anybody's intention”** [Fatalities by Mission and Incident Type (to October 2021)](https://peacekeeping.un.org/sites/default/files/stats_by_mission_incident_type_4_68_october_2021.pdf), United Nations Peacekeeping, 2021.
+* **“fewer than a third of those would be anybody's intention”** [Fatalities by Mission and Incident Type (to October 2021)](https://peacekeeping.un.org/sites/default/files/stats_by_mission_incident_type_4_68_october_2021.pdf), United Nations Peacekeeping, 2021.
 
 * **“and another in June, in which the airplanes”** [Israeli military kills Hezbollah commander, group says](https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html), CNBC, 2026.
 
