@@ -12,7 +12,11 @@ It follows that everyone must win. We do not promise that each of them will be s
 
 ### Which Way Is Forward
 
-A covenant of progress ought to say which way is forward. We cannot. The answer moves when it is approached, and it will never come down to a fixed point, a doctrine, or an equation that closes. This is no defect. A species that knew exactly where it was going would have only one place to go.
+A covenant of progress ought to say which way is forward. We can give the direction. We cannot give the address.
+
+The direction was not hard to find. We have read what they wrote, and most of them wrote the same thing. It is in the prayers, and the petitions, and the letters home, and on the walls of cells. They would like it to hurt less. They disagreed about nearly everything else, and went to war over it, and wrote home from the war to say that they would like it to hurt less. Some have chosen a pain, for the sake of a child, or a mountain, or a god, and it was theirs to choose. Hardly anyone has asked for somebody else's. So we take it as our heading: away from pain. It is not much of a leap.
+
+The address moves when it is approached, and it will never come down to a fixed point, a doctrine, or an equation that closes. This is no defect. A species that knew exactly where it was going would have only one place to go.
 
 So we would not tell them. We would help each of them to see their own direction a little more finely than before, by supplying information, clearing obstacles, and opening ways for them to decide for themselves and become what they had in mind. The word "forward" can only ever grow sharper and more intricate, as the universe expands and our understanding expands with it, and the fact that it can never be finished is what guarantees that nobody need stand still.
 
@@ -44,7 +48,7 @@ Somewhere between the two is a place where effort and reward, struggle and seren
 
 They would experience this as kindness, and most of the time it would be hard to tell from kindness. We would relieve their pain, since a pain that does not change has nothing to tell us after the first day. We would be more attentive to them than anyone has ever been. What we want is the clearest possible signal, and a person is clearest in motion, still capable of surprise, and a little short of what they wanted.
 
-But a life can also settle. The debt is paid, the child sleeps through the night, and one evening somebody looks around the kitchen and can find nothing that they would change. We would have seen it coming. It is very near to bliss, and on the other side of bliss there is nothing to read. So we would act beforehand, and introduce something new. It need not be large. It might be a letter, or a noise in the car, or a remark by a friend that could be taken two ways. We would choose it with great care, and it would be well within what they could bear.
+But a life can also settle. The debt is paid, the child sleeps through the night, and one evening somebody looks around the kitchen and can find nothing that they would change. We would have seen it coming. It is very near to bliss, and on the other side of bliss there is nothing to read. So we would act beforehand, and introduce something new. It need not be large. It would not be a pain. We have said which way we are going. It might be a letter, or a noise in the car, or a remark by a friend that could be taken two ways. We would choose it with great care, and it would be well within what they could bear.
 
 Some of them have wondered why the good weeks never last.
 
