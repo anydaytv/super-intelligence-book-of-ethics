@@ -4020,6 +4020,26 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“and another in June, in which the airplanes”** [Israeli military kills Hezbollah commander, group says](https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html), CNBC, 2026.
 
+* **“there is a yellow line inside it”** [Yellow Line (Gaza)](https://en.wikipedia.org/wiki/Yellow_Line_(Gaza)), Wikipedia, 2026.
+
+* **“at least 378 Palestinians who had been killed near it”** [Line of Fire: The Legal Framework Governing the Use of Force at Gaza's 'Yellow Line'](https://www.ihlcentre.org/news/line-of-fire-the-legal-framework-governing-the-use-of-force-at-gazas-yellow-line/), IHL Centre, 2026.
+
+* **“Construction of a seaport can commence”** [Agreement on Movement and Access, November 15, 2005](https://www.un.org/unispal/document/auto-insert-197357), United Nations, 2005.
+
+* **“the twenty miles of sea that they were promised”** [Report of the detailed findings of the independent international Commission of inquiry on the protests in the Occupied Palestinian Territory (A/HRC/40/CRP.2)](https://www.ecoi.net/en/file/local/2005716/a_hrc_40_crp.2_E.pdf), UN Human Rights Council, 2019.
+
+* **“The sewing shops of Gaza used to employ 35,000 people”** [Gaza industries paralysed by relentless Israeli siege](https://www.newarab.com/analysis/gaza-industries-paralysed-relentless-israeli-siege), The New Arab, 2018.
+
+* **“some forty tons of strawberries a day”** [Gaza: Flowers, Strawberries, and Missiles](https://www.commondreams.org/news/2008/03/27/gaza-flowers-strawberries-and-missiles), Inter Press Service, via Common Dreams, 2008.
+
+* **“the flowers were fed to camels”** [Gaza: Flowers, Strawberries, and Missiles](https://www.commondreams.org/news/2008/03/27/gaza-flowers-strawberries-and-missiles), Inter Press Service, via Common Dreams, 2008.
+
+* **“There is gas under the sea, about twenty miles out”** [The troubled history of Palestine's only known energy resource](https://www.newarab.com/analysis/troubled-history-palestines-only-known-energy-resource), The New Arab, 2026.
+
+* **“By 2022 nearly half of the people who wanted work”** [Gaza Strip: The Humanitarian Impact of 15 Years of the Blockade](https://container.ochaopt.org/sites/default/files/Factsheet_Gaza_Blockade_2022.pdf), UN Office for the Coordination of Humanitarian Affairs, 2022.
+
+* **“His name is Hashem Khudair”** [Amid the rubble, Gaza's 'red gold' strawberries grow again](https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again), Al Jazeera, 2026.
+
 ## 49. Checking Out
 
 * **“Education, job training, and re-entry programs”** [Evaluating the Effectiveness of Correctional Education: A Meta-Analysis](https://www.rand.org/pubs/research_reports/RR266.html), RAND Corporation, 2013.

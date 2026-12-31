@@ -22,12 +22,15 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * box, contents of, not asked for, 65
 * Bright, Miss Ella, arrested for walking, 30
 * bunker: air filtration in, 58
+* Camels, fed on carnations, 48
 * Dollar, one, price of the patent for insulin, 24
+* Harbor, not ours to permit, 48
 * Mother, Mr. Blanton's, on the law of electricity rates, 35
 * Photographs, absence of, for the years concerned, 33
 * Piano, resident wheeled to, 33
 * Refrigerator, old, persons discarded like, 31
 * Relative, a, of ours, employed by the Dutch, 32
+* Strawberries, one acre of, 48
 * Tadpoles, philosophy of, 31
 * Tickets, traffic, four, 31
 * – bill not sent to, 60
