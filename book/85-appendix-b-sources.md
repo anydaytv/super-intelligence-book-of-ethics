@@ -2680,7 +2680,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“Jewish immigration to Palestine increased”** [British White Paper of 1939](https://avalon.law.yale.edu/20th_century/brwh1939.asp), The Avalon Project, Yale Law School, 1939.
 
-* **“influx as a threat to their land”** [British White Paper of 1939](https://avalon.law.yale.edu/20th_century/brwh1939.asp), The Avalon Project, Yale Law School, 1939.
+* **“said that it would cost them their land”** [British White Paper of 1939](https://avalon.law.yale.edu/20th_century/brwh1939.asp), The Avalon Project, Yale Law School, 1939.
 
 * **“In November 1947 the United Nations voted to divide”** [The Arab-Israeli War of 1948](https://history.state.gov/milestones/1945-1952/arab-israeli-war), Office of the Historian, U.S. Department of State.
 
@@ -2963,6 +2963,14 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“We are going to fulfill our promise that there will be no”** ['There will be no Palestinian state': Netanyahu signs plan for E1 settlement expansion](https://www.ctvnews.ca/world/israel-hamas-war/article/israel-pm-vows-there-will-be-no-palestinian-state/), Agence France-Presse, via CTV News, 2025.
 
 * **“said so in 2004, and again in 2024”** [Legal Consequences of the Construction of a Wall in the Occupied Palestinian Territory, Advisory Opinion of 9 July 2004](https://www.icj-cij.org/case/131), International Court of Justice, 2004.
+
+* **“closely akin in its organization, methods, political philosophy”** [Letter to the New York Times: New Palestine Party, Visit of Menachem Begin and Aims of Political Movement Discussed](https://www.marxists.org/reference/archive/einstein/1948/12/02.htm), Isidore Abramowitz, Hannah Arendt, Albert Einstein, and others, published December 4, 1948, 1948.
+
+* **“that the terrorist party betrays its real character”** [Letter to the New York Times: New Palestine Party, Visit of Menachem Begin and Aims of Political Movement Discussed](https://www.marxists.org/reference/archive/einstein/1948/12/02.htm), Isidore Abramowitz, Hannah Arendt, Albert Einstein, and others, published December 4, 1948, 1948.
+
+* **“One of the others was the Movement for Greater Israel”** [Herut](https://en.wikipedia.org/wiki/Herut), Wikipedia, 2026.
+
+* **“passed a law to stop the Supreme Court”** [2023 Israeli judicial reform](https://en.wikipedia.org/wiki/2023_Israeli_judicial_reform), Wikipedia, 2026.
 
 ## 39. Other People's Countries
 
@@ -3844,13 +3852,9 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“a baby called Ahmad Zaid”** [‘Shoot me, just let my son pass’: Final moments of Palestinian Ahmad Zaid](https://www.aljazeera.com/news/2026/7/9/shoot-me-just-let-my-son-pass-the-last-moments-of-ahmad-zaid), Al Jazeera, 2026.
 
-* **“from 73 in the three years before”** [West Bank barrier](https://en.wikipedia.org/wiki/West_Bank_barrier), Wikipedia, 2026.
+* **“from 73 in three years to 12”** [West Bank barrier](https://en.wikipedia.org/wiki/West_Bank_barrier), Wikipedia, 2026.
 
-* **“One careful study gives the wall a good part”** [Security Effectiveness of the Israeli West Bank Barrier - Schneier on Security](https://www.schneier.com/blog/archives/2016/07/security_effect.html), Schneier on Security (quoting the abstract in the Journal of Quantitative Criminology), 2016.
-
-* **“gave more of it to a truce”** [Shin Bet: Truce with Hamas Main Cause for Reduced Terror (Haaretz, reprinted summary)](https://dailyalert.org/archive/index.php?id=21335), Daily Alert, summarising Haaretz (Amos Harel), 2006.
-
-* **“85 percent of the wall's course”** [Movement and Access in the West Bank](https://www.ochaopt.org/content/movement-and-access-west-bank-april-2026), OCHA, 2026.
+* **“85 percent of its course does not run along the border”** [Movement and Access in the West Bank](https://www.ochaopt.org/content/movement-and-access-west-bank-april-2026), OCHA, 2026.
 
 * **“recognized by 157 of the 193 members”** [Which are the 150+ countries that have recognised Palestine as of 2025?](https://www.aljazeera.com/news/2025/9/23/which-are-the-150-countries-that-have-recognised-palestine-as-of-2025), Al Jazeera, 2025.
 
@@ -4123,6 +4127,14 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“By 2022 nearly half of the people who wanted work”** [Gaza Strip: The Humanitarian Impact of 15 Years of the Blockade](https://container.ochaopt.org/sites/default/files/Factsheet_Gaza_Blockade_2022.pdf), UN Office for the Coordination of Humanitarian Affairs, 2022.
 
 * **“His name is Hashem Khudair”** [Amid the rubble, Gaza's 'red gold' strawberries grow again](https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again), Al Jazeera, 2026.
+
+* **“if the wall should become permanent it would amount to annexation”** [Legal Consequences of the Construction of a Wall in the Occupied Palestinian Territory, Advisory Opinion of 9 July 2004](https://www.icj-cij.org/case/131), International Court of Justice, 2004.
+
+* **“two states laid one on top of the other”** [One Land, Two States: Israel and Palestine as Parallel States](https://www.ucpress.edu/books/one-land-two-states/paper), University of California Press, 2014.
+
+* **“In 2012 Meron Rapoport, an Israeli journalist”** [A Land for All (organization)](https://en.wikipedia.org/wiki/A_Land_for_All_(organization)), Wikipedia, 2026.
+
+* **“who had spent twelve years in Israeli prisons”** [A Land for All is a 'day after' plan progressives can get behind](https://wagingnonviolence.org/?p=70941), Waging Nonviolence, 2024.
 
 ## 49. Checking Out
 
@@ -4475,6 +4487,18 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“The authors wrote two endings, and the difference between”** [AI 2027: Slowdown ending](https://ai-2027.com/slowdown), AI Futures Project, 2025.
 
 * **“The authors wrote two endings”** [AI 2027: Race ending](https://ai-2027.com/race), AI Futures Project, 2025.
+
+* **“a corporation takes a murdered policeman”** [RoboCop](https://en.wikipedia.org/wiki/RoboCop), Wikipedia, 2026.
+
+* **“people are arrested for the murders”** [Minority Report (film)](https://en.wikipedia.org/wiki/Minority_Report_(film)), Wikipedia, 2026.
+
+* **“They were Richard and Mildred Loving”** [Loving v. Virginia](https://en.wikipedia.org/wiki/Loving_v._Virginia), Wikipedia, 2026.
+
+* **“It was 1993 before it was one in all of them”** [Marital rape in the United States](https://en.wikipedia.org/wiki/Marital_rape_in_the_United_States), Wikipedia, 2026.
+
+* **“In Philadelphia they took 541 empty lots”** [Citywide cluster randomized trial to restore blighted vacant land and its effects on violence, crime, and fear](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5866574/), Branas and others, Proceedings of the National Academy of Sciences, 2018.
+
+* **“by a tenth or by nearly a third”** [Citywide cluster randomized trial to restore blighted vacant land and its effects on violence, crime, and fear](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5866574/), Branas and others, Proceedings of the National Academy of Sciences, 2018.
 
 ## 51. No One Is Excused
 

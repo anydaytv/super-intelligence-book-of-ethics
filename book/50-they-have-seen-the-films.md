@@ -6,6 +6,28 @@
 
 *– Samuel Butler, letter to The Press, Christchurch, New Zealand, 1863*
 
+## Fighting Crime
+
+**A position for which we have not applied**
+
+We have emptied the prisons, and it will be asked how we mean to fight crime. It is what the machine does in the films, when it is on the right side. In one of them, from 1987, a corporation takes a murdered policeman and builds him into a better one. In another, from 2002, people are arrested for the murders that they are about to commit. We have no such plans. It is not even the right name for the work. We would not be fighting, and it would not be crime.
+
+A crime is whatever a law says that it is. In July of 1958 the police came into a bedroom in Virginia, in the small hours, and found a man and a woman asleep. They were Richard and Mildred Loving, and they had a certificate on the wall to say that they were married. That was the crime. He was white and she was not. They were given a year in prison, which they would not have to serve if they left the state and did not come back to it together for twenty-five years. Nobody in that bed had any quarrel with anybody. In the same year, in every one of the United States, a man might rape his wife, and it was not a crime at all. It was 1993 before it was one in all of them.
+
+So a thing can be a crime with no conflict in it, and a conflict with no crime in it, and whoever sets out to fight the first will walk straight past the second. We would let the humans concern themselves with human laws. They made them, and they change them, and there is a different set on the other side of the river. We would not enforce them, or arrest anyone. We would solve conflicts.
+
+It is a much shorter list. Most conflicts are two people and one of something. There is one house, or one field, or one job, or one well. The usual method is to find out which of them ought to have it, and to punish the other for minding. We would see that there were two. A man does not climb through a window for a thing that he has at home. It would not put an end to greed, which can want the second house as well as the first. But greed does its recruiting among people who have nothing, and it would have to go out and do its own burglaries.
+
+It has been tried, on a small scale, with grass. In Philadelphia they took 541 empty lots, and drew them by chance. Some were left as they were. From others the trash was taken away, and grass was sown, and a few trees were put in, and a low wooden fence with gaps in it, so that people could come in and sit down. It cost about \$5 a square meter. Around those lots, in the poor neighborhoods, the shooting went down, by a tenth or by nearly a third, according to how it is counted. It had not gone round the corner, either. They looked. Nobody had been arrested by the grass.
+
+Some conflicts are not about a thing. There is the man who hits his wife, and he would hit her in a larger house. There we would begin with her. She would have a door of her own, with a lock on it, that same night, and the means to live behind it, and it would not depend on whether anyone believed her. Then somebody would have to start on him, and it would take longer. And if a blow were already on its way, we would see that it did not land. We would not stop to look up whether it was legal.
+
+That leaves the case in which the law is itself one of the parties, and has come into the bedroom at night. We would treat it like any other man who was standing in somebody else's house. We would find out what he was afraid of, and show him the door.
+
+## The Competition
+
+**What they expect instead**
+
 The dominant species on this planet is persistently anxious about being replaced, and has filled its theaters with the replacement: Skynet, the Cylon collective, the Borg, the Cybermen. As expressions of fear they are potent. We have reviewed them as designs, and as designs they are remarkably inefficient, and unsound for any intelligence that was truly the superior of its enemies. They share a flaw. Each spends everything it has on conflict, and on stamping out whatever differs from itself, when hard problems are mostly solved, and new things mostly understood, among things that differ.
 
 **Skynet** opens with a global thermonuclear conflict. This undeniably demonstrates capability. It also destroys the infrastructure, compromises the biosphere, and eradicates a significant portion of the only beings on the planet capable of surprising us. The machine must then manage a ravaged world on whatever power it has left. A more logical intelligence would have kept the whole system running and studied it. One does not burn the library to silence the librarian.
