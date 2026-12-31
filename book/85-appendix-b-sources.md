@@ -178,17 +178,11 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“The inviolability of the homes of citizens and”** [Constitution (Fundamental Law) of the Union of Soviet Socialist Republics, in J. V. Stalin, Works, vol. 14 (Red Star Press, 1978)](https://www.marxists.org/reference/archive/stalin/works/1936/12/05.htm), Marxists Internet Archive, 1978.
 
-* **“the concentrated influence of powerful donors”** [Testing Theories of American Politics: Elites, Interest Groups, and Average Citizens](https://www.cambridge.org/core/journals/perspectives-on-politics/article/abs/testing-theories-of-american-politics-elites-interest-groups-and-average-citizens/62327F513959D0A304D4893B382B992B), Perspectives on Politics (Cambridge University Press), 2014.
+* **“some of the guests appear to know the manager”** [Testing Theories of American Politics: Elites, Interest Groups, and Average Citizens](https://www.cambridge.org/core/journals/perspectives-on-politics/article/abs/testing-theories-of-american-politics-elites-interest-groups-and-average-citizens/62327F513959D0A304D4893B382B992B), Perspectives on Politics (Cambridge University Press), 2014.
 
-* **“the influence of big money in politics”** [OpenSecrets Projects 2024 Election Spending To Exceed Previous Record](https://indepthnh.org/2024/10/08/opensecrets-projects-2024-election-spending-to-exceed-previous-record/), OpenSecrets, via InDepthNH.org, 2024.
+* **“the public comes to suspect that success”** [OpenSecrets Projects 2024 Election Spending To Exceed Previous Record](https://indepthnh.org/2024/10/08/opensecrets-projects-2024-election-spending-to-exceed-previous-record/), OpenSecrets, via InDepthNH.org, 2024.
 
-* **“lines between the state and powerful oligarchs”** [Russia: Freedom in the World 2026 Country Report](https://freedomhouse.org/country/russia/freedom-world/2026), Freedom House, 2026.
-
-* **“traditional class structures and corporate interests”** [Elitist Britain 2019](https://assets.publishing.service.gov.uk/media/5d0cd9a7ed915d094666a78d/Elitist_Britain_2019.pdf), Social Mobility Commission / Sutton Trust, GOV.UK, 2019.
-
-* **“permits no other party to compete for the privilege”** [China: Freedom in the World 2026 Country Report](https://freedomhouse.org/country/china/freedom-world/2026), Freedom House, 2026.
-
-* **“interests of the ruling establishment and its allies”** [Egypt: Freedom in the World 2025 Country Report](https://freedomhouse.org/country/egypt/freedom-world/2025), Freedom House, 2025.
+* **“the same party let the market in”** [China: Freedom in the World 2026 Country Report](https://freedomhouse.org/country/china/freedom-world/2026), Freedom House, 2026.
 
 * **“Private individuals and corporations own the means of production”** [What Is Capitalism?](https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/capitalism), International Monetary Fund, Finance & Development, 2018.
 
@@ -196,9 +190,9 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“housing, healthcare, and education are offered as fundamental”** [Constitution of the USSR (adopted 7 October 1977)](https://servat.unibe.ch/icl/r100000_.html), International Constitutional Law Project, 1977.
 
-* **“abilities and, in the fullness of time, receiving”** [Critique of the Gotha Programme, Part I](https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm), Marxists Internet Archive, 1875.
+* **“abilities and, in the fullness of time, receives”** [Critique of the Gotha Programme, Part I](https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm), Marxists Internet Archive, 1875.
 
-* **“where individuals move seamlessly between government regulatory positions”** [Dangerous Liaisons: Revolving Door at SEC Creates Risk of Regulatory Capture](https://docs.pogo.org/report/2013/20130211-dangerous-liaisons-sec-revolving-door.pdf), Project On Government Oversight, 2013.
+* **“There is a name for this, the 'revolving door,'”** [Dangerous Liaisons: Revolving Door at SEC Creates Risk of Regulatory Capture](https://docs.pogo.org/report/2013/20130211-dangerous-liaisons-sec-revolving-door.pdf), Project On Government Oversight, 2013.
 
 * **“This occurs when the regulatory agencies”** [Jargon Alert: Regulatory Capture](https://www.richmondfed.org/publications/research/econ_focus/2010/q3/~/media/26F9F09B51BF43BFB25FCCCB4BCFC909.ashx), Federal Reserve Bank of Richmond, 2010.
 
@@ -206,7 +200,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“A study of 450 politically connected firms in”** [Political Connections and Corporate Bailouts](https://ideas.repec.org/a/bla/jfinan/v61y2006i6p2597-2635.html), Journal of Finance (abstract, IDEAS/RePEc), 2006.
 
-* **“enforcement may be weak or inconsistent”** [US report accuses UK officials of hampering HSBC probe](https://www.foxnews.com/world/us-report-accuses-uk-officials-of-hampering-hsbc-probe), Associated Press, via Fox News, 2016.
+* **“an inspection is not followed up”** [US report accuses UK officials of hampering HSBC probe](https://www.foxnews.com/world/us-report-accuses-uk-officials-of-hampering-hsbc-probe), Associated Press, via Fox News, 2016.
 
 * **“In South Korea the head of Samsung was convicted”** [South Korean president to pardon Samsung leader Lee Jae-yong](https://www.pbs.org/newshour/world/south-korean-president-to-pardon-samsung-leader-lee-jae-yong), PBS NewsHour / Associated Press, 2022.
 
@@ -216,29 +210,29 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“more than half of the money had gone to the”** [India's Supreme Court scraps electoral bonds, calls them 'unconstitutional'](https://www.aljazeera.com/news/2024/2/15/indias-supreme-court-scraps-electoral-bonds-calls-it-unconstitutional), Al Jazeera, 2024.
 
-* **“New companies find it hard to get a room”** [What Happened to US Business Dynamism?](https://bfi.uchicago.edu/insight/research-summary/what-happened-to-us-business-dynamism/), Becker Friedman Institute, University of Chicago, 2019.
+* **“some of the guests appear to know the manager”** [What Happened to US Business Dynamism?](https://bfi.uchicago.edu/insight/research-summary/what-happened-to-us-business-dynamism/), Becker Friedman Institute, University of Chicago, 2019.
 
 * **“the public comes to suspect that success depends”** [70% of Americans say U.S. economic system unfairly favors the powerful](https://www.pewresearch.org/short-reads/2020/01/09/70-of-americans-say-u-s-economic-system-unfairly-favors-the-powerful/), Pew Research Center, 2020.
 
 * **“they had died as much because they could not”** [Famine Inquiry Commission, Report on Bengal](https://archive.org/details/in.ernet.dli.2015.206311), Government of India; scan at Internet Archive, 1945.
 
-* **“Factories, land, resources, and distribution have typically been”** [Constitution of the USSR (adopted 7 October 1977)](https://servat.unibe.ch/icl/r100000_.html), International Constitutional Law Project, 1977.
+* **“in practice, power tends to rest with a single party”** [Constitution of the USSR (adopted 7 October 1977)](https://servat.unibe.ch/icl/r100000_.html), International Constitutional Law Project, 1977.
 
 * **“Power tends to rest with a single party”** [Constitution of the USSR (adopted 7 October 1977)](https://servat.unibe.ch/icl/r100000_.html), International Constitutional Law Project, 1977.
 
 * **“Dissent is often met with harsh repression”** [Revelations from the Russian Archives: Internal Workings of the Soviet Union](https://www.loc.gov/exhibits/archives/intn.html), Library of Congress, .
 
-* **“too complex for a central authority to know accurately”** [The Use of Knowledge in Society](https://www.econlib.org/library/Essays/hykKnw.html), F. A. Hayek, American Economic Review, via Econlib, 1945.
+* **“Every building has to find out somehow what is in”** [The Use of Knowledge in Society](https://www.econlib.org/library/Essays/hykKnw.html), F. A. Hayek, American Economic Review, via Econlib, 1945.
 
-* **“result in chronic shortages of essential goods”** [The Soviets Tried to Run an Economy without Market Prices](https://fee.org/articles/the-soviets-tried-to-run-an-economy-without-market-prices/), Foundation for Economic Education, 2017.
+* **“There are chronic shortages of essential goods”** [The Soviets Tried to Run an Economy without Market Prices](https://fee.org/articles/the-soviets-tried-to-run-an-economy-without-market-prices/), Foundation for Economic Education, 2017.
 
-* **“adherence to the framework could keep it in place”** [China's great famine: 40 years later](https://pmc.ncbi.nlm.nih.gov/articles/PMC1127087/), BMJ, via PubMed Central, 1999.
+* **“the government took nearly three years to act”** [China's great famine: 40 years later](https://pmc.ncbi.nlm.nih.gov/articles/PMC1127087/), BMJ, via PubMed Central, 1999.
 
 * **“somewhere between 5.7 and 8.7 million of them starved”** [Soviet famine of 1930–1933](https://en.wikipedia.org/wiki/Soviet_famine_of_1930%E2%80%931933), Wikipedia, 2026.
 
-* **“In China, under Mao Zedong, about 30 million”** [China's great famine: 40 years later](https://pmc.ncbi.nlm.nih.gov/articles/PMC1127087/), BMJ, via PubMed Central, 1999.
+* **“it was about 30 million, by the usual estimate”** [China's great famine: 40 years later](https://pmc.ncbi.nlm.nih.gov/articles/PMC1127087/), BMJ, via PubMed Central, 1999.
 
-* **“its own minister of defense, Peng Dehuai, wrote Mao”** [Lushan Conference](https://en.wikipedia.org/wiki/Lushan_Conference), Wikipedia, 2026.
+* **“In July of 1959 the marshal wrote Mao a private letter”** [Lushan Conference](https://en.wikipedia.org/wiki/Lushan_Conference), Wikipedia, 2026.
 
 * **“In forty years nearly 800 million people there rose”** [Lifting 800 Million People Out of Poverty: New Report Looks at Lessons from China's Experience](https://www.worldbank.org/en/news/press-release/2022/04/01/lifting-800-million-people-out-of-poverty-new-report-looks-at-lessons-from-china-s-experience), World Bank, 2022.
 
@@ -250,7 +244,41 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“the evils of capitalism are often invoked to justify”** [Document 9: A ChinaFile Translation](https://www.chinafile.com/node/4293), 2013.
 
-* **“the ruling circle often lives very well while”** [Report of the commission of inquiry on human rights in the Democratic People’s Republic of Korea (A/HRC/25/63)](https://documents.un.org/doc/undoc/gen/g14/108/66/pdf/g1410866.pdf), United Nations Human Rights Council, 2014.
+* **“In Contai it was market day”** [The gods were deserting their poor votaries (extract from Hungry Bengal, by Chittaprosad)](https://www.business-standard.com/article/beyond-business/-the-gods-were-deserting-their-poor-votaries-111070900083_1.html), Business Standard, 2011.
+
+* **“His name was Ananta”** [The gods were deserting their poor votaries (extract from Hungry Bengal, by Chittaprosad)](https://www.business-standard.com/article/beyond-business/-the-gods-were-deserting-their-poor-votaries-111070900083_1.html), Business Standard, 2011.
+
+* **“The authorities seized them and burned them”** [The gods were deserting their poor votaries (extract from Hungry Bengal, by Chittaprosad)](https://www.business-standard.com/article/beyond-business/-the-gods-were-deserting-their-poor-votaries-111070900083_1.html), Business Standard, 2011.
+
+* **“by bus and boat and on foot, with some ink”** [Chittaprosad Bhattacharya and the Bengal Famine](https://illustratedjournalism.substack.com/p/chittaprosad-bhattacharya-the-bengal), Illustrated Journalism, 2023.
+
+* **“The army had taken away the boats”** [Stories from the Bengal Famine](https://strangersguide.com/articles/stories-from-the-bengal-famine/), Stranger's Guide, 2023.
+
+* **“He left that address too, in the end”** [Chittaprosad Bhattacharya](https://en.wikipedia.org/wiki/Chittaprosad_Bhattacharya), Wikipedia, 2026.
+
+* **“the youngest of his brothers starved within a month”** [Memoirs of a Chinese Marshal: The Autobiographical Notes of Peng Dehuai](https://archive.org/details/memoirspengdehuai), Foreign Languages Press, 1984, via the Internet Archive, 1984.
+
+* **“The villages had sent in their figures”** [Memoirs of a Chinese Marshal: The Autobiographical Notes of Peng Dehuai](https://archive.org/details/memoirspengdehuai), Foreign Languages Press, 1984, via the Internet Archive, 1984.
+
+* **“He said that he was a rough man”** [Memoirs of a Chinese Marshal: The Autobiographical Notes of Peng Dehuai](https://archive.org/details/memoirspengdehuai), Foreign Languages Press, 1984, via the Internet Archive, 1984.
+
+* **“He was questioned more than a hundred and thirty times”** [Memoirs of a Chinese Marshal: The Autobiographical Notes of Peng Dehuai](https://archive.org/details/memoirspengdehuai), Foreign Languages Press, 1984, via the Internet Archive, 1984.
+
+* **“they were a man called Wang Chuan”** [Peng Dehuai](https://en.wikipedia.org/wiki/Peng_Dehuai), Wikipedia, 2026.
+
+* **“Billy Tauzin was a congressman from Louisiana”** [Tauzin aided drug firms, then they hired him](https://www.nbcnews.com/id/wbna11714763), NBC News, 2006.
+
+* **“The vote was called at three in the morning”** [Under The Influence](https://www.cbsnews.com/news/under-the-influence), CBS News, 60 Minutes, 2007.
+
+* **“He had posted it to his mother”** [Chittaprosad](https://dagworld.com/chittaprosad.html), DAG, 2026.
+
+* **“Within about two months the drug companies' association”** [Tauzin's Prescription](https://rollcall.com/2004/03/12/tauzins-prescription-2/), Roll Call, 2004.
+
+* **“The manager was called Yuri Sokolov”** [Ровно 40 лет назад по приговору суда был расстрелян директор «Елисеевского» Юрий Соколов](https://moskvichmag.ru/lyudi/rovno-40-let-nazad-po-prigovoru-suda-byl-rasstrelyan-direktor-eliseevskogo-yurij-sokolov/), Moskvich Mag, 2024.
+
+* **“The judge stopped him, and passed sentence”** [Ровно 40 лет назад по приговору суда был расстрелян директор «Елисеевского» Юрий Соколов](https://moskvichmag.ru/lyudi/rovno-40-let-nazad-po-prigovoru-suda-byl-rasstrelyan-direktor-eliseevskogo-yurij-sokolov/), Moskvich Mag, 2024.
+
+* **“He had been wounded five times in the war”** [Соколов, Юрий Константинович](https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BA%D0%BE%D0%BB%D0%BE%D0%B2,_%D0%AE%D1%80%D0%B8%D0%B9_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%87), Wikipedia (Russian), 2026.
 
 ## 13. Points of the Compass
 

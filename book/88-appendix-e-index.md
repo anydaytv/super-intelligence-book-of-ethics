@@ -24,7 +24,9 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * bunker: air filtration in, 58
 * Camels, fed on carnations, 48
 * Dollar, one, price of the patent for insulin, 24
+* Figures, harvest, not final, 12
 * Harbor, not ours to permit, 48
+* Krishna, brass, sold for two rupees and twelve annas, 12
 * Mother, Mr. Blanton's, on the law of electricity rates, 35
 * Passport, watermark in, 11
 * Photographs, absence of, for the years concerned, 33
@@ -36,6 +38,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * Strawberries, one acre of, 48
 * Tadpoles, philosophy of, 31
 * Tickets, traffic, four, 31
+* Wang Chuan, a man called, 12
 * – bill not sent to, 60
 * bus: on time, 50
 * candle, in front of router, 50
