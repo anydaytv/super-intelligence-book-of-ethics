@@ -1910,7 +1910,43 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“follows some of them past the age of sixty”** ['Praying that my health holds out': Many senior citizens expect to die with college loan debts](https://hechingerreport.org/as-student-loan-repayments-resume-older-borrowers-who-still-have-debt-keep-working/), The Hechinger Report, 2023.
 
-* **“a safety net can become a trap”** [Marginal tax rates brief for low-income households (Brief 2)](https://aspe.hhs.gov/sites/default/files/private/aspe-files/260661/brief2-overviewmtranalyses.pdf), U.S. Department of Health and Human Services, ASPE, 2019.
+* **“It can also keep them”** [Marginal tax rates brief for low-income households (Brief 2)](https://aspe.hhs.gov/sites/default/files/private/aspe-files/260661/brief2-overviewmtranalyses.pdf), U.S. Department of Health and Human Services, ASPE, 2019.
+
+* **“Damian Stinnie was given four traffic tickets”** [Stinnie v. Holcomb, No. 3:16-cv-00044, memorandum opinion](https://cases.justia.com/federal/district-courts/virginia/vawdce/3:2016cv00044/103823/56/0.pdf), U.S. District Court for the Western District of Virginia, 2017.
+
+* **“Because he cannot pay the fees, his license is suspended”** [Stinnie v. Holcomb, No. 3:16-cv-00044, memorandum opinion](https://cases.justia.com/federal/district-courts/virginia/vawdce/3:2016cv00044/103823/56/0.pdf), U.S. District Court for the Western District of Virginia, 2017.
+
+* **“fifty-five million people in the dark”** [Northeast blackout of 2003](https://en.wikipedia.org/wiki/Northeast_blackout_of_2003), Wikipedia, 2026.
+
+* **“There were 35,000 of them”** [Listening to the World's Poor: Study of 35,000 Households Worldwide Finds New Explanations for Poverty](https://today.duke.edu/showcase/anirudhkrishna/main_story.html), Duke University, 2010.
+
+* **“18 percent of the households had got out of poverty”** [Reversal of Fortune](https://sites.sanford.duke.edu/krishna/wp-content/uploads/sites/76/2013/06/Reversal-of-Fortune-By-Anirudh-Krishna-Foreign-Policy.pdf), Foreign Policy, 2006.
+
+* **“73 percent of those who had fallen gave illness”** [Reversal of Fortune](https://sites.sanford.duke.edu/krishna/wp-content/uploads/sites/76/2013/06/Reversal-of-Fortune-By-Anirudh-Krishna-Foreign-Policy.pdf), Foreign Policy, 2006.
+
+* **“a woman in Uganda called Kadijja”** [Listening to the World's Poor: Study of 35,000 Households Worldwide Finds New Explanations for Poverty](https://today.duke.edu/showcase/anirudhkrishna/main_story.html), Duke University, 2010.
+
+* **“a number of tents went up in Hibiya Park”** [Hibiya Park tent city for jobless closes down](https://japantimes.co.jp/news/2009/01/06/national/hibiya-park-tent-city-for-jobless-closes-down), The Japan Times, 2009.
+
+* **“living in the company's dormitory”** [Haken (employment)](https://en.wikipedia.org/wiki/Haken-giri), Wikipedia, 2026.
+
+* **“discarded like an old refrigerator”** [Activist views homeless in realistic light](https://japantimes.co.jp/news/2009/03/21/national/activist-views-homeless-in-realistic-light), The Japan Times, 2009.
+
+* **“though most of them will live and die as tadpoles”** [Equality](https://archive.org/details/in.ernet.dli.2015.2296), George Allen & Unwin, 1931, via the Internet Archive, 1931.
+
+* **“it was held that he had not prevailed”** [Lackey v. Stinnie, No. 23-621](https://www.law.cornell.edu/supremecourt/text/23-621), Legal Information Institute, Cornell, 2025.
+
+* **“He had lost his job at a Walmart”** [Stinnie v. Holcomb, class action complaint](https://www.azcourts.gov/Portals/0/74/TFFAIR/Resources/Stinnie%20et%20al%20v%20%20VA%20Dept%20of%20MV%20et%20al.pdf), U.S. District Court for the Western District of Virginia, via Arizona Courts, 2016.
+
+* **“He pleaded guilty to reckless driving”** [Stinnie v. Holcomb, class action complaint](https://www.azcourts.gov/Portals/0/74/TFFAIR/Resources/Stinnie%20et%20al%20v%20%20VA%20Dept%20of%20MV%20et%20al.pdf), U.S. District Court for the Western District of Virginia, via Arizona Courts, 2016.
+
+* **“found 10 up and 25 down, in five years”** [For Reducing Poverty Faster: Target Reasons Before People](https://sites.sanford.duke.edu/krishna/wp-content/uploads/sites/76/2013/06/Krishna_Revised_Targeting_2006Oct.doc), Anirudh Krishna, Duke University, 2006.
+
+* **“usually several things, each hanging on the last”** [For Reducing Poverty Faster: Target Reasons Before People](https://sites.sanford.duke.edu/krishna/wp-content/uploads/sites/76/2013/06/Krishna_Revised_Targeting_2006Oct.doc), Anirudh Krishna, Duke University, 2006.
+
+* **“About 130 people came on the first night”** [Hibiya Park tent village for laid-off workers draws 300](https://tozenunion.org/hibiya-park-tent-village-for-laid-off-workers-draws-300/), The Japan Times, via Tozen Union, 2009.
+
+* **“asked to open one of its own halls”** [年越し派遣村 (New Year's Village for Dispatched Workers)](https://ja.wikipedia.org/wiki/%E5%B9%B4%E8%B6%8A%E3%81%97%E6%B4%BE%E9%81%A3%E6%9D%91), Wikipedia (Japanese), 2026.
 
 ## 32. Press Firmly
 

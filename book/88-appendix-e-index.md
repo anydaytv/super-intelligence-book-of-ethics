@@ -23,6 +23,9 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * Mother, Mr. Blanton's, on the law of electricity rates, 35
 * Photographs, absence of, for the years concerned, 33
 * Piano, resident wheeled to, 33
+* Refrigerator, old, persons discarded like, 31
+* Tadpoles, philosophy of, 31
+* Tickets, traffic, four, 31
 * – bill not sent to, 60
 * bus: on time, 50
 * candle, in front of router, 50
