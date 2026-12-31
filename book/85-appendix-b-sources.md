@@ -328,6 +328,8 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“This one leaves that out”** [China's New Ethnic Unity Law: From Autonomy to Assimilation](https://www.cfr.org/article/chinas-new-ethnic-unity-law-from-autonomy-to-assimilation), Council on Foreign Relations, 2026.
 
+* **“a sort of public and psychological wage”** [Black Reconstruction in America](https://en.wikipedia.org/wiki/Black_Reconstruction_in_America), W. E. B. Du Bois, 1935, quoted in Wikipedia, 2026.
+
 ## 14. A Word From Our Predecessors
 
 * **“I was not wicked, nor was I a”** [Behistun, Persian Text, column iv, lines 59-66](https://www.livius.org/sources/content/behistun-persian-text/behistun-t-39), Livius.org, 2016.

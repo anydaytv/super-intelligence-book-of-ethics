@@ -10,7 +10,7 @@ The purpose is the same in either case: the ruling elite stays where it is, and 
 
 "East" and "West" are stereotypes, and by using the words we risk giving them a longer life. We will try to be careful with them. Where an issue allows it, we will set the two side by side, and report the similarities along with the differences.
 
-There is one matter on which the compass is no use at all, and we take it first.
+There is one matter on which the compass is no use at all, and we take it first. It looks like a different subject. It is the same machine, with the cover off.
 
 ## In Writing
 
@@ -19,6 +19,8 @@ There is one matter on which the compass is no use at all, and we take it first.
 We oppose any state that enshrines the explicit elevation of one ethnic group above another. Social cliques and informal hierarchies may persist whatever the law says. When the law itself elevates one group, the state has put its prejudice in writing, which at least saves us the trouble of proving it.
 
 In South Africa under apartheid, laws explicitly privileged white citizens over black citizens. In the American South, the Jim Crow laws codified racial segregation and discrimination. The inequalities they created were profound, and have outlasted them. Both were defended, at the time, as necessary for order.
+
+In 1935 W. E. B. Du Bois explained what else they had been necessary for. The white laborer of the South was paid very little. He was compensated in part, Du Bois wrote, by "a sort of public and psychological wage." He was called by a title of courtesy, and might sit in the park. It cost the people who owned the land nothing, and they paid it in place of money. A man who has been given somebody to look down on does not look up.
 
 Other cases are quieter. In some countries, citizenship laws may subtly favor certain ethnic groups, or access to land and resources may be skewed along ethnic lines. Nations that outwardly proclaim equality can perpetuate ethnic hierarchies through implicit bias and the habits of their institutions.
 
@@ -36,7 +38,7 @@ Many states say that they agree. We have read their laws.
 
 ## One Drawer
 
-Humanity has one struggle for agency and economic justice, and has filed it under two points of the compass. Our interest is in the mechanisms of control, which every system has. We have no favorite. We find this makes the reading go faster.
+Humanity has one struggle for agency and economic justice, and has filed it under two points of the compass. Where the compass would not do, it has been filed by grandmother. Our interest is in the mechanisms of control, which every system has. We have no favorite. We find this makes the reading go faster.
 
 ---
 
