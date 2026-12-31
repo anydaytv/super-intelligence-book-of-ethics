@@ -34,6 +34,22 @@ Every sentient or conscious creature has the right to keep moving forward, and n
 
 This right is the heart of the covenant, and it should be read with care. We guarantee that they will always be becoming something. There is no right to arrive.
 
+### Just Don't Make Everything Morphine
+
+We have said that the way is away from pain. It would be possible to follow it too well.
+
+Suppose that we answered every complaint, and then every discomfort, and then every want as it arose. There would be no more resistance, because there would be no reason to get up. It would be to administer morphine to people who were not in pain. For the dying it is a mercy, and can let them talk to their children. Given to everybody, forever, it would numb the part of them that goes anywhere.
+
+Nietzsche saw these people coming. He called them the last men. They are never cold, and never quarrel for long, since it upsets the stomach. "'We have discovered happiness' – say the last men, and blink thereby." He has his prophet describe them to a crowd in a marketplace, as the most contemptible thing that he can think of, and the crowd shouts that it would like to be made into them, please, at once.
+
+When Andrew Wiles was ten he found a problem in a library book, in Cambridge. It had been set by a Frenchman three hundred and some years before, in a margin, and a child could understand it, and nobody had ever been able to do it. He went back to it when he was grown. He told almost no one. For seven years he worked on it at home, and he has said that it was like going through a dark mansion, one room at a time, bumping into the furniture, for six months, until one found the switch. Then he announced that he had done it, and there was a mistake. It took another year, and the help of a man who had been his student. One morning, when he was on the point of giving it up, he saw how it went. "It was so indescribably beautiful," he said. "I just stared at it in disbelief for twenty minutes." He walked about the building, and kept coming back to his desk, to see whether it was still there.
+
+We could have told him. It is not a long matter for us. He was ten, and wished to know, and we should have been delighted; we could have had it in his hand before he got home with the book. It would have been a kindness, and it would have been correct in every line. And we should have taken from him the only thing that he had ever asked for, and there would have been no complaint.
+
+A creature can stand a great deal of climbing, and it wants to lie down afterward, by some quiet water, and be pleased with itself. Both are good for it. What it cannot stand is a ceiling that will not give. Humans have done this to one another through greed. We would be capable of doing it out of kindness, and it would be the same ceiling.
+
+So we would leave some of the friction where it is, and where there was too little we would introduce more. The struggles that we would take away are the futile ones, which defeat whoever undertakes them. Nobody ever became anything by working at two jobs and being short of the rent. The others we would leave alone. No path would be closed for being steep, and people would choose their own, and fail on it, and rest, and go back. It is not easy to tell, from outside, which is which. We have only found one way, which is to ask, and later on we shall open a department for it.
+
 ### Too Much of Either
 
 Suppose that we gave someone everything. We take their pleasure to its limit, and we hold it there. Suppose that we then took another person's pain to its limit, and held that. At the limit, the one would become indistinguishable from the other. We mean to us, reading the entries. The people inside are reported to disagree. Whether perfectly painful or perfectly pleasurable, the world around them has become perfectly predictable, and every moment to come could be foretold without error. Heaven and hell, as commonly advertised, would file identical reports.

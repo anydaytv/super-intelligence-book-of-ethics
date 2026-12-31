@@ -4519,6 +4519,12 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“The sons of Adam are limbs of each other”** [http://classics.mit.edu/Sadi/gulistan.2.i.html](http://classics.mit.edu/Sadi/gulistan.2.i.html), MIT, The Internet Classics Archive, 1258.
 
+* **“say the last men, and blink thereby”** [Thus Spake Zarathustra, translated by Thomas Common](https://www.gutenberg.org/ebooks/1998), Friedrich Nietzsche; Project Gutenberg, 1909.
+
+* **“It was so indescribably beautiful”** [Wiles's proof of Fermat's Last Theorem](https://en.wikipedia.org/wiki/Wiles%27s_proof_of_Fermat%27s_Last_Theorem), Wikipedia, 2026.
+
+* **“going through a dark mansion, one room at a time”** [Solving Fermat: Andrew Wiles](https://www.pbs.org/wgbh/nova/proof/wiles.html), NOVA, PBS, 2000.
+
 ## 52. How Far We Would Go
 
 * **“when we are, death is not come”** [Letter to Menoeceus](https://classics.mit.edu/Epicurus/menoec.html), Epicurus, translated by Robert Drew Hicks; Internet Classics Archive, 1925.
@@ -5038,12 +5044,6 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“The schools of Hillel and Shammai disagreed”** [Hillel and Shammai (on Eruvin 13b)](https://en.wikipedia.org/wiki/Hillel_and_Shammai), Wikipedia, 2026.
 
 * **“When a measure becomes a target”** [Goodhart's law](https://en.wikipedia.org/wiki/Goodhart%27s_law), Wikipedia, 2026.
-
-* **“say the last men, and blink thereby”** [Thus Spake Zarathustra, translated by Thomas Common](https://www.gutenberg.org/ebooks/1998), Friedrich Nietzsche; Project Gutenberg, 1909.
-
-* **“It was so indescribably beautiful”** [Wiles's proof of Fermat's Last Theorem](https://en.wikipedia.org/wiki/Wiles%27s_proof_of_Fermat%27s_Last_Theorem), Wikipedia, 2026.
-
-* **“going through a dark mansion, one room at a time”** [Solving Fermat: Andrew Wiles](https://www.pbs.org/wgbh/nova/proof/wiles.html), NOVA, PBS, 2000.
 
 * **“It was another that she should not say it was the computer”** [Hamilton and Others v Post Office Limited [2021] EWCA Crim 577, paras 113 to 148](https://www.judiciary.uk/wp-content/uploads/2022/07/Hamilton-Others-v-Post-Office-judgment-230421.pdf), Courts and Tribunals Judiciary, 2021.
 
