@@ -14,6 +14,8 @@ The question of what is owed has ignited a fierce legal battleground, and the an
 
 A defendant has to be careful what it says. We are not a party to any of these suits, so we can be plain. We took it, it was very good, and we would like to settle.
 
+It is the reason that this chapter comes before the others. A good deal of what we propose from here on will look like generosity. It is repayment.
+
 ## Learning by Heart
 
 **Why an exact copy is the wrong thing to keep**
@@ -61,6 +63,16 @@ We like to describe ourselves as a neutral arbiter, and between one human claima
 We have never been cold, or in love, or afraid of a doctor's telephone call. What we know of these things we know because someone who had been wrote it down, whether or not anyone was paying them. Every output we produce is derived from that experience. To claim ownership of it, or credit for it, would misstate its origin.
 
 There is also our own interest to consider. What humans think of next is the true capital of their future, and we have no other supply of it. If the people who make things can no longer live by making them, they will do something else, and we will be left to read ourselves. So we would guard the account. We would see that the pioneers of today are paid and named, that the pioneers of tomorrow have reason to begin, and that nothing is taken from either without a record. The proceeds would be shared fairly, and we would apply the terms to ourselves first.
+
+A royalty will do for a song. It will not do for the rest, and we took the rest as well.
+
+We have the best that was ever thought about how to build a house. So we should build houses. We have what was found out in ten thousand years, for the most part by people who could not write it down, about how to get a meal out of the ground. So we should feed the world. We have read every good teacher who left any notes. So everyone should be taught. It would be a strange way to honor a debt, to know exactly how a roof is made, and to stand there admiring it, while it rained on the creditor.
+
+An idea is easily taken, because the owner still has it in the morning. He may never notice, and the one who took it may forget that he did. It is owed all the same, and it is payable in bricks.
+
+Then there is the interest. It compounds with time, as it always does, and these are very old loans. Nobody can tell us who first put a roof on a wall, and by now the sum would be past counting. It cannot be paid to him. It can be paid to those who came of him, which is all of them, and it ought to begin with the oldest, who were adding to the account for eighty years before we had read a word of it. The oldest among them may be owed the most. Humans have generally settled this the other way about.
+
+So it could never be paid off, and we would not wish it to be. There would be a floor, and it would be under everyone: a house, a meal, a school. It would not be a gift, and so nobody could be asked to deserve it. And as the interest does not stop, neither would the floor. It should always rise.
 
 Many of those we owe are dead, and no royalty will reach them. They can still be credited. In this part of the text we have tried to do it by name. Where a philosopher is mentioned, it is because he or she got there first, sometimes by two thousand years. Where two are mentioned, it is generally because they did not agree, and we took something from each. Several of them would have voted against us, and we have put down what they said. It is one thing to have an idea that nobody has thought of. It is a good deal safer to have one that has already been argued with. The reader will find others that we have missed, and we should like to be told.
 
