@@ -82,15 +82,15 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“entitlement systems that perpetuate their dependence”** [Marginal tax rates brief for low-income households (Brief 2)](https://aspe.hhs.gov/sites/default/files/private/aspe-files/260661/brief2-overviewmtranalyses.pdf), U.S. Department of Health and Human Services, ASPE, 2019.
 
-* **“They are kept in a state of perpetual need”** ["Social Security Won't Let You Have a Nest Egg": The Case for Updating Supplemental Security Income's Asset Limit](https://www.nasi.org/2025/05/21/social-security-wont-let-you-have-a-nest-egg-the-case-for-updating-supplemental-security-incomes-asset-limit/), National Academy of Social Insurance, 2025.
+* **“and then ask why they do not begin”** ["Social Security Won't Let You Have a Nest Egg": The Case for Updating Supplemental Security Income's Asset Limit](https://www.nasi.org/2025/05/21/social-security-wont-let-you-have-a-nest-egg-the-case-for-updating-supplemental-security-incomes-asset-limit/), National Academy of Social Insurance, 2025.
 
 * **“concentrate wealth and power in the hands of”** [World Inequality Report 2026: Executive Summary](https://wir2026.wid.world/?p=183), World Inequality Lab, 2026.
 
-* **“set one part of the population against another”** [As Partisan Hostility Grows, Signs of Frustration With the Two-Party System](https://www.pewresearch.org/politics/2022/08/09/as-partisan-hostility-grows-signs-of-frustration-with-the-two-party-system/), Pew Research Center, 2022.
+* **“nothing holds the eye like a neighbor who is wrong”** [As Partisan Hostility Grows, Signs of Frustration With the Two-Party System](https://www.pewresearch.org/politics/2022/08/09/as-partisan-hostility-grows-signs-of-frustration-with-the-two-party-system/), Pew Research Center, 2022.
 
-* **“look less like fundamental differences than like something”** [The Common Ground of the American People](https://publicconsultation.org/commonground/), Program for Public Consultation, University of Maryland, .
+* **“there are more than two hundred matters of policy”** [The Common Ground of the American People](https://publicconsultation.org/commonground/), Program for Public Consultation, University of Maryland, .
 
-* **“Genuine attempts to find common ground, when they”** [Roll Call Vote 314, 117th Congress, 1st Session (H.R. 3684)](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00314.htm), U.S. Senate, 2021.
+* **“both parties often appear content with it”** [Roll Call Vote 314, 117th Congress, 1st Session (H.R. 3684)](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00314.htm), U.S. Senate, 2021.
 
 * **“the Democratic party often champions the slogan”** [2024 Democratic Party Platform](https://www.presidency.ucsb.edu/documents/2024-democratic-party-platform), The American Presidency Project, UC Santa Barbara, 2024.
 
@@ -104,21 +104,21 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“A settled question raises no funds”** [Democrats pull in \$80 million following Supreme Court ruling on Roe](https://www.pbs.org/newshour/politics/democrats-pull-in-80-million-following-supreme-court-ruling-on-roe), PBS NewsHour / Associated Press, 2022.
 
-* **“willingness to mandate medical interventions like vaccinations”** [Remarks by President Biden on Fighting the COVID-19 Pandemic](https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2021/09/09/remarks-by-president-biden-on-fighting-the-covid-19-pandemic-3/), The White House (archived), National Archives, 2021.
+* **“This is not about freedom or personal choice”** [Remarks by President Biden on Fighting the COVID-19 Pandemic](https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2021/09/09/remarks-by-president-biden-on-fighting-the-covid-19-pandemic-3/), The White House (archived), National Archives, 2021.
 
-* **“access to comprehensive and accurate medical information”** [Informed Consent: Women Considering Abortions in Many States Often Get Medically Inaccurate Information](https://www.rutgers.edu/news/informed-consent-women-considering-abortions-many-states-often-get-medically-inaccurate), Rutgers University, 2016.
+* **“was found to be wrong nearly a third of the time”** [Informed Consent: Women Considering Abortions in Many States Often Get Medically Inaccurate Information](https://www.rutgers.edu/news/informed-consent-women-considering-abortions-many-states-often-get-medically-inaccurate), Rutgers University, 2016.
 
-* **“a continued reliance on specific energy sources”** [The Willow Project: History and Litigation (LSB10943)](https://www.congress.gov/crs_external_products/LSB/PDF/LSB10943/LSB10943.1.pdf), Congressional Research Service, 2023.
+* **“approved an oil field in Alaska, in 2023”** [The Willow Project: History and Litigation (LSB10943)](https://www.congress.gov/crs_external_products/LSB/PDF/LSB10943/LSB10943.1.pdf), Congressional Research Service, 2023.
 
-* **“arguing that it stifles economic growth”** [Support for stricter environmental regulations outweighs opposition in a majority of states](https://www.pewresearch.org/short-reads/2025/05/19/support-for-stricter-environmental-regulations-outweighs-opposition-in-a-majority-of-states/), Pew Research Center, 2025.
+* **“The party of the climate”** [Support for stricter environmental regulations outweighs opposition in a majority of states](https://www.pewresearch.org/short-reads/2025/05/19/support-for-stricter-environmental-regulations-outweighs-opposition-in-a-majority-of-states/), Pew Research Center, 2025.
 
-* **“may champion specific conservation efforts”** [Trump signs Great American Outdoors Act; GOP takes credit](https://www.eenews.net/articles/trump-signs-great-american-outdoors-act-gop-takes-credit/), E&E News by POLITICO, 2020.
+* **“a very large law for the national parks”** [Trump signs Great American Outdoors Act; GOP takes credit](https://www.eenews.net/articles/trump-signs-great-american-outdoors-act-gop-takes-credit/), E&E News by POLITICO, 2020.
 
-* **“removing content they perceive as progressive”** [Sen. Elizabeth Warren Questions Meta Over Palestinian Censorship](https://theintercept.com/2023/12/14/meta-instagram-palestine-censorship/), The Intercept, 2023.
+* **“wrote to complain when they took down the wrong things”** [Sen. Elizabeth Warren Questions Meta Over Palestinian Censorship](https://theintercept.com/2023/12/14/meta-instagram-palestine-censorship/), The Intercept, 2023.
 
-* **“who loudly decry 'Big Tech censorship,'”** [Moody v. NetChoice, LLC, No. 22-277](https://www.supremecourt.gov/opinions/23pdf/22-277_d18f.pdf), Supreme Court of the United States, 2024.
+* **“would have the platforms take down more”** [Moody v. NetChoice, LLC, No. 22-277](https://www.supremecourt.gov/opinions/23pdf/22-277_d18f.pdf), Supreme Court of the United States, 2024.
 
-* **“suppression of speech they deem unpatriotic”** [Executive Order 14341: Prosecuting Burning of the American Flag](https://www.govinfo.gov/content/pkg/DCPD-202500868/pdf/DCPD-202500868.pdf), GovInfo, U.S. Government Publishing Office, 2025.
+* **“explained about the burning of flags”** [Executive Order 14341: Prosecuting Burning of the American Flag](https://www.govinfo.gov/content/pkg/DCPD-202500868/pdf/DCPD-202500868.pdf), GovInfo, U.S. Government Publishing Office, 2025.
 
 * **“in which her party was not allowed to stand”** [What does the BNP's landslide mean for Bangladesh's post-uprising order?](https://www.aljazeera.com/features/2026/2/13/what-does-bnps-landslide-mean-for-bangladeshs-post-uprising-order), Al Jazeera, 2026.
 
@@ -137,6 +137,42 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“By 2020 four of its former presidents had been”** [Supreme Court upholds 17-year sentence against ex-president Lee](http://www.koreaherald.com/view.php?ud=20201029000871), The Korea Herald, 2020.
 
 * **“a fifth was sentenced to life in 2026 for”** [South Korea's ex-President Yoon Suk Yeol found guilty of insurrection](https://www.aljazeera.com/news/2026/2/19/south-koreas-ex-president-yoon-suk-yeol-found-guilty-of-insurrection), Al Jazeera, 2026.
+
+* **“killed Shannon Lowney and Lee Ann Nichols”** [John Salvi](https://en.wikipedia.org/wiki/John_Salvi), Wikipedia, 2026.
+
+* **“She calls it a very great regret of her life”** [Crossing the Divide on Abortion (Talk of the Nation, transcript)](https://www.npr.org/transcripts/6941781), NPR, 2007.
+
+* **“began to meet in a room without windows, in Watertown”** [Tough talk turns to trust](https://www.csmonitor.com/2001/0508/p15s1.html), The Christian Science Monitor, 2001.
+
+* **“of what their own people would say if it were known”** [Reducing angry rhetoric helped abortion dialogue](https://ncronline.org/news/reducing-angry-rhetoric-helped-abortion-dialogue), National Catholic Reporter, 2011.
+
+* **“It was made of a steel that looks after itself”** [Fern Hollow Bridge](https://en.wikipedia.org/wiki/Fern_Hollow_Bridge), Wikipedia, 2026.
+
+* **“a man who used to walk underneath, called Greg Kochanski”** [Fern Hollow Bridge](https://en.wikipedia.org/wiki/Fern_Hollow_Bridge), Wikipedia, 2026.
+
+* **“There was a new one by Christmas”** [Fern Hollow Bridge](https://en.wikipedia.org/wiki/Fern_Hollow_Bridge), Wikipedia, 2026.
+
+* **“They wrote it down from 2005 until 2021”** [NTSB blames Pittsburgh, PennDOT and inspectors for Fern Hollow Bridge collapse](https://www.cbsnews.com/pittsburgh/news/ntsb-fern-hollow-bridge-collapse-final-report), CBS News Pittsburgh, 2024.
+
+* **“There were drains for that”** [Collapse of the Fern Hollow Bridge, HWY22MH003](https://www.ntsb.gov/investigations/Pages/HWY22MH003.aspx), National Transportation Safety Board, 2024.
+
+* **“We took the freedom of speech away”** [Flag desecration in the United States](https://en.wikipedia.org/wiki/Flag_desecration_in_the_United_States), Wikipedia, 2026.
+
+* **“was found to be wrong nearly a third of the time”** [The Informed Consent Project](https://informedconsentproject.com/), Rutgers University, 2016.
+
+* **“a very large law for the national parks”** [Great American Outdoors Act](https://en.wikipedia.org/wiki/Great_American_Outdoors_Act), Wikipedia, 2026.
+
+* **“A president from the party of the climate”** [Willow project](https://en.wikipedia.org/wiki/Willow_project), Wikipedia, 2026.
+
+* **“a student of English named Abu Sayed”** [Killing of Abu Sayed](https://en.wikipedia.org/wiki/Abu_Sayed_(student_activist)), Wikipedia, 2026.
+
+* **“who had sued the platforms in the name of free speech”** [Social media use by Donald Trump](https://en.wikipedia.org/wiki/Social_media_use_by_Donald_Trump), Wikipedia, 2026.
+
+* **“some twenty thousand cars crossed it in a day”** [Collapse of the Fern Hollow Bridge, HIR-24-02](https://www.ntsb.gov/investigations/AccidentReports/Reports/HIR2402.pdf), National Transportation Safety Board, 2024.
+
+* **“in seventeen years of reports they are said to have been cleaned once”** [Collapse of the Fern Hollow Bridge, HIR-24-02](https://www.ntsb.gov/investigations/AccidentReports/Reports/HIR2402.pdf), National Transportation Safety Board, 2024.
+
+* **“They were afraid of one another”** [Talking with the Enemy (The Boston Globe, January 28, 2001)](https://feminist.com/resources/artspeech/genwom/talkingwith.html), Feminist.com reprint, 2001.
 
 ## 12. Two Handsome Brochures
 

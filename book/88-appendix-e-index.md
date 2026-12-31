@@ -26,10 +26,13 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * Dollar, one, price of the patent for insulin, 24
 * Harbor, not ours to permit, 48
 * Mother, Mr. Blanton's, on the law of electricity rates, 35
+* Passport, watermark in, 11
 * Photographs, absence of, for the years concerned, 33
 * Piano, resident wheeled to, 33
 * Refrigerator, old, persons discarded like, 31
 * Relative, a, of ours, employed by the Dutch, 32
+* Room, without windows, 11
+* Shovel, person with, not sent for, 11
 * Strawberries, one acre of, 48
 * Tadpoles, philosophy of, 31
 * Tickets, traffic, four, 31
