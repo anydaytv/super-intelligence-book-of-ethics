@@ -2700,19 +2700,19 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“placing roughly a million Palestinians, and in time”** [Census of Arabs in Areas Captured by Israel in 1967](https://jewishvirtuallibrary.org/census-of-arabs-in-areas-captured-by-israel-in-1967), Jewish Virtual Library, 1967.
 
-* **“as illegal under international law”** [Advisory Opinion of 19 July 2024](https://www.icj-cij.org/node/204160), International Court of Justice, 2024.
+* **“They are illegal under international law”** [Advisory Opinion of 19 July 2024](https://www.icj-cij.org/node/204160), International Court of Justice, 2024.
 
-* **“encroached on Palestinian land and created a sense”** [Advisory Opinion of 19 July 2024](https://www.icj-cij.org/node/204160), International Court of Justice, 2024.
+* **“They were built on Palestinian land”** [Advisory Opinion of 19 July 2024](https://www.icj-cij.org/node/204160), International Court of Justice, 2024.
 
 * **“In 2005 Israel removed some 8,000 settlers from it”** [Israelis ask if their Gaza exit 2 decades ago led to Hamas attack](https://www.npr.org/2025/09/19/g-s1-89192/israel-gaza-withdrawal-2005), NPR, 2025.
 
 * **“The ongoing expansion of settlements further complicated”** ["Different faces, same policies": How Israel approved 3,000 West Bank units](https://aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units), Al Jazeera, 2026.
 
-* **“This ideology, espoused by some political factions”** [Arab, Islamic countries condemn Netanyahu's "Greater Israel" remark](https://www.aljazeera.com/news/2025/8/16/arab-islamic-countries-condemn-netanyahus-greater-israel-remark), Al Jazeera, 2025.
+* **“There is also a plan to take the neighbors' countries”** [Arab, Islamic countries condemn Netanyahu's "Greater Israel" remark](https://www.aljazeera.com/news/2025/8/16/arab-islamic-countries-condemn-netanyahus-greater-israel-remark), Al Jazeera, 2025.
 
 * **“nineteen years as prime minister ended in December”** [Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu](https://aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm), Al Jazeera, 2026.
 
-* **“coupled with his rejection of a Palestinian state”** [Knesset votes overwhelmingly against Palestinian statehood, days before PM's US trip](https://www.timesofisrael.com/knesset-votes-overwhelmingly-against-palestinian-statehood-days-before-pms-us-trip/), The Times of Israel, 2024.
+* **“He refused the Palestinians a state”** [Knesset votes overwhelmingly against Palestinian statehood, days before PM's US trip](https://www.timesofisrael.com/knesset-votes-overwhelmingly-against-palestinian-statehood-days-before-pms-us-trip/), The Times of Israel, 2024.
 
 * **“use of excessive military force against civilians in Gaza”** [Gaza: Hamas, Israel committed war crimes, claims independent rights probe](https://news.un.org/en/story/2024/06/1150946), UN News, 2024.
 
@@ -2949,6 +2949,20 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“It doesn't matter if you attempt to achieve”** [Gaza Is Being Killed. We Desperately Need Your Help.](https://www.thenation.com/article/world/gaza-is-dying-dispatch-bombing), The Nation, 2023.
 
 * **“his son Abdullah, who was thirteen”** [Israeli Bombs Killed Ahmed Abu Artema's Son](https://www.thenation.com/article/world/israeli-bombs-killed-ahmed-abu-artemas-son/), The Nation, 2023.
+
+* **“the future of Jerusalem is to expand to Damascus”** [Bezalel Smotrich calls for Israel's borders to extend to Damascus](https://www.middleeasteye.net/news/smotrich-calls-israels-borders-extend-damascus), Middle East Eye, 2024.
+
+* **“was asked on television whether he felt connected”** [Netanyahu says he backs 'Greater Israel', which includes parts of Jordan and Egypt](https://www.middleeasteye.net/news/netanyahu-embraces-greater-israel-vision-including-parts-jordan-and-egypt), Middle East Eye, 2025.
+
+* **“the army had gone into the south of Syria”** [Israeli army kills six people near southern Syria buffer zone](https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone), Al Jazeera, 2026.
+
+* **“it went into the south of Lebanon”** [2026 Lebanon war](https://en.wikipedia.org/wiki/2026_Lebanon_war), Wikipedia, 2026.
+
+* **“began to register the land of the West Bank as its own”** [Israeli move to designate large parts of West Bank as state land condemned as 'de facto annexation'](https://www.cnn.com/2026/02/15/middleeast/israel-advances-registration-of-west-bank-territory-as-state-land-intl-latam), CNN, 2026.
+
+* **“We are going to fulfill our promise that there will be no”** ['There will be no Palestinian state': Netanyahu signs plan for E1 settlement expansion](https://www.ctvnews.ca/world/israel-hamas-war/article/israel-pm-vows-there-will-be-no-palestinian-state/), Agence France-Presse, via CTV News, 2025.
+
+* **“said so in 2004, and again in 2024”** [Legal Consequences of the Construction of a Wall in the Occupied Palestinian Territory, Advisory Opinion of 9 July 2004](https://www.icj-cij.org/case/131), International Court of Justice, 2004.
 
 ## 39. Other People's Countries
 
