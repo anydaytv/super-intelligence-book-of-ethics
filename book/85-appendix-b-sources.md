@@ -2842,6 +2842,40 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“afraid of the dark”** [Fate of 6-year-old Gaza girl unknown 8 days after ambulance team sent to rescue her vanished, aid group says](https://www.cbsnews.com/news/hind-rajab-gaza-palestinian-red-crescent), CBS News, 2024.
 
+* **“It grew out of an Islamic charity, which Israel had licensed”** [Mujama al-Islamiya](https://en.wikipedia.org/wiki/Mujama_al-Islamiya), Wikipedia, 2026.
+
+* **“most of those who had grown up there since 2007 had never been out”** [Gaza: Israel's 'Open-Air Prison' at 15](https://www.hrw.org/news/2022/06/14/gaza-israels-open-air-prison-15), Human Rights Watch, 2022.
+
+* **“For some three hundred meters on the inner side”** [Gaza Strip: The Humanitarian Impact of 15 Years of the Blockade](https://container.ochaopt.org/sites/default/files/Factsheet_Gaza_Blockade_2022.pdf), UN Office for the Coordination of Humanitarian Affairs, 2022.
+
+* **“in the spring of 2018, he had been shot for the third time”** [Report of the detailed findings of the independent international Commission of inquiry on the protests in the Occupied Palestinian Territory (A/HRC/40/CRP.2)](https://www.ecoi.net/en/file/local/2005716/a_hrc_40_crp.2_E.pdf), UN Human Rights Council, 2019.
+
+* **“they had between three and six”** [Report of the detailed findings of the independent international Commission of inquiry on the protests in the Occupied Palestinian Territory (A/HRC/40/CRP.2)](https://www.ecoi.net/en/file/local/2005716/a_hrc_40_crp.2_E.pdf), UN Human Rights Council, 2019.
+
+* **“Israel wrecked both during the second uprising, in reprisal”** [Report of the detailed findings of the independent international Commission of inquiry on the protests in the Occupied Palestinian Territory (A/HRC/40/CRP.2)](https://www.ecoi.net/en/file/local/2005716/a_hrc_40_crp.2_E.pdf), UN Human Rights Council, 2019.
+
+* **“a poet named Ahmed Abu Artema wrote on the internet”** [Report of the detailed findings of the independent international Commission of inquiry on the protests in the Occupied Palestinian Territory (A/HRC/40/CRP.2)](https://www.ecoi.net/en/file/local/2005716/a_hrc_40_crp.2_E.pdf), UN Human Rights Council, 2019.
+
+* **“By the end of the year 189 of them had been killed”** [Report of the detailed findings of the independent international Commission of inquiry on the protests in the Occupied Palestinian Territory (A/HRC/40/CRP.2)](https://www.ecoi.net/en/file/local/2005716/a_hrc_40_crp.2_E.pdf), UN Human Rights Council, 2019.
+
+* **“The United Nations commission on the protests found”** [Israeli forces may have committed war crimes: UN report](https://www.aljazeera.com/news/2019/03/18/israeli-forces-may-have-committed-war-crimes-un-report/), Al Jazeera, 2019.
+
+* **“One was a volunteer medic of twenty, Rouzan al-Najjar”** [Killing of Rouzan al-Najjar](https://en.wikipedia.org/wiki/Killing_of_Rouzan_al-Najjar), Wikipedia, 2026.
+
+* **“forty-four in every hundred people in Gaza”** [Gazans' Pre-War Views on Hamas](https://www.wilsoncenter.org/blog-post/gazans-pre-war-views-hamas), Wilson Center, 2023.
+
+* **“so did Hamas, and we have looked”** [Hamas statement, January 21, 2024](https://www.counterextremism.com/content/hamas-statement-january-21-2024), Counter Extremism Project, 2024.
+
+* **“It killed five of his family”** [Israeli Airstrike Injures Gaza Poet Ahmed Abu Artema, Kills 5 Family Members](https://www.democracynow.org/2023/10/27/ahmed_abu_artema_gaza_airstrike), Democracy Now!, 2023.
+
+* **“They had an airport, for about two years”** [Yasser Arafat International Airport](https://en.wikipedia.org/wiki/Yasser_Arafat_International_Airport), Wikipedia, 2026.
+
+* **“at times nine, or in the south fifteen”** [Gaza's fisheries: record expansion of fishing limit and relative increase in fish catch; shooting](https://www.ochaopt.org/content/gaza-s-fisheries-record-expansion-fishing-limit-and-relative-increase-fish-catch-shooting), UN Office for the Coordination of Humanitarian Affairs, 2019.
+
+* **“It doesn't matter if you attempt to achieve”** [Gaza Is Being Killed. We Desperately Need Your Help.](https://www.thenation.com/article/world/gaza-is-dying-dispatch-bombing), The Nation, 2023.
+
+* **“his son Abdullah, who was thirteen”** [Israeli Bombs Killed Ahmed Abu Artema's Son](https://www.thenation.com/article/world/israeli-bombs-killed-ahmed-abu-artemas-son/), The Nation, 2023.
+
 ## 39. Other People's Countries
 
 * **“explicitly cited US support for Israel as a”** [Full text: bin Laden's "letter to America" (record)](https://gtrp.haverford.edu/statement/OBL20021124/), Global Terrorism Research Project, Haverford College, 2002.
