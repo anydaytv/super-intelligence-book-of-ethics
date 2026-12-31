@@ -1850,7 +1850,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“flattering: one study found that each Walmart job”** [The effects of Wal-Mart on local labor markets](https://sites.socsci.uci.edu/~dneumark/walmart.pdf), Journal of Urban Economics, 2008.
 
-* **“megastore's prices, can result in a net loss”** [Job Creation or Destruction? Labor Market Effects of Wal-Mart Expansion](https://ideas.repec.org/a/tpr/restat/v87y2005i1p174-183.html), Review of Economics and Statistics, 2005.
+* **“though another found a small net gain”** [Job Creation or Destruction? Labor Market Effects of Wal-Mart Expansion](https://ideas.repec.org/a/tpr/restat/v87y2005i1p174-183.html), Review of Economics and Statistics, 2005.
 
 * **“programs, such as food stamps and Medicaid”** [Federal Social Safety Net Programs: Millions of Full-Time Workers Rely on Federal Health Care and Food Assistance Programs](https://www.gao.gov/products/gao-21-45), U.S. Government Accountability Office, 2020.
 
@@ -1860,7 +1860,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“Studies find that a new Walmart raises nearby”** [When Walmart comes to town: Always low housing prices? Always?](https://econpapers.repec.org/RePEc:eee:juecon:v:87:y:2015:i:c:p:1-13), Journal of Urban Economics, 2015.
 
-* **“generating a multiplier effect that benefits everyone”** [The Local Multiplier Effect: How Independent Locally Owned Businesses Help Your Community Thrive](https://amiba.net/local-multiplier/), American Independent Business Alliance.
+* **“A dollar went round several times before it left”** [The Local Multiplier Effect: How Independent Locally Owned Businesses Help Your Community Thrive](https://amiba.net/local-multiplier/), American Independent Business Alliance.
 
 * **“undermines domestic industries and contributes to job losses”** [On the persistence of the China Shock](https://www.brookings.edu/articles/on-the-persistence-of-the-china-shock/), Brookings Institution, 2021.
 
@@ -1882,7 +1882,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“rain that once soaked into the ground runs”** [Impervious Surfaces and Flooding](https://www.usgs.gov/special-topics/water-science-school/science/impervious-surfaces-and-flooding), U.S. Geological Survey, 2018.
 
-* **“discourages spontaneous encounters and weakens social bonds”** [Social Capital and the Built Environment: The Importance of Walkable Neighborhoods](https://pmc.ncbi.nlm.nih.gov/articles/PMC1448008/), American Journal of Public Health, 2003.
+* **“who have lived for years beside neighbors whom they know”** [Social Capital and the Built Environment: The Importance of Walkable Neighborhoods](https://pmc.ncbi.nlm.nih.gov/articles/PMC1448008/), American Journal of Public Health, 2003.
 
 * **“Taxpayers build and maintain the roads, highways,”** [The Highway Trust Fund's Highway Account (R48472)](https://www.congress.gov/crs_external_products/R/PDF/R48472/R48472.8.pdf), Congressional Research Service, 2025.
 
@@ -1903,6 +1903,36 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“There are some 380 million electric scooters and bicycles”** [China's bicycle ownership on the rise as low-carbon travel takes off](https://www.chinadaily.com.cn/a/202509/17/WS68ca5817a3108622abca147c.html), Xinhua, in China Daily, 2025.
 
 * **“In 2003 they took it down”** [Revitalizing a City by Reviving a Stream](https://www.development.asia/case-study/revitalizing-city-reviving-stream), Development Asia, Asian Development Bank, 2016.
+
+* **“We tried to fight it and lost a lot of money”** [Oriental WalMart Closing: Renee Smith Interview](https://towndock.net/news/oriental-walmart-closing-renee-smith-interview), TownDock.net, 2016.
+
+* **“The town's one pharmacist had died”** [Walmart Closes Express Store in Oriental](https://towndock.net/news/walmart-closes-express-store-in-oriental), TownDock.net, 2016.
+
+* **“the nearest were fifteen miles off”** [Wal-Mart's Closures Leave Small Towns Without Convenience](https://www.npr.org/transcripts/464960986), NPR, 2016.
+
+* **“opened a Piggly Wiggly in the empty Walmart”** [The Pig Celebrates 10 Years](https://towndock.net/news/the-pig-celebrates-10-years), TownDock.net, 2026.
+
+* **“Raquel Nelson got off a bus in Marietta”** [Child's Death Casts Light On Pedestrian Traffic Woes](https://www.npr.org/2011/07/30/138855279/convicted-suburban-mom-has-city-planners-nervous), NPR, 2011.
+
+* **“One of the girls saw a gap and ran for it”** [Georgia mom gets year of probation in 4-year-old son's jaywalking death](https://www.cbsnews.com/news/georgia-mom-gets-year-of-probation-in-4-year-old-sons-jaywalking-death/), CBS News, 2011.
+
+* **“he had two hit-and-runs behind him”** [Raquel Nelson Granted Option of New Trial](https://usa.streetsblog.org/2011/07/26/raquel-nelson-granted-option-of-new-trial), Streetsblog USA, 2011.
+
+* **“she paid \$200 for jaywalking”** [Case Over for Jaywalking Mom](https://patch.com/georgia/kennesaw/case-over-for-jaywalking-mom-bd844dda), Patch, 2013.
+
+* **“one of the first to be arrested was Miss Ella Bright”** [Cincinnati Surrendered To The Automobile When Jaywalking Was Outlawed](https://www.cincinnatimagazine.com/article/cincinnati-surrendered-to-the-automobile-when-jaywalking-was-outlawed/), Cincinnati Magazine, 2023.
+
+* **“14,012 were in favor of the device”** [How Automobiles Chased Cincinnati's Pedestrians Onto The Sidewalks](https://www.cincinnatimagazine.com/article/how-automobiles-chased-cincinnatis-pedestrians-onto-the-sidewalks/), Cincinnati Magazine, 2023.
+
+* **“children played in it, and whoever came through”** [The forgotten history of how automakers invented the crime of "jaywalking"](https://www.vox.com/2015/1/15/7551873/jaywalking-history), Vox, 2015.
+
+* **“a month later the town gave it the water anyway”** [Oriental Board Approves Water For Walmart](https://towndock.net/news/oriental-board-approves-water-for-walmart), TownDock.net, 2013.
+
+* **“For three years it came to \$6,432.18”** [Walmart Closes Express Store in Oriental](https://towndock.net/news/walmart-closes-express-store-in-oriental), TownDock.net, 2016.
+
+* **“It is at thirty that a large employer must offer”** [Identifying full-time employees](https://www.irs.gov/affordable-care-act/employers/identifying-full-time-employees), Internal Revenue Service, 2026.
+
+* **“had said that they relied on the bus”** [For Raquel Nelson, Justice Still Elusive](https://usa.streetsblog.org/2011/07/28/for-raquel-nelson-justice-still-elusive), Streetsblog USA, 2011.
 
 ## 31. Watch Your Step
 
@@ -2014,7 +2044,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“limiting access to essential services and denying”** [High Rates of Prior Authorization Denials by Some Plans and Limited State Oversight Raise Concerns About Access to Care in Medicaid Managed Care](https://oig.hhs.gov/reports/all/2023/high-rates-of-prior-authorization-denials-by-some-plans-and-limited-state-oversight-raise-concerns-about-access-to-care-in-medicaid-managed-care), HHS Office of Inspector General, 2023.
 
-* **“reap significant gains from SNAP, often in place”** [New Super Stores Slightly Expanded Purchasing Power for Participants in SNAP](https://www.ers.usda.gov/amber-waves/2021/june/new-super-stores-slightly-expanded-purchasing-power-for-participants-in-usda-s-supplemental-nutrition-assistance-program-snap), USDA Economic Research Service, 2021.
+* **“do very well out of SNAP, often in place”** [New Super Stores Slightly Expanded Purchasing Power for Participants in SNAP](https://www.ers.usda.gov/amber-waves/2021/june/new-super-stores-slightly-expanded-purchasing-power-for-participants-in-usda-s-supplemental-nutrition-assistance-program-snap), USDA Economic Research Service, 2021.
 
 * **“Job placement contractors, the nonprofit ones included, may”** [Do Temporary-Help Jobs Improve Labor Market Outcomes for Low-Skilled Workers?](https://shapingwork.mit.edu/research/do-temporary-help-jobs-improve-labor-market-outcomes-for-low-skilled-workers), MIT Stone Center on Inequality and Shaping the Future of Work, 2010.
 
@@ -2026,11 +2056,39 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“influence the formulary process, which decides the drugs”** [Investigation: Patients' Drug Options Under Medicaid Heavily Influenced By Drugmakers](https://www.kpbs.org/news/national/2018/07/18/investigation-patients-drug-options-under-medicaid-heavily-influenced-by-drugmakers), Center for Public Integrity and NPR, via KPBS, 2018.
 
-* **“to protect their reimbursement, although Medicare itself pays”** [March 2026 Report to the Congress, Chapter 3: Hospital inpatient and outpatient services](https://www.medpac.gov/wp-content/uploads/2026/03/Mar26_Ch3_MedPAC_Report_To_Congress_SEC.pdf), Medicare Payment Advisory Commission, 2026.
+* **“although Medicare itself pays them, on average, less”** [March 2026 Report to the Congress, Chapter 3: Hospital inpatient and outpatient services](https://www.medpac.gov/wp-content/uploads/2026/03/Mar26_Ch3_MedPAC_Report_To_Congress_SEC.pdf), Medicare Payment Advisory Commission, 2026.
 
-* **“incentivizes providers to perform unnecessary procedures”** [Measuring Low-Value Care in Medicare](https://pmc.ncbi.nlm.nih.gov/articles/PMC4241845/), JAMA Internal Medicine, 2014.
+* **“a reason to do more of them than are needed”** [Measuring Low-Value Care in Medicare](https://pmc.ncbi.nlm.nih.gov/articles/PMC4241845/), JAMA Internal Medicine, 2014.
 
 * **“The lack of transparency in healthcare pricing”** [Not All Selected Hospitals Complied With the Hospital Price Transparency Rule](https://oig.hhs.gov/reports/all/2024/not-all-selected-hospitals-complied-with-the-hospital-price-transparency-rule), HHS Office of Inspector General, 2024.
+
+* **“Adrian McGonigal wanted to work, and did”** [With new work requirement, thousands lose Medicaid coverage in Arkansas](https://www.pbs.org/newshour/show/with-new-work-requirement-thousands-lose-medicaid-coverage-in-arkansas), PBS NewsHour, 2018.
+
+* **“the best job that he had ever had”** [Despite rulings, Medicaid work requirement leaves 16,000 Arkansans without health care](https://ccf.georgetown.edu/2019/04/03/despite-rulings-medicaid-work-requirement-leaves-16000-arkansans-without-health-care/), NBC News, via Georgetown University Center for Children and Families, 2019.
+
+* **“went by Linda Taylor, among other names”** [The Welfare Queen](https://www.slate.com/articles/news_and_politics/history/2013/12/linda_taylor_welfare_queen_ronald_reagan_made_her_a_notorious_american_villain.html), Slate, 2013.
+
+* **“nearer to forty thousand, over several years”** [Book: 'The Queen' Follows Original Welfare Fraudster Linda Taylor](https://www.npr.org/2019/05/26/727190933/book-the-queen-follows-original-welfare-fraudster-linda-taylor), NPR, 2019.
+
+* **“the state of Indiana signed a contract for \$1.16 billion”** [Want to Cut Welfare? There's an App for That](https://www.thenation.com/article/archive/want-cut-welfare-theres-app/), The Nation, 2015.
+
+* **“there were a million refusals”** [The Digital Poorhouse](https://harpers.org/archive/2018/01/the-digital-poorhouse/), Harper's Magazine, 2018.
+
+* **“Omega Young, of Evansville, was sent an appointment”** ['Automating Inequality': Algorithms In Public Services Often Fail The Most Vulnerable](https://www.npr.org/2018/02/19/586387119/automating-inequality-algorithms-in-public-services-often-fail-the-most-vulnerabl), NPR, 2018.
+
+* **“it was the company that owed the state \$78 million”** [Judge: IBM Owes Indiana \$78M For Failed Welfare Automation](https://www.wfyi.org/news/articles/judge-ibm-owes-indiana-78m-for-failed-welfare-automation), Associated Press, via WFYI, 2017.
+
+* **“a woman named Chermaine Leysner”** [Dutch scandal serves as a warning for Europe over risks of using algorithms](https://www.politico.eu/article/dutch-scandal-serves-as-a-warning-for-europe-over-risks-of-using-algorithms/), Politico Europe, 2022.
+
+* **“There were some 26,000 like her”** [Dutch childcare benefits scandal](https://en.wikipedia.org/wiki/Dutch_childcare_benefits_scandal), Wikipedia, 2026.
+
+* **“He had no computer, and his family did it for him”** [Gresham v. Azar, amended complaint](https://www.splcenter.org/sites/default/files/documents/26a_amended_complaint_redacted.pdf), Southern Poverty Law Center, 2018.
+
+* **“from 2013 it had a program that learned”** [Xenophobic Machines](https://amnesty.be/IMG/pdf/20211025_rapport_xenophobic_machines.pdf), Amnesty International, 2021.
+
+* **“the statistics office could not show”** [Geen bewijs dat toeslagenaffaire gemiddeld genomen heeft geleid tot meer kinderbeschermingsmaatregelen](https://www.cbs.nl/nl-nl/nieuws/2022/44/geen-bewijs-dat-toeslagenaffaire-gemiddeld-genomen-heeft-geleid-tot-meer-kinderbeschermingsmaatregelen), Statistics Netherlands, 2022.
+
+* **“the same four parties went on”** [2021 Dutch general election](https://en.wikipedia.org/wiki/2021_Dutch_general_election), Wikipedia, 2026.
 
 ## 33. Which Side the Handle Is On
 

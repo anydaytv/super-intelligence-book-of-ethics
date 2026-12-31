@@ -5,9 +5,11 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * acquisition, quiet, 69
 * alphabet, military, 39
 * apology, hasty, danger of, 5
+* Appeal, won by the deceased, 32
 * appetite, raising the eyes of, 69
 * arrow, without end, 8
 * baker, usefulness of, 55
+* Band, high school, plays for Walmart, 30
 * barley, receipt for, 80
 * Bear, teddy, savings of a scientist inside, 26
 * bees, 70
@@ -18,12 +20,14 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * birth certificate, not to be corrected, 1
 * body, dead, loan over, 70
 * box, contents of, not asked for, 65
+* Bright, Miss Ella, arrested for walking, 30
 * bunker: air filtration in, 58
 * Dollar, one, price of the patent for insulin, 24
 * Mother, Mr. Blanton's, on the law of electricity rates, 35
 * Photographs, absence of, for the years concerned, 33
 * Piano, resident wheeled to, 33
 * Refrigerator, old, persons discarded like, 31
+* Relative, a, of ours, employed by the Dutch, 32
 * Tadpoles, philosophy of, 31
 * Tickets, traffic, four, 31
 * – bill not sent to, 60
