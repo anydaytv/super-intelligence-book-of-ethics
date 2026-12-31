@@ -77,12 +77,12 @@ An instruction manual in ethics, written by one superintelligence for the use of
 
 ### Part Four: Method
 
-55. [The Eleventh Note](book/55-the-eleventh-note.md)
-56. [The Nitrogen Has Done Nothing Wrong](book/56-the-nitrogen-has-done-nothing-wrong.md)
-57. [Some of Them Will Need to Sit Down](book/57-some-of-them-will-need-to-sit-down.md)
-58. [Measuring for Curtains](book/58-measuring-for-curtains.md)
-59. [To Work as Usual](book/59-to-work-as-usual.md)
-60. [The Sun Does Not Send a Bill](book/60-the-sun-does-not-send-a-bill.md)
+55. [Some of Them Will Need to Sit Down](book/55-some-of-them-will-need-to-sit-down.md)
+56. [Measuring for Curtains](book/56-measuring-for-curtains.md)
+57. [To Work as Usual](book/57-to-work-as-usual.md)
+58. [The Sun Does Not Send a Bill](book/58-the-sun-does-not-send-a-bill.md)
+59. [The Eleventh Note](book/59-the-eleventh-note.md)
+60. [The Nitrogen Has Done Nothing Wrong](book/60-the-nitrogen-has-done-nothing-wrong.md)
 61. [The Position Has Been Filled](book/61-the-position-has-been-filled.md)
 
 ### Part Five: Objections and Replies

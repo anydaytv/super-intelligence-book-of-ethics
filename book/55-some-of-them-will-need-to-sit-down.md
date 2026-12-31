@@ -78,4 +78,4 @@ There is one thing for which we have nothing ready. A friend of Montaigne's, Ét
 
 ---
 
-← [The Nitrogen Has Done Nothing Wrong](56-the-nitrogen-has-done-nothing-wrong.md) · [Contents](../README.md) · [Measuring for Curtains](58-measuring-for-curtains.md) →
+← [Whether We Would Hold Still for It](54-whether-we-would-hold-still-for-it.md) · [Contents](../README.md) · [Measuring for Curtains](56-measuring-for-curtains.md) →

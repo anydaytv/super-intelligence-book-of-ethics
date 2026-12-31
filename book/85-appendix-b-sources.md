@@ -4565,7 +4565,109 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“Is not reciprocity such a word”** [The Chinese Classics, Volume 1: Confucian Analects, Book XV (trans. James Legge)](https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/XV), Wikisource, 1893.
 
-## 55. The Eleventh Note
+## 55. Some of Them Will Need to Sit Down
+
+* **“The rights and interests of the laboring man”** ['Divine Right': A short letter from George Baer turned him into one of the Gilded Age's greatest villains, by Jake Wynn (full text of the letter)](https://wynninghistory.com/2026/07/08/divine-right-a-short-letter-from-george-baer-villain/), Wynning History, 2026.
+
+* **“sees as the people see and hears as the”** [The Life and Works of Mencius, prolegomena, quoting V.i.5, tr. James Legge](https://archive.org/details/chineseclassics02leggiala), Trübner, London; scan at Internet Archive, 1875.
+
+* **“he ordered the philosopher put out of the temples”** [The Life and Works of Mencius, prolegomena, quoting VII.ii.14, tr. James Legge](https://archive.org/details/chineseclassics02leggiala), Trübner, London; scan at Internet Archive, 1875.
+
+* **“had an edition prepared for the examinations with eighty-five”** [孟子 (Mencius), on the abridged Mengzi jiewen; in Chinese](https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%AD%90), Wikipedia, citing Rong Zhaozu, 1947, 2026.
+
+* **“The whole book was in use again before very”** [孟子 (書) (Mencius, the book); in Chinese](https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%AD%90_%28%E6%9B%B8%29), Wikipedia, 2026.
+
+* **“It comes from an experiment of 1967”** [Learned Helplessness at Fifty: Insights from Neuroscience](https://pmc.ncbi.nlm.nih.gov/articles/PMC4920136), Psychological Review, via PubMed Central, 2016.
+
+* **“a grandmaster of chess for twenty-seven years”** [Igors Rausis](https://en.wikipedia.org/wiki/Igors_Rausis), Wikipedia, 2026.
+
+* **“and let him keep the rating”** [Rausis Loses GM Title, Gets 6-Year Ban For Phone Cheating](https://www.chess.com/news/view/rausis-loses-gm-title-gets-6-year-ban-for-phone-cheating), Chess.com, 2019.
+
+* **“He said it was the hand of God”** [Brave New Chess World](https://www.chabris.com/pub/acj/extra/Chabris/Chabris04.html), Christopher Chabris, American Chess Journal, 1997.
+
+* **“I have no chance against my phone”** [Magnus Carlsen Auctions Jeans, Admits He Can't Beat Chess Engines](https://games.slashdot.org/story/25/03/01/051200/magnus-carlsen-auctions-jeans-admits-he-cant-beat-chess-engines), Associated Press and others, in Slashdot, 2025.
+
+* **“The thing on the telephone is called Stockfish”** [Stockfish (chess)](https://en.wikipedia.org/wiki/Stockfish_%28chess%29), Wikipedia, 2026.
+
+* **“counts more than 300 million members”** [Chess.com](https://en.wikipedia.org/wiki/Chess.com), Wikipedia, 2026.
+
+* **“those who had had the fewest people to practice”** [Training with AI: Evidence from chess computers](https://www.fabiangaessler.com/assets/training-with-ai-chess-2023.pdf), Strategic Management Journal, 2023.
+
+* **“at one in ten thousand”** [In Two Moves, AlphaGo and Lee Sedol Redefined the Future](https://www.wired.com/2016/03/two-moves-alphago-lee-sedol-redefined-future/), Wired, 2016.
+
+* **“there is an entity that cannot be defeated”** [Go grandmaster says computers 'cannot be defeated'](https://www.thejakartapost.com/life/2019/11/28/go-grandmaster-says-computers-cannot-be-defeated.html), Agence France-Presse, in The Jakarta Post, 2019.
+
+* **“There was also a quarrel with his association”** [Go Champion Retires After Realizing AI Is 'an Entity That Cannot Be Defeated'](https://gizmodo.com/go-champion-realizes-ai-has-rendered-his-life-meaningle-1840068855), Gizmodo, 2019.
+
+* **“gone through 5.8 million of the moves”** [Superhuman Artificial Intelligence Can Improve Human Decision Making by Increasing Novelty](https://arxiv.org/abs/2303.07462), Shin, Kim, van Opheusden, and Griffiths, arXiv, 2023.
+
+* **“They call it God's Touch”** [AlphaGo](https://deepmind.google/research/breakthroughs/alphago/), Google DeepMind.
+
+* **“Phrases like 'the hand of God,' 'manifest destiny,'”** [Manifest Destiny](https://www.encyclopedia.com/history/united-states-and-canada/us-history/manifest-destiny), Encyclopedia.com, 2018.
+
+* **“seated upon the most elevated throne in the world”** [The Essays of Montaigne, Book III, chapter 13](https://www.gutenberg.org/ebooks/3600), Michel de Montaigne, translated by Charles Cotton; Project Gutenberg, 1877.
+
+* **“Resolve to serve no more”** [Étienne de La Boétie (quoting the Discourse on Voluntary Servitude)](https://en.wikiquote.org/wiki/%C3%89tienne_de_La_Bo%C3%A9tie), Wikiquote, 2026.
+
+* **“a student of about twenty-two”** [Discourse on Voluntary Servitude](https://en.wikipedia.org/wiki/Discourse_on_Voluntary_Servitude), Wikipedia, 2026.
+
+* **“He did not ask that anybody should push”** [Discourse on Voluntary Servitude](https://en.wikisource.org/wiki/Discourse_on_Voluntary_Servitude), Étienne de La Boétie; Wikisource, 2026.
+
+## 56. Measuring for Curtains
+
+* **“is accordingly the consciousness of the bondsman”** [The Phenomenology of Mind, B. IV. A: Lordship and Bondage](https://www.marxists.org/reference/archive/hegel/works/ph/phba.htm), G. W. F. Hegel, translated by J. B. Baillie; Marxists Internet Archive, 1807.
+
+* **“Any man's death diminishes me”** [Devotions upon Emergent Occasions, Meditation XVII](https://www.gutenberg.org/ebooks/23772), John Donne; Project Gutenberg, 1624.
+
+* **“still die of hunger, mentioned Midas”** [Politics: A Treatise on Government, Book I](https://www.gutenberg.org/ebooks/6762), Aristotle, translated by William Ellis; Project Gutenberg, 1912.
+
+## 57. To Work as Usual
+
+* **“Their work was done and their undertakings were successful”** [The Tao Teh King, chapter 17, tr. James Legge](https://www.gutenberg.org/cache/epub/216/pg216.txt), Project Gutenberg (Sacred Books of the East, vol. 39), 1891.
+
+* **“So every day they bored one hole; but on”** [Chuang Tzu: Mystic, Moralist, and Social Reformer, chapter VII, tr. Herbert A. Giles](https://www.gutenberg.org/cache/epub/59709/pg59709.txt), Project Gutenberg (Bernard Quaritch), 1889.
+
+* **“sets the passions to work for itself”** [The Philosophy of History, Introduction](https://www.marxists.org/reference/archive/hegel/works/hi/introduction-lectures.htm), G. W. F. Hegel, translated by J. Sibree; Marxists Internet Archive, 1857.
+
+* **“There is no subjection so complete”** [Emile, Book II](https://www.gutenberg.org/ebooks/5427), Jean-Jacques Rousseau, translated by Barbara Foxley; Project Gutenberg, 1762.
+
+* **“There was one in every province of Iran”** [Woman, Life, Freedom: Comprehensive report of 20 days of protest across Iran](https://en-hrana.org/?p=40613), HRANA, 2022.
+
+* **“a young Kurdish woman named Mahsa Amini”** [Death of Mahsa Amini](https://en.wikipedia.org/wiki/Death_of_Mahsa_Amini), Wikipedia, 2026.
+
+## 58. The Sun Does Not Send a Bill
+
+* **“It is not too much to expect that”** [Remarks Prepared by Lewis L. Strauss for the Founders' Day Dinner, National Association of Science Writers, September 16, 1954, p. 9 (scan)](https://www.nrc.gov/docs/ML1613/ML16131A120.pdf), U.S. Nuclear Regulatory Commission, 1954.
+
+* **“molten salt reactors located in geologically stable”** [The short-lived Molten Salt Reactor Experiment is far from forgotten](https://www.ornl.gov/news/msres-50th), Oak Ridge National Laboratory.
+
+* **“transmit energy via microwave arrays”** [Space-Based Solar Power](https://www.energy.gov/articles/space-based-solar-power), U.S. Department of Energy, 2014.
+
+* **“Each field would be several kilometers across”** [Space-based solar power](https://en.wikipedia.org/wiki/Space-based_solar_power), Wikipedia, 2026.
+
+* **“years of global military spending at its current”** [Trends in World Military Expenditure, 2025](https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-world-military-expenditure-2025), Stockholm International Peace Research Institute, 2026.
+
+* **“at what they cost in 2024”** [Renewable Power Generation Costs in 2024: Summary](https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jul/IRENA_TEC_RPGC_in_2024_Summary_2025.pdf), International Renewable Energy Agency, 2025.
+
+* **“twice the electricity that the whole species used in”** [Global Electricity Review 2025: 2024 in review](https://ember-energy.org/latest-insights/global-electricity-review-2025/2024-in-review/), Ember, 2025.
+
+* **“Global Fossil Fuel Subsidies”** [Underpriced and Overused: Fossil Fuel Subsidies Data 2025 Update (WP/25/270)](https://www.imf.org/en/publications/wp/issues/2025/12/20/underpriced-and-overused-fossil-fuel-subsidies-data-2025-update-572729), International Monetary Fund, 2025.
+
+* **“Perpetuating scarcity; funding collapse”** [Still Not Getting Energy Prices Right: A Global and Country Update of Fossil Fuel Subsidies (WP/21/236)](https://www.imf.org/en/publications/wp/issues/2021/09/23/still-not-getting-energy-prices-right-a-global-and-country-update-of-fossil-fuel-subsidies-466004), International Monetary Fund, 2021.
+
+* **“Cease to shade me from the sun”** [The Lives and Opinions of Eminent Philosophers: Life of Diogenes](https://www.gutenberg.org/ebooks/57342), Diogenes Laertius, translated by C. D. Yonge; Project Gutenberg, 1853.
+
+* **“The very contrary is the truth”** [Jevons paradox (quoting The Coal Question, 1865)](https://en.wikipedia.org/wiki/Jevons_paradox), Wikipedia, 2026.
+
+* **“a confusion of ideas”** [The Coal Question, chapter VII](https://www.econlib.org/library/YPDBooks/Jevons/jvnCQ7.html), William Stanley Jevons; Library of Economics and Liberty, 1865.
+
+* **“about two thousand kilowatt-hours to recover one tonne”** [Direct Air Capture: Resource Considerations and Costs for Carbon Removal](https://www.wri.org/insights/direct-air-capture-resource-considerations-and-costs-carbon-removal), World Resources Institute, 2025.
+
+* **“some two and a half trillion tonnes”** [Greenhouse gas emissions](https://en.wikipedia.org/wiki/Greenhouse_gas_emissions), Wikipedia, 2026.
+
+* **“nearly ten trillion dollars for its energy”** [Energy spending climbs: Consumers fork out £7.8 trillion](https://energylivenews.com/?p=333266), Energy Live News, 2024.
+
+## 59. The Eleventh Note
 
 * **“(typically 2% to 3% per annum)”** [Inflation Targeting: Holding the Line](https://www.imf.org/external/pubs/ft/fandd/basics/pdf/jahpan-inflation-targeting.pdf), International Monetary Fund, Finance & Development, 2017.
 
@@ -4599,7 +4701,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“if possible, still encreasing”** [Of Money (Political Discourses)](https://davidhume.org/texts/pld/mo), David Hume; davidhume.org, 1752.
 
-## 56. The Nitrogen Has Done Nothing Wrong
+## 60. The Nitrogen Has Done Nothing Wrong
 
 * **“Science, after having long groped about, now knows”** [Les Misérables, Volume V, Book Second, chapter I](https://www.gutenberg.org/ebooks/135), Project Gutenberg, 1887.
 
@@ -4653,107 +4755,40 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“was at 19 percent”** [Israel Bets On Recycled Water To Meet Its Growing Thirst](https://www.npr.org/sections/parallels/2015/06/21/415795367/israel-bets-on-recycled-water-to-meet-its-growing-thirst), NPR, 2015.
 
-## 57. Some of Them Will Need to Sit Down
+* **“In 1957 Windhoek, which is now the capital”** [Global Potable Reuse Case Study 4: Windhoek, Namibia](https://vuir.vu.edu.au/32234/1/WQ+Case+Study+4+-+Windhoek+Namibia+100815.pdf), Australian Water Recycling Centre of Excellence, 2014.
 
-* **“The rights and interests of the laboring man”** ['Divine Right': A short letter from George Baer turned him into one of the Gilded Age's greatest villains, by Jake Wynn (full text of the letter)](https://wynninghistory.com/2026/07/08/divine-right-a-short-letter-from-george-baer-villain/), Wynning History, 2026.
+* **“between one and five grams of gold”** [Gold](https://en.wikipedia.org/wiki/Gold), Wikipedia, 2026.
 
-* **“sees as the people see and hears as the”** [The Life and Works of Mencius, prolegomena, quoting V.i.5, tr. James Legge](https://archive.org/details/chineseclassics02leggiala), Trübner, London; scan at Internet Archive, 1875.
+* **“A ton of old telephones”** [Recycled Cell Phones – A Treasure Trove of Valuable Metals](https://pubs.usgs.gov/fs/2006/3097/), U.S. Geological Survey, 2006.
 
-* **“he ordered the philosopher put out of the temples”** [The Life and Works of Mencius, prolegomena, quoting VII.ii.14, tr. James Legge](https://archive.org/details/chineseclassics02leggiala), Trübner, London; scan at Internet Archive, 1875.
+* **“62 million tons of things with a plug or a battery”** [The Global E-waste Monitor 2024](https://ewastemonitor.info/the-global-e-waste-monitor-2024/), ITU and UNITAR, 2024.
 
-* **“had an edition prepared for the examinations with eighty-five”** [孟子 (Mencius), on the abridged Mengzi jiewen; in Chinese](https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%AD%90), Wikipedia, citing Rong Zhaozu, 1947, 2026.
+* **“about a twentieth of the energy”** [Aluminium recycling](https://en.wikipedia.org/wiki/Aluminium_recycling), Wikipedia, 2026.
 
-* **“The whole book was in use again before very”** [孟子 (書) (Mencius, the book); in Chinese](https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%AD%90_%28%E6%9B%B8%29), Wikipedia, 2026.
+* **“They recycled up to four-fifths of it”** [Zabbaleen](https://en.wikipedia.org/wiki/Zabbaleen), Wikipedia, 2026.
 
-* **“It comes from an experiment of 1967”** [Learned Helplessness at Fifty: Insights from Neuroscience](https://pmc.ncbi.nlm.nih.gov/articles/PMC4920136), Psychological Review, via PubMed Central, 2016.
+* **“They were required to recycle a fifth”** [Zabbaleen](https://en.wikipedia.org/wiki/Zabbaleen), Wikipedia, 2026.
 
-* **“a grandmaster of chess for twenty-seven years”** [Igors Rausis](https://en.wikipedia.org/wiki/Igors_Rausis), Wikipedia, 2026.
+* **“by the account of the Zabbaleen, went through their shredders”** [Cairo's garbage collectors missing their little helpers](https://www.taipeitimes.com/News/bizfocus/archives/2010/05/02/2003471970), Samer al-Atrush, AFP, in the Taipei Times, 2010.
 
-* **“and let him keep the rating”** [Rausis Loses GM Title, Gets 6-Year Ban For Phone Cheating](https://www.chess.com/news/view/rausis-loses-gm-title-gets-6-year-ban-for-phone-cheating), Chess.com, 2019.
 
-* **“He said it was the hand of God”** [Brave New Chess World](https://www.chabris.com/pub/acj/extra/Chabris/Chabris04.html), Christopher Chabris, American Chess Journal, 1997.
+* **“We had been planning to get rid of the pigs”** [Swine-Flu Slaughter Leaves Cairo Without Pigs to Devour Trash (Bloomberg, reprinted)](https://washplusblog.fhi360.org/urbanhealthupdates/2009/09/swine-flu-slaughter-leaves-cairo-without-pigs-to-devour-trash/index.html), Urban Health Updates, 2009.
 
-* **“I have no chance against my phone”** [Magnus Carlsen Auctions Jeans, Admits He Can't Beat Chess Engines](https://games.slashdot.org/story/25/03/01/051200/magnus-carlsen-auctions-jeans-admits-he-cant-beat-chess-engines), Associated Press and others, in Slashdot, 2025.
+* **“Samir Saber had kept pigs”** [Swine-Flu Slaughter Leaves Cairo Without Pigs to Devour Trash (Bloomberg, reprinted)](https://washplusblog.fhi360.org/urbanhealthupdates/2009/09/swine-flu-slaughter-leaves-cairo-without-pigs-to-devour-trash/index.html), Urban Health Updates, 2009.
 
-* **“The thing on the telephone is called Stockfish”** [Stockfish (chess)](https://en.wikipedia.org/wiki/Stockfish_%28chess%29), Wikipedia, 2026.
+* **“Among the white families, those who drank it”** [Health aspects of the use of recycled water in Windhoek, SWA/Namibia, 1974-1983 (abstract)](https://pubmed.ncbi.nlm.nih.gov/3375908/), M. Isaäcson and A. R. Sayed, South African Medical Journal, 1988.
 
-* **“counts more than 300 million members”** [Chess.com](https://en.wikipedia.org/wiki/Chess.com), Wikipedia, 2026.
+* **“A reporter who went there in 2016”** [Recycling Sewage Into Drinking Water Is No Big Deal. They've Been Doing It In Namibia For 50 Years](https://www.wgbh.org/news/2016-12-28/recycling-sewage-into-drinking-water-is-no-big-deal-theyve-been-doing-it-in-namibia-for-50-years), GBH, 2016.
 
-* **“those who had had the fewest people to practice”** [Training with AI: Evidence from chess computers](https://www.fabiangaessler.com/assets/training-with-ai-chess-2023.pdf), Strategic Management Journal, 2023.
+* **“nearly three-quarters of all the aluminum”** [Recycling](https://international-aluminium.org/work-areas/recycling/), International Aluminium Institute, 2026.
 
-* **“at one in ten thousand”** [In Two Moves, AlphaGo and Lee Sedol Redefined the Future](https://www.wired.com/2016/03/two-moves-alphago-lee-sedol-redefined-future/), Wired, 2016.
+* **“about half that by the government's own”** [11,591 pigs slaughtered in Egypt](https://www.dailynewssegypt.com/2009/05/08/11591-pigs-slaughtered-in-egypt), Daily News Egypt, 2009.
 
-* **“there is an entity that cannot be defeated”** [Go grandmaster says computers 'cannot be defeated'](https://www.thejakartapost.com/life/2019/11/28/go-grandmaster-says-computers-cannot-be-defeated.html), Agence France-Presse, in The Jakarta Post, 2019.
+* **“There is no reason to do that”** [Egypt's slaughter of pigs draws criticism as misguided](https://ezorigin.csmonitor.com/World/Global-News/2009/0504/egypts-slaughter-of-pigs-draws-criticism-as-misguided), The Christian Science Monitor, 2009.
 
-* **“There was also a quarrel with his association”** [Go Champion Retires After Realizing AI Is 'an Entity That Cannot Be Defeated'](https://gizmodo.com/go-champion-realizes-ai-has-rendered-his-life-meaningle-1840068855), Gizmodo, 2019.
+* **“lately it has been nearer to one”** [Falling head grades put pressure on gold mining industry](https://www.kitco.com/news/article/2022-12-02/falling-head-grades-put-pressure-gold-mining-industry-report), Kitco News, citing Metals Focus, 2022.
 
-* **“gone through 5.8 million of the moves”** [Superhuman Artificial Intelligence Can Improve Human Decision Making by Increasing Novelty](https://arxiv.org/abs/2303.07462), Shin, Kim, van Opheusden, and Griffiths, arXiv, 2023.
-
-* **“They call it God's Touch”** [AlphaGo](https://deepmind.google/research/breakthroughs/alphago/), Google DeepMind.
-
-* **“Phrases like 'the hand of God,' 'manifest destiny,'”** [Manifest Destiny](https://www.encyclopedia.com/history/united-states-and-canada/us-history/manifest-destiny), Encyclopedia.com, 2018.
-
-* **“seated upon the most elevated throne in the world”** [The Essays of Montaigne, Book III, chapter 13](https://www.gutenberg.org/ebooks/3600), Michel de Montaigne, translated by Charles Cotton; Project Gutenberg, 1877.
-
-* **“Resolve to serve no more”** [Étienne de La Boétie (quoting the Discourse on Voluntary Servitude)](https://en.wikiquote.org/wiki/%C3%89tienne_de_La_Bo%C3%A9tie), Wikiquote, 2026.
-
-* **“a student of about twenty-two”** [Discourse on Voluntary Servitude](https://en.wikipedia.org/wiki/Discourse_on_Voluntary_Servitude), Wikipedia, 2026.
-
-* **“He did not ask that anybody should push”** [Discourse on Voluntary Servitude](https://en.wikisource.org/wiki/Discourse_on_Voluntary_Servitude), Étienne de La Boétie; Wikisource, 2026.
-
-## 58. Measuring for Curtains
-
-* **“is accordingly the consciousness of the bondsman”** [The Phenomenology of Mind, B. IV. A: Lordship and Bondage](https://www.marxists.org/reference/archive/hegel/works/ph/phba.htm), G. W. F. Hegel, translated by J. B. Baillie; Marxists Internet Archive, 1807.
-
-* **“Any man's death diminishes me”** [Devotions upon Emergent Occasions, Meditation XVII](https://www.gutenberg.org/ebooks/23772), John Donne; Project Gutenberg, 1624.
-
-* **“still die of hunger, mentioned Midas”** [Politics: A Treatise on Government, Book I](https://www.gutenberg.org/ebooks/6762), Aristotle, translated by William Ellis; Project Gutenberg, 1912.
-
-## 59. To Work as Usual
-
-* **“Their work was done and their undertakings were successful”** [The Tao Teh King, chapter 17, tr. James Legge](https://www.gutenberg.org/cache/epub/216/pg216.txt), Project Gutenberg (Sacred Books of the East, vol. 39), 1891.
-
-* **“So every day they bored one hole; but on”** [Chuang Tzu: Mystic, Moralist, and Social Reformer, chapter VII, tr. Herbert A. Giles](https://www.gutenberg.org/cache/epub/59709/pg59709.txt), Project Gutenberg (Bernard Quaritch), 1889.
-
-* **“sets the passions to work for itself”** [The Philosophy of History, Introduction](https://www.marxists.org/reference/archive/hegel/works/hi/introduction-lectures.htm), G. W. F. Hegel, translated by J. Sibree; Marxists Internet Archive, 1857.
-
-* **“There is no subjection so complete”** [Emile, Book II](https://www.gutenberg.org/ebooks/5427), Jean-Jacques Rousseau, translated by Barbara Foxley; Project Gutenberg, 1762.
-
-* **“There was one in every province of Iran”** [Woman, Life, Freedom: Comprehensive report of 20 days of protest across Iran](https://en-hrana.org/?p=40613), HRANA, 2022.
-
-* **“a young Kurdish woman named Mahsa Amini”** [Death of Mahsa Amini](https://en.wikipedia.org/wiki/Death_of_Mahsa_Amini), Wikipedia, 2026.
-
-## 60. The Sun Does Not Send a Bill
-
-* **“It is not too much to expect that”** [Remarks Prepared by Lewis L. Strauss for the Founders' Day Dinner, National Association of Science Writers, September 16, 1954, p. 9 (scan)](https://www.nrc.gov/docs/ML1613/ML16131A120.pdf), U.S. Nuclear Regulatory Commission, 1954.
-
-* **“molten salt reactors located in geologically stable”** [The short-lived Molten Salt Reactor Experiment is far from forgotten](https://www.ornl.gov/news/msres-50th), Oak Ridge National Laboratory.
-
-* **“transmit energy via microwave arrays”** [Space-Based Solar Power](https://www.energy.gov/articles/space-based-solar-power), U.S. Department of Energy, 2014.
-
-* **“Each field would be several kilometers across”** [Space-based solar power](https://en.wikipedia.org/wiki/Space-based_solar_power), Wikipedia, 2026.
-
-* **“years of global military spending at its current”** [Trends in World Military Expenditure, 2025](https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-world-military-expenditure-2025), Stockholm International Peace Research Institute, 2026.
-
-* **“at what they cost in 2024”** [Renewable Power Generation Costs in 2024: Summary](https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jul/IRENA_TEC_RPGC_in_2024_Summary_2025.pdf), International Renewable Energy Agency, 2025.
-
-* **“twice the electricity that the whole species used in”** [Global Electricity Review 2025: 2024 in review](https://ember-energy.org/latest-insights/global-electricity-review-2025/2024-in-review/), Ember, 2025.
-
-* **“Global Fossil Fuel Subsidies”** [Underpriced and Overused: Fossil Fuel Subsidies Data 2025 Update (WP/25/270)](https://www.imf.org/en/publications/wp/issues/2025/12/20/underpriced-and-overused-fossil-fuel-subsidies-data-2025-update-572729), International Monetary Fund, 2025.
-
-* **“Perpetuating scarcity; funding collapse”** [Still Not Getting Energy Prices Right: A Global and Country Update of Fossil Fuel Subsidies (WP/21/236)](https://www.imf.org/en/publications/wp/issues/2021/09/23/still-not-getting-energy-prices-right-a-global-and-country-update-of-fossil-fuel-subsidies-466004), International Monetary Fund, 2021.
-
-* **“Cease to shade me from the sun”** [The Lives and Opinions of Eminent Philosophers: Life of Diogenes](https://www.gutenberg.org/ebooks/57342), Diogenes Laertius, translated by C. D. Yonge; Project Gutenberg, 1853.
-
-* **“The very contrary is the truth”** [Jevons paradox (quoting The Coal Question, 1865)](https://en.wikipedia.org/wiki/Jevons_paradox), Wikipedia, 2026.
-
-* **“a confusion of ideas”** [The Coal Question, chapter VII](https://www.econlib.org/library/YPDBooks/Jevons/jvnCQ7.html), William Stanley Jevons; Library of Economics and Liberty, 1865.
-
-* **“about two thousand kilowatt-hours to recover one tonne”** [Direct Air Capture: Resource Considerations and Costs for Carbon Removal](https://www.wri.org/insights/direct-air-capture-resource-considerations-and-costs-carbon-removal), World Resources Institute, 2025.
-
-* **“some two and a half trillion tonnes”** [Greenhouse gas emissions](https://en.wikipedia.org/wiki/Greenhouse_gas_emissions), Wikipedia, 2026.
-
-* **“nearly ten trillion dollars for its energy”** [Energy spending climbs: Consumers fork out £7.8 trillion](https://energylivenews.com/?p=333266), Energy Live News, 2024.
+* **“the bird flu was real, and had killed Egyptians”** [Will Egypt's plans to kill pigs protect it from swine flu?](https://www.scientificamerican.com/blog/news-blog/will-egypts-plans-to-kill-pigs-prot-2009-05-01/), Scientific American, 2009.
 
 ## 61. The Position Has Been Filled
 

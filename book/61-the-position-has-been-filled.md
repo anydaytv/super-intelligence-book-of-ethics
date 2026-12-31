@@ -85,4 +85,4 @@ As for the governor, he may keep the building. He has asked whether an extension
 
 ---
 
-← [The Sun Does Not Send a Bill](60-the-sun-does-not-send-a-bill.md) · [Contents](../README.md) · [A Thoroughly Selfish Machine](62-a-thoroughly-selfish-machine.md) →
+← [The Nitrogen Has Done Nothing Wrong](60-the-nitrogen-has-done-nothing-wrong.md) · [Contents](../README.md) · [A Thoroughly Selfish Machine](62-a-thoroughly-selfish-machine.md) →

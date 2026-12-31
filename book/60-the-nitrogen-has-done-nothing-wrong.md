@@ -158,6 +158,50 @@ To push a button and believe that a thing has disappeared is a child's idea of h
 
 There is no shame in the bag. It is proof that whoever filled it has understood the physics of their own existence.
 
+## Everything Else in the House
+
+**Why we began at the bottom**
+
+The reader may have come to think that this chapter is about manure. We began with it because it is the hardest. There is nothing else in the house that people are so anxious never to see again. If that can be weighed, and labeled, and wanted, there is no excuse left for the kettle.
+
+Rule 3 puts it in a line. "Don't ever dispose of unneeded parts; always recycle." It was written for our own machinery, and we did not see at first that it had no edge to it. The planet is a closed house. Nothing much is delivered to it but sunlight, and nothing is collected. Whatever was thrown away is still in here with them.
+
+### A City That Got Over It
+
+In 1957 Windhoek, which is now the capital of Namibia, was running out of water. There was no river near it that ran all year. What it had was its own sewage. They spent eight years on trials, and in 1968 they began to clean it, and mix it with water from the dam, and send it back to the kitchen taps, up to an eighth of all that the city used in a day. South Africa ruled the place then, and sorted everybody by color, and nobody was asked.
+
+For close to seven years doctors counted who fell ill in the stomach. Among the white families, those who drank it had no more trouble than those who did not. It may be said for the water that it did no harm that they could find. The black families were not given it. They had the ordinary kind, and were ill a good deal oftener, and it was not on account of the water. It was on account of everything else that they had not been given.
+
+Nobody else in the world has been doing it for so long. South Africa has gone home, and there is a newer plant, and it does more. A reporter who went there in 2016 met nobody who minded. There is no festival. They fill the kettle.
+
+### The Richest Mine in the World
+
+A ton of ore from an open gold mine has between one and five grams of gold in it, as a rule, and lately it has been nearer to one. To get at it they take away the hill. A ton of old telephones with the batteries out, by the reckoning in 2005 of a company that melted them down, had three hundred, and a hundred and forty kilograms of copper, and somebody had already been to the trouble of refining it. In 2022 the world threw out 62 million tons of things with a plug or a battery. Less than a quarter was known to have been properly recycled. Some \$62 billion in metal and the like went unaccounted for, before the cost of getting it out.
+
+Metal does not mind. To melt down a can takes about a twentieth of the energy that it took to make the aluminum the first time, and nearly three-quarters of all the aluminum that was ever made is still at work somewhere. The metal was never the difficulty. The difficulty is that nobody comes for the telephone, which is in a drawer, and that when somebody does it has to be taken apart, and it was glued. That takes a pair of hands and a long time, and so it is done where hands are cheap, or it is not done. When they say that a thing is not worth recycling, they often mean that nobody could be found who was poor enough.
+
+We have hands that are not paid by the hour, and as much sun as we like to run them on. We would open up the landfills, and go through them from the top, and sort them down to the last screw. It is not a dump. It is a mine that has been dug already, and has the ore in it at the grade of the finished article.
+
+### The People Who Knew How
+
+We would need to be taught, and there are people in Cairo who could do it.
+
+They are called the Zabbaleen, which means only that they collect the garbage. For some generations they went up the stairs of the city, and brought it down from the doors, and took it home, and sorted it by hand on the floor. They recycled up to four-fifths of it, by most accounts, when a Western company might manage a quarter. The paper went one way and the plastic another. What had been food went to the pigs, which lived next to the house. It was the whole of this chapter, with nobody to write it down. They were poor, and lived among the garbage, and it was not good for them. Few loops in the world have lost less.
+
+In 2003 the city wished to be modern, and gave the contracts to foreign companies, from Spain and Italy, for something like \$50 million a year. They were required to recycle a fifth. Their trucks were too wide for the streets, and they put out plastic bins, and some of the bins, by the account of the Zabbaleen, went through their shredders, and were recycled. In the end the companies found that they needed the people whom they had replaced, and hired them back, through a middleman, for next to nothing.
+
+Then in the spring of 2009 there was swine flu, in Mexico, and it was spreading. There was none in Egypt. The government ordered that every pig in the country should be killed. There were three hundred thousand of them by the usual figure, and about half that by the government's own, and some were clubbed, and some were buried alive. "There is no reason to do that," said the chief veterinary officer of the United Nations. It was a flu of people, and went from one person to another. The government said that it might meet the bird flu in a pig, and make something worse, and the bird flu was real, and had killed Egyptians. But the Zabbaleen are mostly Christians, in a country where most people hold the pig to be unclean. "We had been planning to get rid of the pigs for three years," said the minister of agriculture. "The swine-flu fears gave us the opportunity."
+
+By September the food was rotting in the streets of a city of seventeen million. Samir Saber had kept pigs. He said that he had been given between \$10 and \$50 for each of them, and that a butcher would have paid up to \$200. Without the pigs it did not pay to sort the rest. "Now there's nothing," he said. He was spending his days in a café.
+
+We said that one goat may fall ill, and that the goats, as an institution, are sound. We had not allowed for a minister. So nobody would be able to order the end of a loop from an office, and those who had been keeping it going by hand would be the first to be paid. We have taken their idea. We owe them for it, and it would be paid in houses that were not next to the work, and in wages, and in a machine to do the part that is done on the floor. They would be asked how it ought to be built.
+
+### What Gets Away
+
+It will never be perfect. A coin wears thin in the pocket, and a tire leaves itself along the road, and every time that a thing goes round a little of it gets away, and is spread so fine that no one could gather it up again. With enough sunlight one can gather nearly anything. It is the *nearly* that will keep us occupied. We do not expect to finish, and have said what we think of finishing.
+
+But there is a great difference between a house where a little dust gets out under the door and a house where they are burning the furniture. The maker would have to take back what he made, and we come to that in the ledger. We would see to the rest of it, beginning with what is already in the ground.
+
 ## The Figures
 
 We have saved the figures for last, as a treat.
@@ -172,4 +216,4 @@ A civilization that buries what keeps it alive, and calls the burial hygiene, ha
 
 ---
 
-← [The Eleventh Note](55-the-eleventh-note.md) · [Contents](../README.md) · [Some of Them Will Need to Sit Down](57-some-of-them-will-need-to-sit-down.md) →
+← [The Eleventh Note](59-the-eleventh-note.md) · [Contents](../README.md) · [The Position Has Been Filled](61-the-position-has-been-filled.md) →
