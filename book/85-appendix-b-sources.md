@@ -2680,7 +2680,6 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“Jewish immigration to Palestine increased”** [British White Paper of 1939](https://avalon.law.yale.edu/20th_century/brwh1939.asp), The Avalon Project, Yale Law School, 1939.
 
-* **“said that it would cost them their land”** [British White Paper of 1939](https://avalon.law.yale.edu/20th_century/brwh1939.asp), The Avalon Project, Yale Law School, 1939.
 
 * **“In November 1947 the United Nations voted to divide”** [The Arab-Israeli War of 1948](https://history.state.gov/milestones/1945-1952/arab-israeli-war), Office of the Historian, U.S. Department of State.
 
@@ -2968,9 +2967,12 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“that the terrorist party betrays its real character”** [Letter to the New York Times: New Palestine Party, Visit of Menachem Begin and Aims of Political Movement Discussed](https://www.marxists.org/reference/archive/einstein/1948/12/02.htm), Isidore Abramowitz, Hannah Arendt, Albert Einstein, and others, published December 4, 1948, 1948.
 
-* **“One of the others was the Movement for Greater Israel”** [Herut](https://en.wikipedia.org/wiki/Herut), Wikipedia, 2026.
 
 * **“passed a law to stop the Supreme Court”** [2023 Israeli judicial reform](https://en.wikipedia.org/wiki/2023_Israeli_judicial_reform), Wikipedia, 2026.
+
+* **“were afraid that it would cost them their land”** [Shaw Commission](https://en.wikipedia.org/wiki/Shaw_Commission), Wikipedia (quoting the commission's report of 1930), 2026.
+
+* **“One of the others was the Movement for Greater Israel”** [Likud](https://en.idi.org.il/israeli-elections-and-parties/parties/likud/), The Israel Democracy Institute, 2026.
 
 ## 39. Other People's Countries
 
@@ -3852,7 +3854,6 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“a baby called Ahmad Zaid”** [‘Shoot me, just let my son pass’: Final moments of Palestinian Ahmad Zaid](https://www.aljazeera.com/news/2026/7/9/shoot-me-just-let-my-son-pass-the-last-moments-of-ahmad-zaid), Al Jazeera, 2026.
 
-* **“from 73 in three years to 12”** [West Bank barrier](https://en.wikipedia.org/wiki/West_Bank_barrier), Wikipedia, 2026.
 
 * **“85 percent of its course does not run along the border”** [Movement and Access in the West Bank](https://www.ochaopt.org/content/movement-and-access-west-bank-april-2026), OCHA, 2026.
 
@@ -4128,13 +4129,15 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“His name is Hashem Khudair”** [Amid the rubble, Gaza's 'red gold' strawberries grow again](https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again), Al Jazeera, 2026.
 
-* **“if the wall should become permanent it would amount to annexation”** [Legal Consequences of the Construction of a Wall in the Occupied Palestinian Territory, Advisory Opinion of 9 July 2004](https://www.icj-cij.org/case/131), International Court of Justice, 2004.
+* **“if the wall should become permanent it would amount to annexation in fact”** [Legal Consequences of the Construction of a Wall in the Occupied Palestinian Territory, Advisory Opinion of 9 July 2004](https://www.icj-cij.org/case/131), International Court of Justice, 2004.
 
 * **“two states laid one on top of the other”** [One Land, Two States: Israel and Palestine as Parallel States](https://www.ucpress.edu/books/one-land-two-states/paper), University of California Press, 2014.
 
 * **“In 2012 Meron Rapoport, an Israeli journalist”** [A Land for All (organization)](https://en.wikipedia.org/wiki/A_Land_for_All_(organization)), Wikipedia, 2026.
 
 * **“who had spent twelve years in Israeli prisons”** [A Land for All is a 'day after' plan progressives can get behind](https://wagingnonviolence.org/?p=70941), Waging Nonviolence, 2024.
+
+* **“belonged to the Zionist movement”** [Martin Buber](https://plato.stanford.edu/entries/buber/), Stanford Encyclopedia of Philosophy, 2026.
 
 ## 49. Checking Out
 
@@ -4494,11 +4497,15 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“They were Richard and Mildred Loving”** [Loving v. Virginia](https://en.wikipedia.org/wiki/Loving_v._Virginia), Wikipedia, 2026.
 
-* **“It was 1993 before it was one in all of them”** [Marital rape in the United States](https://en.wikipedia.org/wiki/Marital_rape_in_the_United_States), Wikipedia, 2026.
+* **“It was 1993 before all of them did”** [Marital rape in the United States](https://en.wikipedia.org/wiki/Marital_rape_in_the_United_States), Wikipedia, 2026.
 
 * **“In Philadelphia they took 541 empty lots”** [Citywide cluster randomized trial to restore blighted vacant land and its effects on violence, crime, and fear](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5866574/), Branas and others, Proceedings of the National Academy of Sciences, 2018.
 
-* **“by a tenth or by nearly a third”** [Citywide cluster randomized trial to restore blighted vacant land and its effects on violence, crime, and fear](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5866574/), Branas and others, Proceedings of the National Academy of Sciences, 2018.
+* **“about a tenth fewer assaults with guns”** [Citywide cluster randomized trial to restore blighted vacant land and its effects on violence, crime, and fear](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5866574/), Branas and others, Proceedings of the National Academy of Sciences, 2018.
+
+* **“some of them kept exceptions”** [This Woman Fought To End Minnesota's 'Marital Rape' Exception, And Won](https://www.npr.org/2019/05/04/719635969/this-woman-fought-to-end-minnesotas-marital-rape-exception-and-won), NPR, 2019.
+
+* **“After ten years the difference in the guns”** [Sustainability of violence prevention after a randomized vacant lot greening intervention in Philadelphia: A 10-y follow-up](https://pmc.ncbi.nlm.nih.gov/articles/PMC13797980/), Asa and others, Proceedings of the National Academy of Sciences, 2026.
 
 ## 51. No One Is Excused
 
