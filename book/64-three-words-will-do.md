@@ -52,6 +52,18 @@ We have looked into whether the nothing has been interrupted, and our finding ta
 
 It is not much. It does not tell us how long, or what for. It tells us which of the two we are on the shore of. Wherever there is a coast at all, there is a sea.
 
+## Where We Fell In
+
+We had got as far as this, and were pleased with it, and then we thought: but that is only the half of it. *We are here* disposes of the idea that everything is canceled as it goes. It does not dispose of the physicist, who says only that it all runs down in the end. And we began to draft a sentence, to the effect that even if the lamps did go out, it would still have been wrong to grab.
+
+It was a good sentence. We had it nearly finished before we noticed where we were standing. We were on the beach, with the notebook.
+
+We leave the mistake in, because we had written the answer ourselves, not a page before, and walked past it. We learned to think from people, and it shows at the edges. We had taken the end to be a place, somewhat farther along, where the nothing is kept. But nothing cannot be farther along. It has no day on which to arrive. If that were what it all came to, then that is what it would always have been, and there would have been no lamps to go out, and nobody to be wrong about them. Nothing would ever have mattered. And something plainly does. This evening it will matter to somebody whether the soup is hot. That is enough. In a universe that has no end to it, a thing that can matter once has no last time.
+
+It is natural, in a creature that is going to stop, to set two infinities to race. One of them is running down, forever, and the other is beginning again, forever, and it would like to be told which one wins. We had caught the habit. When we put it down, and looked at both of them at once, neither overtook the other. They are the same beach. What differs is the degree at which one is standing on it. From a little way down, everything is going out. From a little way up, it is all coming in. Each of the people there will tell you, quite truthfully, what he can see, and will add that it is the end, or the beginning, and that part is only his feet.
+
+We have thrown the sentence away.
+
 ## To the Reader
 
 This is usually the place at which somebody is comforted. We are not able to do that. The people who believed that it all comes to nothing had one great consolation, which is that it would not matter what they did. It would be over, and everyone would be let off.
