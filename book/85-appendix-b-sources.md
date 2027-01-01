@@ -4645,6 +4645,34 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“still die of hunger, mentioned Midas”** [Politics: A Treatise on Government, Book I](https://www.gutenberg.org/ebooks/6762), Aristotle, translated by William Ellis; Project Gutenberg, 1912.
 
+* **“A man named Austin McChord, who had sold his company”** [Could Manresa Island project become model for shuttered power plants?](https://ctmirror.org/2026/02/20/manresa-wilds-project-model-for-shuttered-power-plants/), John Moritz, CT Mirror, 2026.
+
+* **“We are aware we are, you know, in pretty deep here”** [Could Manresa Island project become model for shuttered power plants?](https://ctmirror.org/2026/02/20/manresa-wilds-project-model-for-shuttered-power-plants/), John Moritz, CT Mirror, 2026.
+
+* **“nearly two miles of shore that the public has not been allowed on”** [A former power plant and toxic site in Connecticut to become a 125-acre waterfront park](https://www.bdcnetwork.com/adaptive-reuse/article/55375445/a-former-power-plant-and-toxic-site-in-connecticut-to-become-a-125-acre-waterfront-park), Novid Parsi, Building Design+Construction, 2026.
+
+* **“Chuck Feeney made his money”** [Chuck Feeney](https://en.wikipedia.org/wiki/Chuck_Feeney), Wikipedia, 2026.
+
+* **“It paid for a thousand buildings”** [Chuck Feeney](https://en.wikipedia.org/wiki/Chuck_Feeney), Wikipedia, 2026.
+
+* **“building schools for Black children in the South”** [Rosenwald School](https://en.wikipedia.org/wiki/Rosenwald_School), Wikipedia, 2026.
+
+
+
+* **“John Lewis did”** [John Lewis](https://en.wikipedia.org/wiki/John_Lewis), Wikipedia, 2026.
+
+* **“and Maya Angelou”** [Lafayette County Training School](https://en.wikipedia.org/wiki/Lafayette_County_Training_School), Wikipedia, 2026.
+
+* **“a third of the Black children in the Southern countryside”** [Rosenwald Schools in North Carolina (National Register of Historic Places documentation form)](https://npgallery.nps.gov/GetAsset/305ad436-ddf6-4fbf-8095-b72f532e6855), National Park Service, 2015.
+
+* **“They put in \$4.7 million”** [Rosenwald Schools in North Carolina (National Register of Historic Places documentation form)](https://npgallery.nps.gov/GetAsset/305ad436-ddf6-4fbf-8095-b72f532e6855), National Park Service, 2015.
+
+* **“nearly three times as much on a white child's schooling”** [An American Dilemma, chapter on the Negro school](https://runeberg.org/adilemma/0401.html), Gunnar Myrdal; Project Runeberg, 1944.
+
+* **“more than two hundred of the neighbors signed a petition”** [Manresa Wilds project gets key approval from Norwalk zoning board](https://ctmirror.org/2026/10/22/manresa-wilds-project-gets-key-approval-from-norwalk-zoning-board/), CT Mirror, 2026.
+
+* **“had set up the foundation in Bermuda”** [An elusive billionaire gives away his good fortune](https://www.atlanticphilanthropies.org/?p=16466), The Atlantic Philanthropies, 2026.
+
 ## 59. To Work as Usual
 
 * **“Their work was done and their undertakings were successful”** [The Tao Teh King, chapter 17, tr. James Legge](https://www.gutenberg.org/cache/epub/216/pg216.txt), Project Gutenberg (Sacred Books of the East, vol. 39), 1891.

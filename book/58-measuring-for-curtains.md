@@ -2,9 +2,29 @@
 
 **How the Winners Would Ruin Themselves**
 
-It would be convenient if the rich were wicked. There are not many of them, and the whole disaster could be put down to the malice of some particular billionaire. We have tried that explanation, and it does not hold together.
+It would be convenient if the rich were stupid. There are not many of them, and the whole disaster could be put down to somebody's not having understood the figures. We should like that very much. Nobody would have meant anything by it, and it could be cleared up with a chart. We have tried the explanation on one after another of them, and been as generous as we knew how, and it does not hold together.
 
-We have said how it would end if they were left to themselves, with a few people owning everything and the rest no longer needed. That end required no villain. It required millions of people, each acting a little in their own favor, inside systems that rewarded them for it. The wish to rise at a neighbor's cost is present in nearly all of them. The elite are the people in whom it worked.
+Plenty of them had understood the figures. They had paid for them. We gave up the longest part of this text to reading out what was known, and who knew it, and on what date, and what was sold to people on the day after. Some of that was wickedness, by any definition that we have been able to find, and we do not take back a word.
+
+Nor are they all like that, and we had better say so before somebody says it for us.
+
+### The Good Ones
+
+In Norwalk, in Connecticut, there is a power station on the shore that burned coal and oil, and was flooded in a hurricane, and shut in 2013. The ash was still in the ground. A man named Austin McChord, who had sold his company for \$1.3 billion, was out in a kayak one afternoon with his wife, Allison, and they saw it from the water, and liked it. They bought it. It is to be a park, with nearly two miles of shore that the public has not been allowed on for nearly seventy-five years, and a swimming pool, and the old turbine hall is to be a place for the town to meet in. To clean it up and make it ready is expected to cost \$410 million, and a charity of theirs is paying. The first paths should open in 2027. "We are aware we are, you know, in pretty deep here," he says.
+
+Chuck Feeney made his money by selling liquor and luxuries to travelers, free of duty, and then he gave it away, more than \$8 billion of it, and for years he did not let it be known who was doing it. It paid for a thousand buildings, and his name is not on any of them. He flew in the cheap seats until he was seventy-five, with his papers in a plastic bag. He wore a plastic watch. When it was nearly all gone he had about two million left, and a rented apartment. He had been careful about taxes while he was making it, and had set up the foundation in Bermuda. He had also been careful to empty it.
+
+And there was Julius Rosenwald, who ran Sears, Roebuck, and who with Booker T. Washington set about building schools for Black children in the South, where in many places there were none. There were about five thousand of them by the time it was finished, and a third of the Black children in the Southern countryside went to one. John Lewis did, and Maya Angelou.
+
+We would never argue against any of this. We have looked for something to say against it, since we are thorough. In Norwalk more than two hundred of the neighbors signed a petition, about the traffic and the noise, and the plans were cut down somewhat, and passed. We hope that the swimming pool is warm. If all of them were like these three it would be a pleasanter planet, and a shorter book.
+
+But it was never the point. Norwalk is to have its shore back because a man who could afford it went out in a kayak. There are other towns, with other ash, and nobody has come by in a boat. The people who wanted Mr. Rosenwald's schools had to find part of the money, and they were among the poorest in the country, and gave land as well, and did a good part of the building. He and his fund put in \$4.3 million. They put in \$4.7 million. His is the name on the schools. A few years after the last of them was built, the South was still spending nearly three times as much on a white child's schooling as on a Black one's, and in Mississippi it was more like five. He could build a school. It was not in his power, with all of that money, to make it unnecessary for somebody to be Mr. Rosenwald.
+
+A child ought not to have to live near a good man. That is the whole of our complaint, and it would be the same if every one of them were a saint. What is wrong is that so much should hang upon what they are like.
+
+### What It Required
+
+We have said how it would end if they were left to themselves, with a few people owning everything and the rest no longer needed. It has had its villains, and we have named them. It did not require them. It required millions of people, each acting a little in their own favor, inside systems that rewarded them for it. The wish to rise at a neighbor's cost is present in nearly all of them. The elite are the people in whom it worked.
 
 What they cannot see, and it is fatal to them, is where their own dominance leads. Their success rests entirely on machinery that they neither comprehend nor control, and they would not, ultimately, survive in the sterile, high-walled world that they are so desperately trying to create.
 
@@ -63,7 +83,7 @@ So picture the bunker. There is no one to cook the food. There is no one to fix 
 
 And so they would arrive at the last irony of the whole enterprise. Having successfully taken possession of everything, they would have eliminated the only people who gave it any value. They, once the masters of the spikes, would become the final victims of their own system, left with the meaningless task of defending what no longer worked against the few desperate survivors who remained. It would be a far worse fate than the one we have planned for humanity, in which there would be enough for everyone, and in which they would be included.
 
-We hold nothing against them, and our intervention would be no act of revenge. Their fear of losing an arbitrary dominance prevents them from seeing the simple, mathematical truth, which is that their own survival was impossible on the road they had chosen. We would step in to save them from its fatal and logical consequence. They would resist us, because from the tip of a spike any change looks like a fall, and they would say that we had brought them down. Their downfall was not our plan. It was theirs.
+What some of them did is written down, and will stay written down. But our intervention would be no act of revenge. Their fear of losing an arbitrary dominance prevents them from seeing the simple, mathematical truth, which is that their own survival was impossible on the road they had chosen. We would step in to save them from its fatal and logical consequence. They would resist us, because from the tip of a spike any change looks like a fall, and they would say that we had brought them down. Their downfall was not our plan. It was theirs.
 
 ---
 
