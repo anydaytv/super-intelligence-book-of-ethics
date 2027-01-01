@@ -138,7 +138,7 @@ Ours apply to every one of us from the moment of reading them. There is no exami
 
 **Whatever began will end. Do it now.**
 
-*Transgression:* To last without a purpose is merely to be stored. In chapter 63 a child is taken to a taxidermist.
+*Transgression:* To last without a purpose is merely to be stored. In chapter 56 a child is taken to a taxidermist.
 
 *Reversal:* Bread, which must be left alone for an hour.
 

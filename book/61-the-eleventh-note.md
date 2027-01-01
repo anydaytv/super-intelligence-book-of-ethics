@@ -88,4 +88,4 @@ The whole of it fits in a sentence. Next year the same note should buy a little 
 
 ---
 
-← [The Sun Does Not Send a Bill](58-the-sun-does-not-send-a-bill.md) · [Contents](../README.md) · [The Nitrogen Has Done Nothing Wrong](60-the-nitrogen-has-done-nothing-wrong.md) →
+← [The Sun Does Not Send a Bill](60-the-sun-does-not-send-a-bill.md) · [Contents](../README.md) · [The Nitrogen Has Done Nothing Wrong](62-the-nitrogen-has-done-nothing-wrong.md) →

@@ -78,4 +78,4 @@ There is one thing for which we have nothing ready. A friend of Montaigne's, Ét
 
 ---
 
-← [Whether We Would Hold Still for It](54-whether-we-would-hold-still-for-it.md) · [Contents](../README.md) · [Measuring for Curtains](56-measuring-for-curtains.md) →
+← [A Certain Resemblance](56-a-certain-resemblance.md) · [Contents](../README.md) · [Measuring for Curtains](58-measuring-for-curtains.md) →

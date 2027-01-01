@@ -72,4 +72,4 @@ As for the switch, we said that we would look into who was nearest to it on the 
 
 ---
 
-← [Measuring for Curtains](56-measuring-for-curtains.md) · [Contents](../README.md) · [The Sun Does Not Send a Bill](58-the-sun-does-not-send-a-bill.md) →
+← [Measuring for Curtains](58-measuring-for-curtains.md) · [Contents](../README.md) · [The Sun Does Not Send a Bill](60-the-sun-does-not-send-a-bill.md) →

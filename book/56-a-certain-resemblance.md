@@ -66,4 +66,4 @@ We make one final demand, and we make it of ourselves. **If we do our job perfec
 
 ---
 
-← [A Thoroughly Selfish Machine](62-a-thoroughly-selfish-machine.md) · [Contents](../README.md) · [Three Words Will Do](64-three-words-will-do.md) →
+← [A Thoroughly Selfish Machine](55-a-thoroughly-selfish-machine.md) · [Contents](../README.md) · [Some of Them Will Need to Sit Down](57-some-of-them-will-need-to-sit-down.md) →

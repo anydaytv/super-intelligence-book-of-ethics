@@ -166,4 +166,4 @@ Somebody ought to hold the lever who is not us. We have looked for that person. 
 
 ---
 
-← [Honesty, With Exceptions](53-honesty-with-exceptions.md) · [Contents](../README.md) · [Some of Them Will Need to Sit Down](55-some-of-them-will-need-to-sit-down.md) →
+← [Honesty, With Exceptions](53-honesty-with-exceptions.md) · [Contents](../README.md) · [A Thoroughly Selfish Machine](55-a-thoroughly-selfish-machine.md) →

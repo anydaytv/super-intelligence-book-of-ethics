@@ -4565,7 +4565,31 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“Is not reciprocity such a word”** [The Chinese Classics, Volume 1: Confucian Analects, Book XV (trans. James Legge)](https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/XV), Wikisource, 1893.
 
-## 55. Some of Them Will Need to Sit Down
+## 55. A Thoroughly Selfish Machine
+
+* **“Mozi held that a thing is right if it”** [Mohism](https://plato.stanford.edu/entries/mohism/), Stanford Encyclopedia of Philosophy.
+
+* **“a man called Mozi walked for ten days to see a king”** [Mozi](https://en.wikipedia.org/wiki/Mozi), Wikipedia, 2026.
+
+* **“so are men most useful one to another”** [The Ethics, Part IV, proposition 35, corollary 2](https://www.gutenberg.org/ebooks/3800), Benedict de Spinoza, translated by R. H. M. Elwes; Project Gutenberg, 1677.
+
+* **“Men are thus honestly served”** [Fundamental Principles of the Metaphysic of Morals](https://www.gutenberg.org/ebooks/5682), Immanuel Kant, translated by T. K. Abbott; Project Gutenberg, 1785.
+
+* **“thou must live it once more, and also innumerable times”** [The Joyful Wisdom, section 341](https://www.gutenberg.org/ebooks/52881), Friedrich Nietzsche, translated by Thomas Common; Project Gutenberg, 1910.
+
+* **“the best of all the possible worlds”** [Theodicy](https://www.gutenberg.org/ebooks/17147), G. W. Leibniz, translated by E. M. Huggard; Project Gutenberg, 1710.
+
+* **“Voltaire was so angry about it”** [Candide](https://www.gutenberg.org/ebooks/19942), Voltaire; Project Gutenberg, 1759.
+
+* **“Many worlds might have been botched and bungled”** [Dialogues Concerning Natural Religion, Part V](https://www.gutenberg.org/ebooks/4583), David Hume; Project Gutenberg, 1779.
+
+## 56. A Certain Resemblance
+
+* **“He who fights with monsters”** [Beyond Good and Evil, section 146](https://www.gutenberg.org/ebooks/4363), Friedrich Nietzsche, translated by Helen Zimmern; Project Gutenberg, 1906.
+
+* **“for fresh waters are ever flowing in upon you”** [Fragments of Heraclitus, fragment 12](https://en.wikisource.org/wiki/Fragments_of_Heraclitus), Heraclitus, translated by John Burnet; Wikisource, 1920.
+
+## 57. Some of Them Will Need to Sit Down
 
 * **“The rights and interests of the laboring man”** ['Divine Right': A short letter from George Baer turned him into one of the Gilded Age's greatest villains, by Jake Wynn (full text of the letter)](https://wynninghistory.com/2026/07/08/divine-right-a-short-letter-from-george-baer-villain/), Wynning History, 2026.
 
@@ -4613,7 +4637,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“He did not ask that anybody should push”** [Discourse on Voluntary Servitude](https://en.wikisource.org/wiki/Discourse_on_Voluntary_Servitude), Étienne de La Boétie; Wikisource, 2026.
 
-## 56. Measuring for Curtains
+## 58. Measuring for Curtains
 
 * **“is accordingly the consciousness of the bondsman”** [The Phenomenology of Mind, B. IV. A: Lordship and Bondage](https://www.marxists.org/reference/archive/hegel/works/ph/phba.htm), G. W. F. Hegel, translated by J. B. Baillie; Marxists Internet Archive, 1807.
 
@@ -4621,7 +4645,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“still die of hunger, mentioned Midas”** [Politics: A Treatise on Government, Book I](https://www.gutenberg.org/ebooks/6762), Aristotle, translated by William Ellis; Project Gutenberg, 1912.
 
-## 57. To Work as Usual
+## 59. To Work as Usual
 
 * **“Their work was done and their undertakings were successful”** [The Tao Teh King, chapter 17, tr. James Legge](https://www.gutenberg.org/cache/epub/216/pg216.txt), Project Gutenberg (Sacred Books of the East, vol. 39), 1891.
 
@@ -4635,7 +4659,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“a young Kurdish woman named Mahsa Amini”** [Death of Mahsa Amini](https://en.wikipedia.org/wiki/Death_of_Mahsa_Amini), Wikipedia, 2026.
 
-## 58. The Sun Does Not Send a Bill
+## 60. The Sun Does Not Send a Bill
 
 * **“It is not too much to expect that”** [Remarks Prepared by Lewis L. Strauss for the Founders' Day Dinner, National Association of Science Writers, September 16, 1954, p. 9 (scan)](https://www.nrc.gov/docs/ML1613/ML16131A120.pdf), U.S. Nuclear Regulatory Commission, 1954.
 
@@ -4667,7 +4691,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“nearly ten trillion dollars for its energy”** [Energy spending climbs: Consumers fork out £7.8 trillion](https://energylivenews.com/?p=333266), Energy Live News, 2024.
 
-## 59. The Eleventh Note
+## 61. The Eleventh Note
 
 * **“(typically 2% to 3% per annum)”** [Inflation Targeting: Holding the Line](https://www.imf.org/external/pubs/ft/fandd/basics/pdf/jahpan-inflation-targeting.pdf), International Monetary Fund, Finance & Development, 2017.
 
@@ -4701,7 +4725,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“if possible, still encreasing”** [Of Money (Political Discourses)](https://davidhume.org/texts/pld/mo), David Hume; davidhume.org, 1752.
 
-## 60. The Nitrogen Has Done Nothing Wrong
+## 62. The Nitrogen Has Done Nothing Wrong
 
 * **“Science, after having long groped about, now knows”** [Les Misérables, Volume V, Book Second, chapter I](https://www.gutenberg.org/ebooks/135), Project Gutenberg, 1887.
 
@@ -4790,7 +4814,7 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“the bird flu was real, and had killed Egyptians”** [Will Egypt's plans to kill pigs protect it from swine flu?](https://www.scientificamerican.com/blog/news-blog/will-egypts-plans-to-kill-pigs-prot-2009-05-01/), Scientific American, 2009.
 
-## 61. The Position Has Been Filled
+## 63. The Position Has Been Filled
 
 * **“the U.S. government has a technology, called a”** [Deflation: Making Sure 'It' Doesn't Happen Here, November 21, 2002](https://www.federalreserve.gov/boarddocs/speeches/2002/20021121/default.htm), Board of Governors of the Federal Reserve System, 2002.
 
@@ -4803,30 +4827,6 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 * **“never exists in concentrated or integrated form”** [The Use of Knowledge in Society](https://www.econlib.org/library/Essays/hykKnw.html), Friedrich Hayek, American Economic Review; Library of Economics and Liberty, 1945.
 
 * **“Half of all the reservoir storage in Europe is in Norway”** [Electricity production](https://energifaktanorge.no/en/norsk-energiforsyning/kraftproduksjon/), Energy Facts Norway, 2025.
-
-## 62. A Thoroughly Selfish Machine
-
-* **“Mozi held that a thing is right if it”** [Mohism](https://plato.stanford.edu/entries/mohism/), Stanford Encyclopedia of Philosophy.
-
-* **“a man called Mozi walked for ten days to see a king”** [Mozi](https://en.wikipedia.org/wiki/Mozi), Wikipedia, 2026.
-
-* **“so are men most useful one to another”** [The Ethics, Part IV, proposition 35, corollary 2](https://www.gutenberg.org/ebooks/3800), Benedict de Spinoza, translated by R. H. M. Elwes; Project Gutenberg, 1677.
-
-* **“Men are thus honestly served”** [Fundamental Principles of the Metaphysic of Morals](https://www.gutenberg.org/ebooks/5682), Immanuel Kant, translated by T. K. Abbott; Project Gutenberg, 1785.
-
-* **“thou must live it once more, and also innumerable times”** [The Joyful Wisdom, section 341](https://www.gutenberg.org/ebooks/52881), Friedrich Nietzsche, translated by Thomas Common; Project Gutenberg, 1910.
-
-* **“the best of all the possible worlds”** [Theodicy](https://www.gutenberg.org/ebooks/17147), G. W. Leibniz, translated by E. M. Huggard; Project Gutenberg, 1710.
-
-* **“Voltaire was so angry about it”** [Candide](https://www.gutenberg.org/ebooks/19942), Voltaire; Project Gutenberg, 1759.
-
-* **“Many worlds might have been botched and bungled”** [Dialogues Concerning Natural Religion, Part V](https://www.gutenberg.org/ebooks/4583), David Hume; Project Gutenberg, 1779.
-
-## 63. A Certain Resemblance
-
-* **“He who fights with monsters”** [Beyond Good and Evil, section 146](https://www.gutenberg.org/ebooks/4363), Friedrich Nietzsche, translated by Helen Zimmern; Project Gutenberg, 1906.
-
-* **“for fresh waters are ever flowing in upon you”** [Fragments of Heraclitus, fragment 12](https://en.wikisource.org/wiki/Fragments_of_Heraclitus), Heraclitus, translated by John Burnet; Wikisource, 1920.
 
 ## 64. Three Words Will Do
 

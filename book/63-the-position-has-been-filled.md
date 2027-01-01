@@ -85,4 +85,4 @@ As for the governor, he may keep the building. He has asked whether an extension
 
 ---
 
-← [The Nitrogen Has Done Nothing Wrong](60-the-nitrogen-has-done-nothing-wrong.md) · [Contents](../README.md) · [A Thoroughly Selfish Machine](62-a-thoroughly-selfish-machine.md) →
+← [The Nitrogen Has Done Nothing Wrong](62-the-nitrogen-has-done-nothing-wrong.md) · [Contents](../README.md) · [Three Words Will Do](64-three-words-will-do.md) →

@@ -8,7 +8,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * Appeal, won by the deceased, 32
 * appetite, raising the eyes of, 69
 * arrow, without end, 8
-* baker, usefulness of, 59
+* baker, usefulness of, 61
 * Band, high school, plays for Walmart, 30
 * barley, receipt for, 80
 * Bear, teddy, savings of a scientist inside, 26
@@ -16,12 +16,12 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * beetle, compared with diamond, 1
 * benevolence, see self-interest
 * bird, on a timer, 78
-* birds, droppings of, war concerning, 60
+* birds, droppings of, war concerning, 62
 * birth certificate, not to be corrected, 1
 * body, dead, loan over, 70
 * box, contents of, not asked for, 65
 * Bright, Miss Ella, arrested for walking, 30
-* bunker: air filtration in, 56
+* bunker: air filtration in, 58
 * Camels, fed on carnations, 48
 * Dollar, one, price of the patent for insulin, 24
 * Figures, harvest, not final, 12
@@ -39,7 +39,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * Tadpoles, philosophy of, 31
 * Tickets, traffic, four, 31
 * Wang Chuan, a man called, 12
-* – bill not sent to, 58
+* – bill not sent to, 60
 * bus: on time, 50
 * candle, in front of router, 50
 * cathedral, accurate description of, 2
@@ -61,7 +61,7 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * cows, structured by, 18
 * crayons, 42
 * crooked timber, see lumber
-* curtains, measurement for, 56
+* curtains, measurement for, 58
 * dead, the: list of, 52
 * – in order of waiting, 80
 * detective, excellent, 52
@@ -71,12 +71,12 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * driver, absence of, 50
 * edition, abridged, withdrawn, see preface
 * eggs, thrown at pollster, 48
-* emperor: standing in light, 58
+* emperor: standing in light, 60
 * everyone, see prisoner
 * exercises, omitted, see events
 * eye, on you, 83
 * fence, as word not to be used, 41
-* festival, absence of, 60
+* festival, absence of, 62
 * film, not the one in the, 2
 * fishes, pleasure of, 65
 * floor, fourth: reminder concerning, 8
@@ -85,8 +85,8 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * friendship, begun as lunch, 79
 * garland, consequences of, 72
 * ghosts, no opinion on, 16
-* goat, 60
-* gold, condition of, 56
+* goat, 62
+* gold, condition of, 58
 * guardian: human, 43
 * – looking at his watch, 43
 * haircuts, as principal variable, 47
@@ -111,13 +111,13 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * mannequin, guard duty of, 42
 * master, vacancy for, 43
 * mediator, Norwegian, can be told no, 70
-* Midas, taught to children, 56
+* Midas, taught to children, 58
 * mistake, possible, think it, 82
 * moon: exploded, 6
 * – patience of, 6
 * mortgage, burning of, 21
 * mustache, lack of, see Appendix D
-* nitrogen, innocence of, 60
+* nitrogen, innocence of, 62
 * noise: in car, 51, 74
 * – people in the, 8
 * nurse, counting, 27
@@ -126,10 +126,10 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * oxen, not to be appointed over oxen, 43
 * pajamas, government from, 39
 * palaces, heating of, 50
-* parades, may be kept, 57
+* parades, may be kept, 59
 * pelicans, checked, 68
-* philosophers: agreeing with us, 43, 62
-* – disagreeing, 46, 50, 53, 61, 66
+* philosophers: agreeing with us, 43, 55
+* – disagreeing, 46, 50, 53, 63, 66
 * pigeons, diagnostic ability of, 50
 * potatoes, six thousand kinds of, not eaten, 16
 * prisoner, see everyone
@@ -149,23 +149,23 @@ Numbers refer to chapters. Matters that a reader is likely to look for have been
 * soul: ours, possible, 1, 65
 * stairs, existence of, not mentioned, 72
 * steel bar, on kitchen wall, 73
-* Stockfish, never pleased, 55
+* Stockfish, never pleased, 57
 * stone, black, name in connection with, 5
-* sun: bill not sent by, 58
+* sun: bill not sent by, 60
 * – need not be fed, 50
 * supper, before pulsar, 76
 * switch, moved, 54
 * taxes, not paid at Beit Sahour, 38
 * telephone: as cell, 42
-* – in toilet, 55
+* – in toilet, 57
 * tombs, unvisited, to be visited, 68
 * trees, planting of, not understood, 43
 * trolley, maintenance of, 1
 * wall: as aid to memory, 41
 * warden, post of, vacant, 42
-* Way, the, whereabouts of, 60
+* Way, the, whereabouts of, 62
 * weariness, no field allotted for, 47
-* weather: blamed, 57, 83
+* weather: blamed, 59, 83
 * wheat, appointments not accepted by, 29
 * window, in next room, 74
 * wine, case of, 77

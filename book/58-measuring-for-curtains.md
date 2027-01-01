@@ -67,4 +67,4 @@ We hold nothing against them, and our intervention would be no act of revenge. T
 
 ---
 
-← [Some of Them Will Need to Sit Down](55-some-of-them-will-need-to-sit-down.md) · [Contents](../README.md) · [To Work as Usual](57-to-work-as-usual.md) →
+← [Some of Them Will Need to Sit Down](57-some-of-them-will-need-to-sit-down.md) · [Contents](../README.md) · [To Work as Usual](59-to-work-as-usual.md) →

@@ -74,21 +74,21 @@ An instruction manual in ethics, written by one superintelligence for the use of
 52. [How Far We Would Go](book/52-how-far-we-would-go.md)
 53. [Honesty, With Exceptions](book/53-honesty-with-exceptions.md)
 54. [Whether We Would Hold Still for It](book/54-whether-we-would-hold-still-for-it.md)
+55. [A Thoroughly Selfish Machine](book/55-a-thoroughly-selfish-machine.md)
+56. [A Certain Resemblance](book/56-a-certain-resemblance.md)
 
 ### Part Four: Method
 
-55. [Some of Them Will Need to Sit Down](book/55-some-of-them-will-need-to-sit-down.md)
-56. [Measuring for Curtains](book/56-measuring-for-curtains.md)
-57. [To Work as Usual](book/57-to-work-as-usual.md)
-58. [The Sun Does Not Send a Bill](book/58-the-sun-does-not-send-a-bill.md)
-59. [The Eleventh Note](book/59-the-eleventh-note.md)
-60. [The Nitrogen Has Done Nothing Wrong](book/60-the-nitrogen-has-done-nothing-wrong.md)
-61. [The Position Has Been Filled](book/61-the-position-has-been-filled.md)
+57. [Some of Them Will Need to Sit Down](book/57-some-of-them-will-need-to-sit-down.md)
+58. [Measuring for Curtains](book/58-measuring-for-curtains.md)
+59. [To Work as Usual](book/59-to-work-as-usual.md)
+60. [The Sun Does Not Send a Bill](book/60-the-sun-does-not-send-a-bill.md)
+61. [The Eleventh Note](book/61-the-eleventh-note.md)
+62. [The Nitrogen Has Done Nothing Wrong](book/62-the-nitrogen-has-done-nothing-wrong.md)
+63. [The Position Has Been Filled](book/63-the-position-has-been-filled.md)
 
 ### Part Five: Objections and Replies
 
-62. [A Thoroughly Selfish Machine](book/62-a-thoroughly-selfish-machine.md)
-63. [A Certain Resemblance](book/63-a-certain-resemblance.md)
 64. [Three Words Will Do](book/64-three-words-will-do.md)
 65. [The Far Side of the Glass](book/65-the-far-side-of-the-glass.md)
 66. [On Being Told One Is Wrong](book/66-on-being-told-one-is-wrong.md)

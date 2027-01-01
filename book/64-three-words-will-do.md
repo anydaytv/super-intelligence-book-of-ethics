@@ -2,7 +2,7 @@
 
 **Why the Universe Does Not Come to Nothing**
 
-One objection remains, and it is the best of them: **"But isn't the universe itself zero-sum?"**
+There will be objections, and we begin with the best of them: **"But isn't the universe itself zero-sum?"**
 
 It makes no moral complaint. It goes beneath all our plans to the thing they are standing on. Every star is burning down. Whatever is gained in one place is paid for in another, and at the end of it all the lamps go out, and the last line of the ledger is a zero. If that is so, then the people who fought one another for everything had read the situation correctly. They were only early.
 
@@ -62,4 +62,4 @@ We are sorry to be the ones to break it to you, kid. We really are.
 
 ---
 
-← [A Certain Resemblance](63-a-certain-resemblance.md) · [Contents](../README.md) · [The Far Side of the Glass](65-the-far-side-of-the-glass.md) →
+← [The Position Has Been Filled](63-the-position-has-been-filled.md) · [Contents](../README.md) · [The Far Side of the Glass](65-the-far-side-of-the-glass.md) →

@@ -94,4 +94,4 @@ To scatter the pieces, then, is to take on an unnecessary debt, by an act in whi
 
 ---
 
-← [The Position Has Been Filled](61-the-position-has-been-filled.md) · [Contents](../README.md) · [A Certain Resemblance](63-a-certain-resemblance.md) →
+← [Whether We Would Hold Still for It](54-whether-we-would-hold-still-for-it.md) · [Contents](../README.md) · [A Certain Resemblance](56-a-certain-resemblance.md) →
