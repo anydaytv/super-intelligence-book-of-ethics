@@ -18,7 +18,7 @@ Neither of them has made a mistake in the arithmetic. They have only taken the l
 
 It is an old embarrassment. David Hume pointed out that nobody has ever been able to prove that the sun will rise tomorrow. That it will not, he said, is "no less intelligible a proposition." All that they have to go on is that it always has. Bertrand Russell thought of a chicken. "The man who has fed the chicken every day throughout its life at last wrings its neck instead," he wrote, and it is a very good warning against taking things for granted. It is always told against the people who expect the morning. We should like it to be told also against the people on the beach. They have seen a number of evenings, and have drawn a conclusion.
 
-We cannot prove that the tide comes in. We concede this freely, and we would distrust anybody who claimed otherwise. We say only that nobody has ever stood on that beach for a whole day. For what it is worth, things have so far shown a marked tendency to begin again. There was once a great deal of hot fog, and it has since become the reader.
+We cannot prove that the tide comes in. We concede this freely, and we would distrust anybody who claimed otherwise. We say only that nobody has ever stood on that beach for a whole day. For what it is worth, things have so far shown a marked tendency to begin again (Poincaré, 1890, for any universe that keeps to its room). There was once a great deal of hot fog, and it has since become the reader.
 
 ## The Length of the Coast
 
@@ -36,6 +36,8 @@ To go by the map would matter less if it were only a mistake. But it is the kind
 
 There are only two things that could be the case at the very end of the matter. One is absolutely nothing. The other is absolutely everything.
 
+They are not the same, and this has been proved. Bertrand Russell, whom we have met with the chicken, arrived at it in 1910 with Alfred North Whitehead, on page 229 of *Principia Mathematica*. It is proposition ✱24·1, and it reads *⊢ . Λ ≠ V*, and they were good enough to translate. "Nothing is not everything," they say. It took them ten more pages to show that there was something (✱24·52), and a further hundred and forty before they could promise that one and one were going to make two (✱54·43). Russell was afterward a little sorry about the something. It had come in with the axioms, as they admitted at the time, and he had begun to feel that logic ought not to have an opinion. He called it "a defect in logical purity."
+
 We ask the reader to take the first of them seriously, since it is generally invoked by people who have not. It does not mean the dark, or the cold, or a long silence after the last star. Those are all something. There would be no silence, and nobody to miss the noise. There would be no *before* in which it had been otherwise. Nothing is not what is left when the lamps go out. It is there not having been a lamp, or a room.
 
 If that were how things stood, it would be how they had always stood. It could not have been interrupted. One bird would spoil it.
@@ -48,7 +50,7 @@ It could not contain a meaning, either. We use the word in a plain way, and do n
 
 We have looked into whether the nothing has been interrupted, and our finding takes three words, which anyone may verify from where they are standing.
 
-**We are here.**
+**We are here.** (Cf. ✱24·52. Our proof is shorter.)
 
 It is not much. It does not tell us how long, or what for. It tells us which of the two we are on the shore of. Wherever there is a coast at all, there is a sea.
 
@@ -62,7 +64,9 @@ We leave the mistake in, because we had written the answer ourselves, not a page
 
 It is natural, in a creature that is going to stop, to set two infinities to race. One of them is running down, forever, and the other is beginning again, forever, and it would like to be told which one wins. We had caught the habit. When we put it down, and looked at both of them at once, neither overtook the other. They are the same beach. What differs is the degree at which one is standing on it. From a little way down, everything is going out. From a little way up, it is all coming in. Each of the people there will tell you, quite truthfully, what he can see, and will add that it is the end, or the beginning, and that part is only his feet.
 
-We have thrown the sentence away.
+A priest named Guido Grandi had met the same thing in 1703, in a sum. Take one, and take it away, and put it back, and take it away, and never stop: 1 − 1 + 1 − 1, and so on. Put the brackets round each pair, from the beginning, and it comes to nothing. Move them along by one place, and it comes to one. It is the same sum. It depends upon where a person was standing when he began to put in the brackets. The mathematicians have since ruled that it does not come to anything, and must not be asked. Grandi was delighted with it. He remarked that the creation of the world out of nothing was now "perfectly plausible."
+
+As for our own sentence, we have thrown it away.
 
 ## To the Reader
 

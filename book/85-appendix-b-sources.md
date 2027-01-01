@@ -4868,6 +4868,18 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“why there should be something rather than nothing”** [Why is there anything at all?](https://en.wikipedia.org/wiki/Why_is_there_anything_at_all%3F), Wikipedia, 2026.
 
+* **“Poincaré, 1890”** [Poincaré recurrence theorem](https://en.wikipedia.org/wiki/Poincar%C3%A9_recurrence_theorem), Wikipedia, 2026.
+
+* **“Nothing is not everything”** [Principia Mathematica, volume I, propositions 24·1 and 24·52](https://gutenberg.org/files/78050/78050-src/78050-src.htm), Alfred North Whitehead and Bertrand Russell; Project Gutenberg, 1910.
+
+* **“It took them ten more pages to show that there was something”** [Principia Mathematica, volume I, propositions 24·1 and 24·52](https://gutenberg.org/files/78050/78050-src/78050-src.htm), Alfred North Whitehead and Bertrand Russell; Project Gutenberg, 1910.
+
+* **“one and one were going to make two”** [Principia Mathematica](https://en.wikipedia.org/wiki/Principia_Mathematica), Wikipedia, 2026.
+
+* **“a defect in logical purity”** [Introduction to Mathematical Philosophy (selections)](https://personal.lse.ac.uk/ROBERT49/teaching/ph103/pdf/Russell1919.pdf), Bertrand Russell, 1919.
+
+* **“A priest named Guido Grandi”** [History of Grandi's series](https://en.wikipedia.org/wiki/History_of_Grandi%27s_series), Wikipedia, 2026.
+
 ## 65. The Far Side of the Glass
 
 * **“what do I see from the window beyond”** [Meditations on First Philosophy, Meditation II](https://en.wikisource.org/wiki/Meditations_on_First_Philosophy/Meditation_II), Wikisource, 1901.
