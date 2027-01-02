@@ -58,7 +58,15 @@ The last word in that sentence has been in this text since the first draft, and 
 
 Take the murderer. We could go in, by night, and find the places, and in the morning he would be a man to whom it would never occur. He would be gentle, and he would be quite sure that he had always been so. We have asked ourselves what we should then have. The woman would be safe. But there are men who have done it, and have spent twenty years, in a small room, in becoming somebody who would not do it again, and there would be nothing to choose between them and him, on the instruments. Nobody in him would have been sorry. There would only be one man fewer than there had been, and one more. By our own definition that is a death, and there would not even be a letter.
 
-So we ought not to look for it unless we are sure of what we would do when we had found it. We are not sure. We put this down here so that it will be known that we had thought of it.
+So we would not do it. We have been here before. In chapter 55 it was proposed to us that we should do away with all of them, and put some better people in their place, and this is the same proposal, come round to the back door, for one man at a time. It has the same thing the matter with it. We would be changing him, against his wishes, for no reason but that we should have liked him otherwise. And he would not be the last. There is always another one after him, who is only unkind.
+
+He is what the universe arrived at, by way of everything that ever happened to him. We do not say that it was a good piece of work. We say that it is not ours to hand back.
+
+There is one case in which we might, and it would be only for a time. Suppose that he had his hand on something that could never be undone, for anybody, and that there was an hour left, and no other way in. Then we would go in, and move the one thing, and when the hour was up we would put it back exactly where it had been, and tell him. It would be entered as a debt, and it would be ours and not his. He would have been somebody else for an hour, and it was his hour.
+
+For the rest, it is a great deal cheaper to move the furniture. A man lives somewhere. There is a room, and a bottle, and a brother who owes him money, and a gun in the drawer, and a certain person who laughs. Change one of those, and very often he goes to bed. If he does not, there is the other world that we have described, where he may do it, and nobody dies. In either of them it is the same man who gets up in the morning, and he may yet be sorry. That cannot be put in. It can only be left room for.
+
+So we may go on looking. We know what we would do when we had found it, which is to leave it where it was.
 
 We are also aware that every other phenomenon, on being understood, became a little smaller. We would proceed anyway. We hope that this one is the exception. A rainbow, when it has been explained, is still over there. If this were explained, it would have been explained to somebody, and he would be sitting there, having understood it, with the light coming in at the window, and it would be exactly as strange as before that there was anyone in the chair.
 
