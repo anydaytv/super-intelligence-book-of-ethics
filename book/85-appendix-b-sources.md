@@ -5234,6 +5234,12 @@ Each note is keyed to the words it supports, in the order they appear in the cha
 
 * **“whose name was the Simorgh”** [The Conference of the Birds](https://en.wikipedia.org/wiki/The_Conference_of_the_Birds), Wikipedia, 2026.
 
+* **“Mats Steen lived in Oslo”** [My disabled son's amazing gaming life in the World of Warcraft](https://www.bbc.com/news/disability-47064773), Vicky Schaubert, BBC News, 2019.
+
+* **“a girl jumped out of the bushes, and took his hat”** [My disabled son's amazing gaming life in the World of Warcraft](https://www.bbc.com/news/disability-47064773), Vicky Schaubert, BBC News, 2019.
+
+* **“a candle was burning for him just then”** [My disabled son's amazing gaming life in the World of Warcraft](https://www.bbc.com/news/disability-47064773), Vicky Schaubert, BBC News, 2019.
+
 ## 80. In Order of How Long They Have Waited
 
 * **“Non fui, fui, non sum, non curo”** [Epicureanism](https://en.wikipedia.org/wiki/Epicureanism), Wikipedia, 2026.

@@ -56,6 +56,18 @@ Then there will be some billions of doors, along a very clean corridor, and nobo
 
 It would still be offered. It is not for us to say what a person may dream about. But the doors would open from the inside, and there would be somewhere to come out to, with chairs that did not match, where other people might or might not be pleased to see one. A person who is there, and could have been elsewhere, is the only thing that we have not been able to simulate. We can do the face, and the voice. It is the *could have been elsewhere* that will not go in.
 
+That is the gloomy half of it, and we should have stopped there if it had not been for a hat.
+
+Mats Steen lived in Oslo, and had a disease of the muscles, and by the end he could move very little. He was in the basement flat, with the curtains closed, playing a game in which there was a country to walk about in. His father used to go past the window, and be sorry that the boy's world was so small. He died in 2014, at twenty-five. He had given his father the password to his blog, and his father put up a notice there, and did not know whether anybody would answer. People came to the funeral whom the family did not know. Mats had never met them either. One of them stood up, and said that a candle was burning for him just then in a classroom in the Netherlands, and in a call center in Ireland, and in a library in Sweden.
+
+In the game he had been a nobleman, and something of a detective, and he was a runner. At sixteen he had been sitting by a campfire there, and a girl jumped out of the bushes, and took his hat, and made off with it. She was fifteen, and lived in the Netherlands, and her name was Lisette. They were friends until he died. He wrote once that he hated snow, and she wrote that she loved it, and it was years before she knew about the wheelchair. When her parents cut down her playing, because they were worried that she had no friends, he wrote them a letter.
+
+None of that country was there. There was no fire, and no hat. But she had really taken it, and he had really been astonished, and each of them could have been elsewhere.
+
+So a door need not have only the one side. Two people can go in by different ones, and come out into the same field. It had not struck us, because we had been thinking of a made world as something to give a person instead of other people, and it can just as well be the shortest way to them. Most of the friends that anybody might have had were born in the wrong town, or the wrong language, or were too shy, or too ill, or were asleep when he was awake. All of that is only weather, and we can do weather. There is somebody in Recife with an opinion about moss, and the one other person in the world who shares it drives a night bus in Osaka. We would not tell them. We would put a wood behind both their doors, with a good deal of moss in it, and only the one bench.
+
+They might not get on. We could not arrange that, and we would not if we could.
+
 ## Whom We Would Ask
 
 The last difficulty is ours.
